@@ -1,0 +1,20 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Wheat" sParam="Plant">
+      <ThingName>Tiểu Mạch</ThingName>
+      <Desc>Chủ yếu nơi cung cấp thức ăn, mặc dù sinh trưởng chu kỳ dài, nhưng thích ứng tính mạnh, tại [temperature]0[/temperature]-[temperature]40[/temperature] Phạm vi bên trong đều có thể sinh trưởng. Lại sản lượng khá lớn.</Desc>
+    </Text>
+    <Text Name="Healroot" sParam="Plant">
+      <ThingName>Dược Thảo</ThingName>
+      <Desc>Thường dùng nhất cơ sở dược vật, có thể gia công luyện chế thành cái khác các loại dược phẩm. Chỉ có thể ở [temperature]10[/temperature]-[temperature]40[/temperature] Phạm vi bên trong sinh trưởng.</Desc>
+    </Text>
+    <Text Name="Cotton" sParam="Plant">
+      <ThingName>Miên Hoa</ThingName>
+      <Desc>Sản xuất vải vóc chủ yếu nơi phát ra, thích hợp nhiệt độ tại [temperature]5[/temperature]-[temperature]35[/temperature]. Cũng có thể thông qua lịch luyện tiến về nhỏ lương sơn thu hoạch.</Desc>
+    </Text>
+    <Text Name="Mushroom" sParam="Plant">
+      <ThingName>Hương Cô</ThingName>
+      <Desc>Phổ biến loài nấm đồ ăn, bình thường sinh trưởng tại [temperature]18[/temperature]-[temperature]23[/temperature] Hoàn cảnh bên trong, chỉ có thể ở âm u hoàn cảnh bên trong sinh trưởng.</Desc>
+    </Text>
+  </List>
+</Texts>

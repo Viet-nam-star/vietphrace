@@ -1,0 +1,62 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_SpNpc_BasePropertie">
+      <DisplayName>Bảo Để Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Modifier_SpNpc_BaseFightPropertie">
+      <DisplayName>Cơ Sở Chiến Đấu Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Modifier_SpNpc_Ling">
+      <DisplayName>Linh</DisplayName>
+      <Desc>Người này căn cơ thâm hậu, linh khí thâm bất khả trắc.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_Shield">
+      <DisplayName>Hộ</DisplayName>
+      <Desc>Người này đồng thân sắt làm, cực thiện hộ thể chi thuật.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FabaoAtk">
+      <DisplayName>Nhuệ</DisplayName>
+      <Desc>Người này ngự khí như sấm, uy lực kinh thế hãi tục.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FabaoLing">
+      <DisplayName>Trọng</DisplayName>
+      <Desc>Người này ngự khí như núi, kỳ thế cực kì hùng hậu.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FabaoSpeed">
+      <DisplayName>Tốc</DisplayName>
+      <Desc>Người này ngự khí như điện, tốc độ nhanh như bôn lôi.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FabaoDisp">
+      <DisplayName>Tú</DisplayName>
+      <Desc>Người này ngự khí chi pháp hoa lệ vô song.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FabaoNum">
+      <DisplayName>Phân</DisplayName>
+      <Desc>Người này Kiếm Quang Phân Hóa, có thể ngự lục hợp chi khí.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FightSkillAtk">
+      <DisplayName>Pháp</DisplayName>
+      <Desc>Người này thuật pháp uy lực thiên hạ vô song</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_FightSkillCD">
+      <DisplayName>Tấn</DisplayName>
+      <Desc>Người này thuật pháp điều tức cực nhanh.</Desc>
+    </Text>
+    <Text Name="Modifier_SpNpc_Comeback">
+      <DisplayName>Túc Địch</DisplayName>
+      <Desc>Túc địch gặp mặt, cừu hận phía dưới thực lực so dĩ vãng càng hơn một bậc.</Desc>
+    </Text>
+    <Text Name="Modifier_NomalNpc_BasePropertie_Qi">
+      <DisplayName>Luyện Khí Kỳ Bảo Để</DisplayName>
+    </Text>
+    <Text Name="Modifier_NomalNpc_BasePropertie_Dan1">
+      <DisplayName>Kết Đan Kỳ Bảo Để</DisplayName>
+    </Text>
+    <Text Name="Modifier_NomalNpc_BasePropertie_Dan2">
+      <DisplayName>Kim Đan Kỳ Bảo Để</DisplayName>
+    </Text>
+    <Text Name="Modifier_NomalNpc_BasePropertie_God">
+      <DisplayName>Nguyên Thần Kỳ Bảo Để</DisplayName>
+    </Text>
+  </List>
+</Texts>

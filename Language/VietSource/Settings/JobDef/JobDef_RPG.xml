@@ -1,0 +1,52 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobAIPathMove">
+      <DisplayName>Di Động</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIFree">
+      <DisplayName>Nhàn Cuống</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIStay">
+      <DisplayName>Đình Lưu</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIRoute">
+      <DisplayName>Tuần La</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIPatrol">
+      <DisplayName>Du Đãng</DisplayName>
+    </Text>
+    <Text Name="JobRPGPlayerMove">
+      <DisplayName>Di Động</DisplayName>
+    </Text>
+    <Text Name="JobRPGOpt">
+      <DisplayName>Di Động</DisplayName>
+    </Text>
+    <Text Name="JobRPGMine">
+      <DisplayName>Oạt Khoáng</DisplayName>
+    </Text>
+    <Text Name="JobRPGCutoff">
+      <DisplayName>Khảm Thụ</DisplayName>
+    </Text>
+    <Text Name="JobRPGPickup">
+      <DisplayName>Thập Thủ</DisplayName>
+    </Text>
+    <Text Name="JobRPGEat">
+      <DisplayName>Thực Dụng</DisplayName>
+    </Text>
+    <Text Name="JobRPGDialog">
+      <DisplayName>Đối Thoại</DisplayName>
+    </Text>
+    <Text Name="JobRPGEquip">
+      <DisplayName>Trang Bị</DisplayName>
+    </Text>
+    <Text Name="JobRPGPassiveMove">
+      <DisplayName>Di Động</DisplayName>
+    </Text>
+    <Text Name="JobRPGMoveTo">
+      <DisplayName>Di Động Đáo</DisplayName>
+    </Text>
+    <Text Name="JobRPGSlaughter">
+      <DisplayName>Đồ Tể</DisplayName>
+    </Text>
+  </List>
+</Texts>

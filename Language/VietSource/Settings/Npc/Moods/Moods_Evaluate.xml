@@ -1,0 +1,169 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BaseExpect1">
+      <DisplayName>Kinh Hồn Sảo Định</DisplayName>
+      <Desc>Nhiều ngày đào vong thật để cho người ta tinh bì lực tẫn, bất quá bất kể như thế nào, có thể còn sống sót liền tốt......</Desc>
+      <StoryDesc>Chính âm thầm may mắn từ trong tai nạn trốn tới</StoryDesc>
+    </Text>
+    <Text Name="BaseExpect2">
+      <DisplayName>Viễn Ly Loạn Thế</DisplayName>
+      <Desc>Mặc dù nơi này cái gì cũng không có, nhưng là mặc kệ như thế nào, rời xa ngoại giới loạn thế chính là hạnh phúc lớn nhất.</Desc>
+      <StoryDesc>Ngay tại hưởng thụ cái này rời xa phân loạn bình tĩnh</StoryDesc>
+    </Text>
+    <Text Name="BaseExpect3">
+      <DisplayName>Tân Sinh Hoạt</DisplayName>
+      <Desc>Các ngươi tựa hồ cũng thích nơi này sinh hoạt: Không có chiến loạn, không có nặng nề sưu cao thuế nặng, mặc dù thời gian khổ một điểm, nhưng cũng có thể tự cấp tự túc. Này lại là một cái mới mở bắt đầu a? Tất cả mọi người bao hàm chờ mong.</Desc>
+      <StoryDesc>Chính âm thầm chờ mong cuộc sống mới bắt đầu</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect1">
+      <DisplayName>Ác Liệt Đích Trụ Phòng</DisplayName>
+      <Desc>Loại địa phương này tính được là là cho người ở gian phòng a?</Desc>
+      <StoryDesc>Vừa mới bởi vì hỏng bét nhà ở mà đại phát tính tình</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect2">
+      <DisplayName>Khả Phạ Đích Trụ Phòng</DisplayName>
+      <Desc>Đáng sợ hoàn cảnh, ta có lẽ ngủ ở dã ngoại đều muốn so nơi này dễ chịu.</Desc>
+      <StoryDesc>Chính thấp giọng phàn nàn cái này ác liệt chỗ ở</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect3">
+      <DisplayName>Tao Cao Đích Trụ Phòng</DisplayName>
+      <Desc>Thật rất thô ráp, vẻn vẹn cái có thể che gió che mưa địa phương thôi.</Desc>
+      <StoryDesc>Chính là bởi vì gian phòng đơn sơ mà mặt lộ vẻ không vui</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect4">
+      <DisplayName>Phổ Thông Đích Phòng Gian</DisplayName>
+      <Desc>Trung quy trung củ một gian nhà, bố trí rất phổ thông.</Desc>
+      <StoryDesc>Chính suy nghĩ làm sao cải thiện căn phòng một chút</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect5">
+      <DisplayName>Bất Thác Đích Phòng Gian</DisplayName>
+      <Desc>Trong phòng bố trí nhìn qua cũng không tệ lắm.</Desc>
+      <StoryDesc>Nguyên nhân chính là không tệ gian phòng mà mặt lộ vẻ mỉm cười</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect6">
+      <DisplayName>Tinh Trí Đích Phòng Gian</DisplayName>
+      <Desc>Nơi này bố trí rất dụng tâm, nhìn ra là phí đi công phu.</Desc>
+      <StoryDesc>Chính là bởi vì ấm áp gian phòng mà đầy mặt tiếu dung</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect7">
+      <DisplayName>Hoa Lệ Đích Phòng Gian</DisplayName>
+      <Desc>Gian phòng bố trí quá hoa lệ, quả thực thập toàn thập mỹ.</Desc>
+      <StoryDesc>Chính là bởi vì hoa lệ phòng ngủ mà vui vẻ không thôi</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect8">
+      <DisplayName>Nhu Yếu Phòng Gian</DisplayName>
+      <Desc>Ta muốn cái gian phòng!</Desc>
+      <StoryDesc>Chính là bởi vì không có nhà ở mà nổi nóng</StoryDesc>
+    </Text>
+    <Text Name="IndependentRoomNeed">
+      <DisplayName>Dữ Ngoại Môn Đồng Trụ</DisplayName>
+      <Desc>Ngoại môn đệ tử trọc hơi thở tạp niệm thực sự sẽ làm nhiễu tu hành...... Ta hi vọng cùng ngoại môn đệ tử phân thất mà cư.</Desc>
+      <StoryDesc>Nguyên nhân chính là cùng ngoại môn đệ tử cùng phòng tu hành mà buồn rầu</StoryDesc>
+    </Text>
+    <Text Name="LiveWithBadMan">
+      <DisplayName>Dam Giới Đích Đồng Cư</DisplayName>
+      <Desc>Ta cùng [TXT] Còn không có quen đến cùng phòng tu hành tình trạng, cái này thật rất xấu hổ.</Desc>
+      <StoryDesc>Nguyên nhân chính là cùng không quá quen người cùng phòng tu hành mà buồn rầu</StoryDesc>
+    </Text>
+    <Text Name="BedroomFengShuiExpect1">
+      <DisplayName>Phòng Gian Phong Thủy Soa</DisplayName>
+      <Desc>Chỗ ta ở phong thuỷ không phải rất tốt.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ không tốt mà mặt lộ vẻ phiền não</StoryDesc>
+    </Text>
+    <Text Name="BedroomFengShuiExpect2">
+      <DisplayName>Hung Trạch</DisplayName>
+      <Desc>Gian phòng của ta quả thực có thể nói là cái nhà ma, ở chỗ này thật không có vấn đề a.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ chênh lệch mà sắc mặt suy bại</StoryDesc>
+    </Text>
+    <Text Name="BedroomFengShuiExpect3">
+      <DisplayName>Phòng Gian Một Pháp Trụ</DisplayName>
+      <Desc>Căn phòng này phong thuỷ kỳ chênh lệch, thật không có cách nào ở.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ kỳ chênh lệch mà nhìn mặt giận dữ</StoryDesc>
+    </Text>
+    <Text Name="BedroomFengShuiExpect4">
+      <DisplayName>Phòng Gian Phong Thủy Hảo</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ cũng không tệ lắm, cái này khiến ta tâm tình vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ tốt mà một mặt vui mừng</StoryDesc>
+    </Text>
+    <Text Name="BedroomFengShuiExpect5">
+      <DisplayName>Cát Trạch</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ tương đối tốt, không phải hiểu công việc người bố trí không ra phòng như vậy.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ vô cùng tốt mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect9">
+      <DisplayName>Ủng Tễ Đích Phòng Gian</DisplayName>
+      <Desc>Gian phòng này thật sự là quá chật chội!</Desc>
+      <StoryDesc>Nguyên nhân chính là nhớ tới chen chúc gian phòng mà mặt mũi tràn đầy vẻ u sầu</StoryDesc>
+    </Text>
+    <Text Name="BedroomExpect10">
+      <DisplayName>Không Khoáng Đích Phòng Gian</DisplayName>
+      <Desc>Gian phòng kia trống rỗng, không quá dễ chịu.</Desc>
+      <StoryDesc>Nguyên nhân chính là mình trống trải gian phòng mà thấp giọng phàn nàn</StoryDesc>
+    </Text>
+    <Text Name="ClosedRoom">
+      <DisplayName>Xuất Bất Khứ</DisplayName>
+      <Desc>Gian phòng này không có cửa, ta bị nhốt rồi!</Desc>
+      <StoryDesc>Nguyên nhân chính là mình bị khốn đến gian phòng bên trong mà tức sùi bọt mép</StoryDesc>
+    </Text>
+    <Text Name="ClothesExpect1">
+      <DisplayName>Tao Cao Đích Y Phục</DisplayName>
+      <Desc>Ta chỉ có thể mặc như thế phế phẩm a?( Phẩm chất nhỏ hơn 30)</Desc>
+      <StoryDesc>Nguyên nhân chính là xuyên đơn sơ mà bất mãn</StoryDesc>
+    </Text>
+    <Text Name="ClothesExpect2">
+      <DisplayName>Hợp Thích Đích Y Trang</DisplayName>
+      <Desc>Y phục mặc rất vừa người.</Desc>
+      <StoryDesc>Nguyên nhân chính là xuyên vừa người mà vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="ClothesExpect3">
+      <DisplayName>Hoa Lệ Đích Y Trang</DisplayName>
+      <Desc>Cái này một bộ quần áo không riêng xuyên dễ chịu, hơn nữa nhìn đi lên phi thường xuất chúng.</Desc>
+      <StoryDesc>Nguyên nhân chính là xuyên hoa lệ mà mặt mày tỏa sáng</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect1">
+      <DisplayName>Ác Liệt Đích Hoàn Cảnh</DisplayName>
+      <Desc>Hoàn cảnh chung quanh thật là quá xấu xí, liền tên ăn mày cũng không nguyện ý ở lại đây.</Desc>
+      <StoryDesc>Nguyên nhân chính là chung quanh ác liệt hoàn cảnh mà một mặt chán ghét</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect2">
+      <DisplayName>Tạng Loạn Đích Hoàn Cảnh</DisplayName>
+      <Desc>Nơi này vừa dơ vừa loạn, để cho người ta rất bực bội.</Desc>
+      <StoryDesc>Nguyên nhân chính là chung quanh dơ dáy bẩn thỉu hoàn cảnh mà bực bội</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect3">
+      <DisplayName>Phổ Thông Đích Cảnh Quan</DisplayName>
+      <Desc>Nơi này phong cảnh cũng không tệ lắm.</Desc>
+      <StoryDesc>Nguyên nhân chính là chung quanh phổ thông hoàn cảnh mà khẽ gật đầu</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect4">
+      <DisplayName>Biệt Trí Đích Phong Cảnh</DisplayName>
+      <Desc>Độc đáo cảnh quan, để cho người ta cảnh đẹp ý vui.</Desc>
+      <StoryDesc>Vừa đắm chìm trong độc đáo phong cảnh bên trong</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect5">
+      <DisplayName>Nhân Gian Tuyệt Cảnh</DisplayName>
+      <Desc>Nơi đây phong cảnh thật sự là tuyệt mỹ, nhân gian khó tìm.</Desc>
+      <StoryDesc>Vừa bởi vì chung quanh tuyệt mỹ phong cảnh mà phát ra thở dài một tiếng</StoryDesc>
+    </Text>
+    <Text Name="BeautyExpect6">
+      <DisplayName>Uyển Như Tiên Cảnh</DisplayName>
+      <Desc>Nơi này chẳng lẽ là tiên cảnh a?</Desc>
+      <StoryDesc>Đang chìm say tại như tiên cảnh phong cảnh bên trong</StoryDesc>
+    </Text>
+    <Text Name="NeedFabao">
+      <DisplayName>Nhu Yếu Pháp Bảo</DisplayName>
+      <Desc>Đã nhập tiên đồ, sao có thể không có pháp bảo.</Desc>
+      <StoryDesc>Chính là bởi vì không có pháp bảo mà cảm thấy bất mãn</StoryDesc>
+    </Text>
+    <Text Name="NeedWeapon">
+      <DisplayName>Nhu Yếu Vũ Khí</DisplayName>
+      <Desc>Ta cần một kiện vũ khí phòng thân giết địch.</Desc>
+      <StoryDesc>Chính là bởi vì không có vũ khí mà cảm thấy bất an</StoryDesc>
+    </Text>
+    <Text Name="Jingguai_HappyHuman">
+      <DisplayName>Hóa Thân Vi Nhân</DisplayName>
+      <Desc>Ta.. Ta biến thành người? Ta rốt cục biến thành người rồi!!</Desc>
+      <StoryDesc>Đang vì hóa thân thành người mà cao hứng</StoryDesc>
+    </Text>
+  </List>
+</Texts>

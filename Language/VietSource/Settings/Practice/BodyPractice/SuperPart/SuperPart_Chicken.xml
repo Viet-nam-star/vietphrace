@@ -1,0 +1,25 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Chicken_1">
+      <Prefix>Đại Nhật</Prefix>
+      <Suffix>Thần Châm</Suffix>
+      <Desc>Kê Yêu huyết mạch trong truyền thừa bí thể, ngưng tụ Cửu Dương chi lực hội tụ ở mỏ, lại giao phó phá diệt chi lực. Dùng cái này phát động mổ kích, mười phần am hiểu đánh tan Linh Khí Hộ Thuẫn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản đại lượng đề cao bí thể uy lực \n Đại lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Chicken_2">
+      <Prefix>Trời dương chân hình</Prefix>
+      <Suffix>Quan</Suffix>
+      <Desc>Kê Yêu huyết mạch trong truyền thừa bí thể, lấy Thái Dương chi lực rèn luyện đỉnh đầu bảo quan, luyện thành này thuật, thì tôi thể thời điểm làm ít công to.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Lượng lớn đề cao Luyện Thể giả tôi thể tốc độ</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Chicken_3">
+      <Prefix>Ngũ sắc</Prefix>
+      <Suffix>Thần Quang</Suffix>
+      <Desc>Kê Yêu huyết mạch trong truyền thừa bí thể, nguyên hình chính là Khổng Tước Yêu Thánh lĩnh ngộ tiên thiên Ngũ Hành Chi Đạo luyện không có rễ lông đuôi, một khi luyện thành, không có gì không xoát.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Lượng lớn đề cao bí thể pháp bảo trấn áp tỉ lệ</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

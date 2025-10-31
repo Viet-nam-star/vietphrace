@@ -1,0 +1,22 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Panda_1">
+      <Prefix>Hỗn Nguyên</Prefix>
+      <Suffix>Thể</Suffix>
+      <Desc>Thượng cổ mạch yêu huyết mạch bên trong lưu truyền hạ bí thể, lấy âm dương chi lực rèn luyện thân thể, thống hợp quanh thân thật khí, hợp hình mà đụng, vạn vật đều nát.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trên diện rộng đề cao bí thể uy lực \n Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản trên diện rộng đề cao bí thể uy lực \n Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+    </Text>
+    <Text Name="SuperPart_Panda_2">
+      <Prefix>Âm Dương</Prefix>
+      <Suffix>Bão</Suffix>
+      <Desc>Thượng cổ mạch yêu huyết mạch bên trong lưu truyền hạ bí thể, cực kì am hiểu trấn áp pháp bảo. Lấy âm chi lực rèn luyện cánh tay trái, dương chi lực rèn luyện cánh tay phải, âm dương chi lực vận chuyển hai tay như thiên địa cối xay giảo hợp, đem địch nhân hóa thành bột mịn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trên diện rộng đề cao bí thể uy lực \n Đại lượng đề cao bí thể pháp bảo trấn áp suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản trên diện rộng đề cao bí thể uy lực \n Lượng lớn đề cao bí thể pháp bảo trấn áp suất</Levels.1.Desc>
+    </Text>
+  </List>
+</Texts>

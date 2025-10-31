@@ -1,0 +1,92 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Pessimism">
+      <DisplayName>Bi Quan</DisplayName>
+      <Desc>Người này rất bi quan, luôn luôn nghĩ đến chuyện không tốt.</Desc>
+    </Text>
+    <Text Name="Optimistic">
+      <DisplayName>Nhạc Quan</DisplayName>
+      <Desc>Người này rất lạc quan, có thể tự mình đùa mình vui vẻ.</Desc>
+    </Text>
+    <Text Name="Numbness">
+      <DisplayName>Ma Mộc</DisplayName>
+      <Desc>Bôn ba tại sinh hoạt để tinh thần của người này đã chết lặng, [IT] Sẽ không suy nghĩ, cũng sẽ không bởi vì cảm xúc quá thấp mà biếng nhác.</Desc>
+    </Text>
+    <Text Name="Sensitive">
+      <DisplayName>Mẫn Cảm</DisplayName>
+      <Desc>[IT] Đối thế giới tràn ngập hiếu kì, đối không thú vị sinh hoạt nhất là không thể chịu đựng.</Desc>
+    </Text>
+    <Text Name="Enthusiasm">
+      <DisplayName>Nhiệt Tình</DisplayName>
+      <Desc>[IT] Đối tất cả mọi người rất nhiệt tình.</Desc>
+    </Text>
+    <Text Name="Distrust">
+      <DisplayName>Lãnh Mạc</DisplayName>
+      <Desc>[IT] Không tin người cùng nhân chi ở giữa có thật tình cảm, đối với người nào đều không tin mặc cho.</Desc>
+    </Text>
+    <Text Name="Strong">
+      <DisplayName>Kiên Cường</DisplayName>
+      <Desc>[IT] Ý chí mười phần kiên định, càng có thể nhẫn nại thống khổ.</Desc>
+    </Text>
+    <Text Name="Weak">
+      <DisplayName>Nhu Nhược</DisplayName>
+      <Desc>[IT] Chưa từng nếm qua khổ gì, rất nhỏ đau đớn đều để [IT] Không thể chịu đựng được.</Desc>
+    </Text>
+    <Text Name="BadMentality">
+      <DisplayName>Tâm Phù Khí Táo</DisplayName>
+      <Desc>[IT] Luôn luôn phập phồng không yên, tĩnh không nổi tâm làm việc.</Desc>
+    </Text>
+    <Text Name="GoodMentality">
+      <DisplayName>Tâm Như Chỉ Thủy</DisplayName>
+      <Desc>[IT] Tâm thái vô cùng tốt, không lấy vật vui không lấy mình buồn.</Desc>
+    </Text>
+    <Text Name="Rugged">
+      <DisplayName>Thô Tâm</DisplayName>
+      <Desc>[IT] Làm việc tùy tiện, luôn luôn rất nhanh làm xong, không cầu chi tiết.</Desc>
+    </Text>
+    <Text Name="Careful">
+      <DisplayName>Tế Tâm</DisplayName>
+      <Desc>[IT] Làm việc mười phần cẩn thận, mà lại rất cẩn thận, làm chậm, nhưng là làm tốt.</Desc>
+    </Text>
+    <Text Name="Lazy">
+      <DisplayName>Lại Nọa</DisplayName>
+      <Desc>[IT] Rất lười, không muốn làm sống.</Desc>
+    </Text>
+    <Text Name="Industrious">
+      <DisplayName>Cần Khoái</DisplayName>
+      <Desc>[IT] Rất chịu khó, làm việc rất có năng suất.</Desc>
+    </Text>
+    <Text Name="Feminization">
+      <DisplayName>Nương Pháo</DisplayName>
+      <Desc>[IT] Mặc dù là nam tử, nhưng là làm việc nói chuyện lại rất nương nương khang.</Desc>
+    </Text>
+    <Text Name="Masculinity">
+      <DisplayName>Nữ Hán Tử</DisplayName>
+      <Desc>[IT] Mặc dù là nữ tử, nhưng lại có nam tử tính cách diễn xuất.</Desc>
+    </Text>
+    <Text Name="Affinity">
+      <DisplayName>Thân Hòa</DisplayName>
+      <Desc>Người này có một loại để cho người ta tới thân cận mị lực.</Desc>
+    </Text>
+    <Text Name="Cruel">
+      <DisplayName>Tàn Khốc</DisplayName>
+      <Desc>Người này là người hà khắc, để cho người ta rất không thoải mái.</Desc>
+    </Text>
+    <Text Name="HeartKnot">
+      <DisplayName>Tâm Kết</DisplayName>
+      <Desc>Người này có rất nặng khúc mắc, cả ngày buồn bực, giấc ngủ không tốt, bị ác mộng bối rối.</Desc>
+    </Text>
+    <Text Name="Depressed">
+      <DisplayName>Tiêu Trầm</DisplayName>
+      <Desc>Kinh lịch trọng đại tình cảm đả kích, người này lâu dài giới hạn trong tinh thần sa sút bên trong, không cách nào giải thoát.</Desc>
+    </Text>
+    <Text Name="Anatman">
+      <DisplayName>Thiên Nhân Hợp Nhất</DisplayName>
+      <Desc>Tâm tình của người nọ tu vi đã tới không ta chi cảnh.</Desc>
+    </Text>
+    <Text Name="FearFlame">
+      <DisplayName>Úy Hỏa</DisplayName>
+      <Desc>Người này đặc biệt sợ hãi hỏa diễm, không cách nào xử lí cùng lửa liên hệ công việc.</Desc>
+    </Text>
+  </List>
+</Texts>

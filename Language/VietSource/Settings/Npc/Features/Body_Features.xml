@@ -1,0 +1,147 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="FacialScar">
+      <DisplayName>Kiểm Bộ Ba Ngân</DisplayName>
+      <Desc>Một đạo dữ tợn vết sẹo lưu tại trên mặt.</Desc>
+    </Text>
+    <Text Name="UglyFace1">
+      <DisplayName>Diện Tương Sửu Lậu</DisplayName>
+      <Desc>Người này dáng dấp rất xấu, để cho người ta chán ghét.</Desc>
+    </Text>
+    <Text Name="UglyFace2">
+      <DisplayName>Sửu Lậu Chí Cực</DisplayName>
+      <Desc>Người này dáng dấp không thành hình người, để cho người ta nhìn mà phát khiếp.</Desc>
+    </Text>
+    <Text Name="BeautifulFace1">
+      <DisplayName>Dung Mạo Tuấn Mỹ</DisplayName>
+      <Desc>Khuôn mặt người nọ tuấn mỹ dị thường.</Desc>
+    </Text>
+    <Text Name="BeautifulFace2">
+      <DisplayName>Kinh Thế Mỹ Mạo</DisplayName>
+      <Desc>Khuôn mặt người nọ tuấn mỹ dị thường.</Desc>
+    </Text>
+    <Text Name="OldViscusInjury">
+      <DisplayName>Tạng Phủ Cựu Tổn</DisplayName>
+      <Desc>Người này tạng phủ nhận qua trọng thương, chậm chạp không thể khỏi hẳn.</Desc>
+    </Text>
+    <Text Name="CrippleLeft">
+      <DisplayName>Qua Thối ( Tả )</DisplayName>
+      <Desc>Người này chân trái bởi vì bệnh dữ mà không quá linh hoạt.</Desc>
+    </Text>
+    <Text Name="CrippleRight">
+      <DisplayName>Qua Thối ( Hữu )</DisplayName>
+      <Desc>Người này đùi phải bởi vì bệnh dữ mà không quá linh hoạt.</Desc>
+    </Text>
+    <Text Name="BanLeftTibia">
+      <DisplayName>Đoạn Thối ( Tả )</DisplayName>
+      <Desc>Người này đùi phải gãy mất</Desc>
+    </Text>
+    <Text Name="BanRightTibia">
+      <DisplayName>Đoạn Thối ( Hữu )</DisplayName>
+      <Desc>Người này đùi phải gãy mất</Desc>
+    </Text>
+    <Text Name="BanLeftScapula">
+      <DisplayName>Đoạn Tí ( Tả )</DisplayName>
+      <Desc>Tay trái của người nọ sóng vai gãy mất</Desc>
+    </Text>
+    <Text Name="BanRightScapula">
+      <DisplayName>Đoạn Tí ( Hữu )</DisplayName>
+      <Desc>Tay phải của người nọ sóng vai gãy mất</Desc>
+    </Text>
+    <Text Name="Deaf">
+      <DisplayName>Nhĩ Lung</DisplayName>
+      <Desc>Người này có tiên thiên tai tật.</Desc>
+    </Text>
+    <Text Name="BanLeftEye">
+      <DisplayName>Hạt Nhãn ( Tả )</DisplayName>
+      <Desc>Mắt trái mù</Desc>
+    </Text>
+    <Text Name="BanRightEye">
+      <DisplayName>Hạt Nhãn ( Hữu )</DisplayName>
+      <Desc>Mắt phải mù</Desc>
+    </Text>
+    <Text Name="BanLeftEar">
+      <DisplayName>Nhĩ Lung ( Tả )</DisplayName>
+      <Desc>Tai trái điếc</Desc>
+    </Text>
+    <Text Name="BanRightEar">
+      <DisplayName>Nhĩ Lung ( Hữu )</DisplayName>
+      <Desc>Tai phải điếc</Desc>
+    </Text>
+    <Text Name="MeridianIncomplete">
+      <DisplayName>Kinh Mạch Tàn Khuyết</DisplayName>
+      <Desc>Người này trời sinh kinh mạch không trọn vẹn.</Desc>
+    </Text>
+    <Text Name="HealthOverdraft1">
+      <DisplayName>Thân Thể Thấu Chi</DisplayName>
+      <Desc>Người này tiêu hao thân thể, so với bình thường người đoản mệnh.</Desc>
+    </Text>
+    <Text Name="HealthOverdraft2">
+      <DisplayName>Thân Thể Suy Kiệt</DisplayName>
+      <Desc>Người này nghiêm trọng tiêu hao thân thể, so với bình thường người đoản mệnh rất nhiều.</Desc>
+    </Text>
+    <Text Name="HealthMaintain1">
+      <DisplayName>Bảo Dưỡng Lương Hảo</DisplayName>
+      <Desc>Người này rất hiểu bảo dưỡng, so với bình thường người trường thọ.</Desc>
+    </Text>
+    <Text Name="HealthMaintain2">
+      <DisplayName>Dưỡng Tôn Xử Ưu</DisplayName>
+      <Desc>Người này rất hiểu bảo dưỡng, so với bình thường người trường thọ rất nhiều.</Desc>
+    </Text>
+    <Text Name="ColdPatience">
+      <DisplayName>Nại Hàn</DisplayName>
+      <Desc>Người này lâu dài sinh hoạt tại rét lạnh địa khu, có thể rất tốt thích ứng rét lạnh.</Desc>
+    </Text>
+    <Text Name="HotPatience">
+      <DisplayName>Nại Nhiệt</DisplayName>
+      <Desc>Người này lâu dài sinh hoạt tại nóng bức địa khu, có thể rất tốt thích ứng nóng bức.</Desc>
+    </Text>
+    <Text Name="DarkPatience">
+      <DisplayName>Hỉ Hoan Hắc Ám</DisplayName>
+      <Desc>Người này thích hắc ám địa phương.</Desc>
+    </Text>
+    <Text Name="HighMan">
+      <DisplayName>Cao Đại</DisplayName>
+      <Desc>Người này thân hình so với bình thường người cao lớn rất nhiều, thân thể cường tráng để hắn quen thuộc dùng bạo lực giải quyết vấn đề.</Desc>
+    </Text>
+    <Text Name="LowMan">
+      <DisplayName>Ải Tiểu</DisplayName>
+      <Desc>Người này thân hình thấp bé, như cái hài đồng, thân thể nhỏ yếu để hắn càng quen thuộc suy nghĩ cùng quan sát đi giải quyết vấn đề.</Desc>
+    </Text>
+    <Text Name="NoHair">
+      <DisplayName>Quang Đầu</DisplayName>
+      <Desc>Người này không có tóc.</Desc>
+    </Text>
+    <Text Name="LeftHanded">
+      <DisplayName>Tả Phiết Tử</DisplayName>
+      <Desc>Người này quen thuộc sử dụng tay trái.</Desc>
+    </Text>
+    <Text Name="Mute">
+      <DisplayName>Ách Ba</DisplayName>
+      <Desc>Người này không cách nào cùng người khác giao lưu</Desc>
+    </Text>
+    <Text Name="BanRightMiddleFinger">
+      <DisplayName>Đoạn Thủ Chỉ</DisplayName>
+    </Text>
+    <Text Name="RunFast">
+      <DisplayName>Bộ Lý Như Phi</DisplayName>
+      <Desc>Người này đi đứng nhẹ nhàng, đi như bay.</Desc>
+    </Text>
+    <Text Name="Indigestion">
+      <DisplayName>Tiêu Hóa Bất Lương</DisplayName>
+      <Desc>Người này dạ dày không tốt, đối đồ ăn hấp thu chênh lệch.</Desc>
+    </Text>
+    <Text Name="IronStomach">
+      <DisplayName>Thiết Vị</DisplayName>
+      <Desc>Người này trời sinh thể chất dị thường, đối đồ ăn hấp thu đặc biệt tốt.</Desc>
+    </Text>
+    <Text Name="GoodEyesight">
+      <DisplayName>Thị Lực Hảo</DisplayName>
+      <Desc>Người này ánh mắt rất tốt, có thể nhìn rất xa.</Desc>
+    </Text>
+    <Text Name="ShallowSleep">
+      <DisplayName>Thiển Thụy Miên</DisplayName>
+      <Desc>Người này không nỡ ngủ.</Desc>
+    </Text>
+  </List>
+</Texts>

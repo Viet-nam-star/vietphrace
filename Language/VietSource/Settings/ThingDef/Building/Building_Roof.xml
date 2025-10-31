@@ -1,0 +1,27 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="CaveRoof" sParam="Building">
+      <ThingName>Sơn Động Đỉnh</ThingName>
+    </Text>
+    <Text Name="YaoRoof" sParam="Building">
+      <Desc>Nóc nhà, vẻn vẹn trang trí, cũng sẽ không ảnh hưởng phong thuỷ.</Desc>
+      <ThingName>Ốc Đỉnh</ThingName>
+    </Text>
+    <Text Name="WoodRoof" sParam="Building">
+      <ThingName>Ốc Đỉnh</ThingName>
+      <Desc>Nóc nhà, vẻn vẹn trang trí, cũng sẽ không ảnh hưởng phong thuỷ.</Desc>
+    </Text>
+    <Text Name="StoneRoof" sParam="Building">
+      <ThingName>Ốc Đỉnh</ThingName>
+      <Desc>Nóc nhà, vẻn vẹn trang trí, cũng sẽ không ảnh hưởng phong thuỷ.</Desc>
+    </Text>
+    <Text Name="WoodRoof_SpringFestival" sParam="Building">
+      <ThingName>Ốc Đỉnh - Nghênh Xuân</ThingName>
+      <Desc>Tết xuân đặc cung nóc nhà, tăng thêm vui mừng khí tức, vẻn vẹn trang trí, cũng sẽ không ảnh hưởng phong thuỷ.</Desc>
+    </Text>
+    <Text Name="StoneRoof_SpringFestival" sParam="Building">
+      <ThingName>Ốc Đỉnh - Nạp Phúc</ThingName>
+      <Desc>Tết xuân đặc cung nóc nhà, tăng thêm vui mừng khí tức, vẻn vẹn trang trí, cũng sẽ không ảnh hưởng phong thuỷ.</Desc>
+    </Text>
+  </List>
+</Texts>

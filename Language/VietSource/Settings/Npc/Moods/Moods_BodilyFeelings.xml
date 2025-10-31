@@ -1,0 +1,149 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Temperature1">
+      <DisplayName>Cực Hàn</DisplayName>
+      <Desc>Vượt qua cực hạn lạnh, muốn bị chết rét.</Desc>
+      <StoryDesc>Đang bị đông lạnh đến thần chí không rõ</StoryDesc>
+    </Text>
+    <Text Name="Temperature2">
+      <DisplayName>Hàn Lãnh</DisplayName>
+      <Desc>Thật rất lạnh, lạnh đến chịu không được.</Desc>
+      <StoryDesc>Chính âm thầm chửi mắng cái này giá lạnh, chính liều mạng run run thân thể lấy chống cự giá lạnh</StoryDesc>
+    </Text>
+    <Text Name="Temperature3">
+      <DisplayName>Lãnh</DisplayName>
+      <Desc>Lạnh quá, nhịn không được run lẩy bẩy.</Desc>
+      <StoryDesc>Lạnh đến muốn mạng, chính xoa xoa hai tay, chính run run thân thể lấy chống cự rét lạnh</StoryDesc>
+    </Text>
+    <Text Name="Temperature4">
+      <DisplayName>Hữu Điểm Lãnh</DisplayName>
+      <Desc>Hơi có chút lạnh.</Desc>
+      <StoryDesc>Chính nói thầm lấy có phải là nên thêm quần áo, chính là bởi vì cảm thấy có chút lạnh mà run lập cập</StoryDesc>
+    </Text>
+    <Text Name="Temperature5">
+      <DisplayName>Ôn Độ Thư Thích</DisplayName>
+      <Desc>Nhiệt độ không khí vừa vặn, để cho người ta thư sướng.</Desc>
+      <StoryDesc>Vừa bởi vì thoải mái dễ chịu nhiệt độ mà cảm thán một tiếng, mới vừa ở trong lòng khen một chút cái này dễ chịu thời tiết</StoryDesc>
+    </Text>
+    <Text Name="Temperature6">
+      <DisplayName>Hữu Điểm Nhiệt</DisplayName>
+      <Desc>Cảm thấy hơi nóng</Desc>
+      <StoryDesc>Vừa xoa xoa cái trán mồ hôi rịn, đang dùng tay tại bên tai quạt gió</StoryDesc>
+    </Text>
+    <Text Name="Temperature7">
+      <DisplayName>Nhiệt</DisplayName>
+      <Desc>Nóng quá, mồ hôi đầm đìa, thật không thoải mái.</Desc>
+      <StoryDesc>Vừa dùng ống tay áo lau mồ hôi nước, vừa xốc lên bị mồ hôi ướt nhẹp quần áo</StoryDesc>
+    </Text>
+    <Text Name="Temperature8">
+      <DisplayName>Viêm Nhiệt</DisplayName>
+      <Desc>Quá nóng, nóng chịu không được.</Desc>
+      <StoryDesc>Chính đại âm thanh chửi mắng cái này nóng bức nhiệt độ, vừa nhéo nhéo bị mồ hôi thấm ướt quần áo</StoryDesc>
+    </Text>
+    <Text Name="Temperature9">
+      <DisplayName>Chích Nhiệt</DisplayName>
+      <Desc>Để cho người ta sụp đổ nhiệt độ cao, muốn bị nóng đến chết rồi.</Desc>
+      <StoryDesc>Đang bị nóng đến ý thức mơ hồ</StoryDesc>
+    </Text>
+    <Text Name="Light1">
+      <DisplayName>Thứ Nhãn</DisplayName>
+      <Desc>Sáng quá, sáng đến con mắt không mở ra được.</Desc>
+      <StoryDesc>Đang dùng tay che khuất mãnh liệt này tia sáng, chính là bởi vì chướng mắt tia sáng mà nước mắt chảy ròng</StoryDesc>
+    </Text>
+    <Text Name="Light2">
+      <DisplayName>Hoảng Nhãn</DisplayName>
+      <Desc>Thật mạnh chỉ riêng, con mắt khó chịu, thấy không rõ.</Desc>
+      <StoryDesc>Chính là bởi vì ánh sáng sáng ngời mà híp mắt, vừa mới vuốt vuốt bị lắc choáng con mắt</StoryDesc>
+    </Text>
+    <Text Name="Light3">
+      <DisplayName>Hôn Ám</DisplayName>
+      <Desc>Tia sáng không phải rất sung túc, thấy không rõ lắm.</Desc>
+      <StoryDesc>Nguyên nhân chính là lờ mờ tia sáng mà mở to hai mắt, ngay tại nói thầm nếu là sáng một điểm liền tốt</StoryDesc>
+    </Text>
+    <Text Name="Light4">
+      <DisplayName>Tất Hắc</DisplayName>
+      <Desc>Đưa tay không thấy được năm ngón, rất không tiện.</Desc>
+      <StoryDesc>Chính là bởi vì đen kịt một màu mà cẩn thận tìm tòi, ngay tại trong lòng chửi mắng làm sao liền cái đèn đều không có</StoryDesc>
+    </Text>
+    <Text Name="Light5">
+      <DisplayName>Hôn Ám</DisplayName>
+      <Desc>Lờ mờ hoàn cảnh, để cho ta cảm thấy an tâm.</Desc>
+      <StoryDesc>Chính là bởi vì lờ mờ hoàn cảnh mà cảm giác an tâm, ngay tại hưởng thụ lấy cái này u ám thời gian</StoryDesc>
+    </Text>
+    <Text Name="Light6">
+      <DisplayName>Tất Hắc</DisplayName>
+      <Desc>Đưa tay không thấy được năm ngón, cảm thấy thật an toàn.</Desc>
+      <StoryDesc>Mới vừa ở đen kịt một màu bên trong phát ra thở dài thỏa mãn, ngay tại hưởng thụ lấy khó được hắc ám thời gian</StoryDesc>
+    </Text>
+    <Text Name="Pain1">
+      <DisplayName>Thống Bất Dục Sinh</DisplayName>
+      <Desc>Làm sao lại thống khổ như vậy, ta không bằng ngất đi tính toán......</Desc>
+      <StoryDesc>Chính là bởi vì kịch liệt đau nhức mà kêu rên, đang bị đau chết đi sống lại, đang bị đau lật qua lật lại</StoryDesc>
+    </Text>
+    <Text Name="Pain2">
+      <DisplayName>Kịch Thống</DisplayName>
+      <Desc>Không chịu nổi, quá đau, không chịu nổi......</Desc>
+      <StoryDesc>Chính cắn chặt hàm răng nhẫn thụ lấy đau đớn, nguyên nhân chính là đau đớn mà thấp giọng rên rỉ</StoryDesc>
+    </Text>
+    <Text Name="Pain3">
+      <DisplayName>Đông Thống Phi Thường</DisplayName>
+      <Desc>Thật đau quá, lúc nào có thể chịu quá khứ a......</Desc>
+      <StoryDesc>Vừa bởi vì đau đớn mà hít một hơi hơi lạnh, ngay tại âm thầm chịu đựng thống khổ</StoryDesc>
+    </Text>
+    <Text Name="Pain4">
+      <DisplayName>Đông Thống</DisplayName>
+      <Desc>Rất đau, khẽ cắn môi chịu nổi.</Desc>
+      <StoryDesc>Vừa bởi vì đau đớn mà nhếch nhếch miệng, chính nói thầm lấy đau quá</StoryDesc>
+    </Text>
+    <Text Name="Pain5">
+      <DisplayName>Vi Thống</DisplayName>
+      <Desc>Có đau một chút, không quá cao hứng......</Desc>
+      <StoryDesc>Vừa bởi vì đau đớn nhíu nhíu mày, vừa bởi vì đau đớn mà hít thở sâu mấy lần</StoryDesc>
+    </Text>
+    <Text Name="Consciousness1">
+      <DisplayName>Thần Chí Bất Thanh</DisplayName>
+      <Desc>Ta là ai, ta ở đâu...... Đến cùng chuyện gì xảy ra, đầu của ta......</Desc>
+      <StoryDesc>Trong đầu một đoàn đay rối</StoryDesc>
+    </Text>
+    <Text Name="Consciousness2">
+      <DisplayName>Đầu Hôn Não Trướng</DisplayName>
+      <Desc>Cảm giác trong đầu phảng phất một đoàn bột nhão, thật là để cho người ta khó chịu thể nghiệm.</Desc>
+      <StoryDesc>Chính là bởi vì hoa mắt váng đầu mà thở dài</StoryDesc>
+    </Text>
+    <Text Name="Consciousness3">
+      <DisplayName>Hôn Hôn Trầm Trầm</DisplayName>
+      <Desc>Cảm giác trong đầu giống như là rót chì, mê man, không có cách nào suy nghĩ.</Desc>
+      <StoryDesc>Chính cảm thấy đầu u ám, mười phần khó chịu</StoryDesc>
+    </Text>
+    <Text Name="Consciousness4">
+      <DisplayName>Vô Tinh Đả Thải</DisplayName>
+      <Desc>Không muốn động, đề không nổi kình......</Desc>
+      <StoryDesc>Chính là bởi vì không có tinh thần mà ngáp một cái</StoryDesc>
+    </Text>
+    <Text Name="GetWet">
+      <DisplayName>Y Phục Thấp Liễu</DisplayName>
+      <Desc>Có đem dù liền tốt.</Desc>
+      <StoryDesc>Vừa giật giật bị ướt đẫm quần áo, chính nói thầm làm sao liền cái dù đều không có</StoryDesc>
+    </Text>
+    <Text Name="DevilBlood">
+      <DisplayName>Ma Niệm</DisplayName>
+      <Desc>Trong lòng ta có vô số ma đầu la lên, bọn hắn giống như sói đói, đang điên cuồng cắn xé nội tâm của ta.</Desc>
+      <StoryDesc>Chính là bởi vì trong lòng vô tận ma niệm la lên mà đau khổ nhẫn nại</StoryDesc>
+    </Text>
+    <Text Name="DevilBlood_Satisfy">
+      <DisplayName>Tạm Thì Đích Mãn Túc</DisplayName>
+      <Desc>Vui vẻ, đây chính là vui vẻ, ta cảm nhận được trong lòng ma đầu phát ra thỏa mãn la lên.</Desc>
+      <StoryDesc>Vừa bởi vì trong lòng ma muốn thỏa mãn mà phát ra thở dài một tiếng</StoryDesc>
+    </Text>
+    <Text Name="DevilBlood_LianHun">
+      <DisplayName>Luyện Hồn</DisplayName>
+      <Desc>Linh hồn của ta tựa hồ lại bị xé nứt...... Trên thế giới này tại sao có thể có thống khổ như vậy.</Desc>
+      <StoryDesc>Chính là bởi vì linh hồn bị xé nứt mà thống khổ cắn chặt răng</StoryDesc>
+    </Text>
+    <Text Name="AfterAbsorbGong_6">
+      <DisplayName>Bị Đào Không</DisplayName>
+      <Desc>Cảm giác mình tu luyện có điểm gì là lạ, như bị móc rỗng.</Desc>
+      <StoryDesc>Chính là bởi vì thân thể không hiểu suy yếu mà cảm thấy buồn bực</StoryDesc>
+    </Text>
+  </List>
+</Texts>

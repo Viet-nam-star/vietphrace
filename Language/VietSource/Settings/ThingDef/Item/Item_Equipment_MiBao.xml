@@ -1,0 +1,336 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_MiBao_WuDuZhuXianSword" sParam="Item">
+      <ThingName>Ngũ Độc Tru Tiên Kiếm</ThingName>
+      <Desc>Bách độc chân kinh bên trong ghi chép tà môn phi kiếm. Lấy chín nhánh ngô đồng thần mộc hỗn hợp sáu sáu số lượng yêu linh huyết luyện chế Kiếm Thai, lại hái năm đầu xà yêu kịch độc Nguyên Thần mới có thể thành dụng cụ. Dùng cái này kiếm công người, kịch độc chi tức thậm chí có thể xuyên thấu qua Linh Khí Hộ Thuẫn trực tiếp đả thương người.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo vật này cũng đánh giết Nguyên Thần xà yêu 5 Chỉ</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi 15 Lần công kích người tu hành bản thể, sẽ xuyên thấu hộ thuẫn tạo thành ngoài định mức tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_BaiLingZhanXianSword" sParam="Item">
+      <ThingName>Bách Linh Trảm Tiên Kiếm</ThingName>
+      <Desc>Thượng cổ năm đài kiếm phái truyền lại luyện kiếm chi pháp, lấy mười cái Linh Tinh tan Huyền Tẫn chi châu thành Kiếm Thai, lại lấy trăm tên sinh linh linh tính tế kiếm mà thành. Kiếm này mỗi lần tế ra, linh tính sẽ dần dần tăng cường, uy lực cũng sẽ đồng bộ đề cao, thẳng đến một lần nữa rót vào linh khí mới thôi.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai đánh giết 100 Cái sinh linh</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Phi kiếm mỗi phi hành 1 Giây, cơ sở uy lực liền đề cao 1%, trở về sau thanh không.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ShiErShaShenMoLingSha" sParam="Item">
+      <ThingName>Thập Nhị Sát Thần Ma Linh Sa</ThingName>
+      <Desc>Bách độc chân kinh bên trong ghi chép ác độc pháp bảo, lấy mấy ngàn cân lửa Đồng Sa hàn tinh cát hỗn hợp năm loại Thiên Địa linh dịch hợp luyện vì một túi nhỏ linh cát, lại lấy mười hai tên Nguyên Thần tu vi sinh linh làm tế phẩm kích phát hung tính. Ngự sử bảo vật này nhưng ô uế đối phương pháp bảo, làm cho một đoạn thời gian không cách nào tế ra.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai đánh giết 12 Tên Nguyên Thần sinh linh</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi công kích cùng một cái pháp bảo 12 Lần, có thể dùng mất đi hiệu lực, tiếp tục thời gian cùng nó phẩm giai có quan hệ.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianMoHuaXueShenDao" sParam="Item">
+      <ThingName>Thiên Ma Hóa Huyết Thần Đao</ThingName>
+      <Desc>Truyền lại từ Ma Giới tà môn pháp bảo, cần trước rút ra mấy ngàn cân lửa đồng tinh hoa luyện vì phôi thai, lại hỗn hợp 27 Tên nam tính sinh linh chi Nguyên Dương rèn luyện thành linh. Ngự bảo vật này lúc, tự thân khỏe mạnh càng ác liệt, pháp bảo uy lực càng cao.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo bảo vật phôi thai đánh giết 27 Nam tính sinh linh</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Khỏe mạnh giá trị mỗi thấp 1%, pháp bảo uy lực gia tăng 5%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_YinHunZhu" sParam="Item">
+      <ThingName>Ẩm Hồn Châu</ThingName>
+      <Desc>Cổ đại Ma Môn Huyết Hồn Tông sở truyền bí bảo, trước lấy 9 Mai Huyền Tẫn Châu lấy oán niệm làm dẫn hợp luyện vì một tiểu cầu, đang mượn 36 Đạo Nguyên Thần tu vi sinh linh tính mệnh rèn luyện thành linh. Dùng cái này châu đánh giết sinh linh nhưng từng bước tỉnh lại hung tính, mỗi giết một người đều sẽ đề cao 1 Thành uy lực, nhiều nhất 36 Tầng. Nhưng mà nếu như 1 Nhật chưa uống máu liền sẽ một lần nữa rơi vào trạng thái ngủ say.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai đánh giết 36 Cái Nguyên Thần sinh linh</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi đánh giết một cái sinh linh uy lực đề cao một thành, tối cao 36 Tầng. Nếu như 1 Nhật chưa uống máu liền sẽ hiệu quả về không.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_JiuTianYuanYangChi" sParam="Item">
+      <ThingName>Cửu Thiên Nguyên Dương Xích</ThingName>
+      <Desc>Xiển Xiển Giáo Kim Tiên Quảng Thành Tử truyền lại chi hộ đạo chi bảo, trên đó ẩn chứa chín đóa kim hoa một đạo tử khí, mỗi đóa kim hoa vì một viên tinh tủy tinh hoa cô đọng, một đạo tử khí lại là thiên kiếp chi tức luyện thành. Tế ra bảo vật này mỗi công kích chín lần liền sẽ đối mục tiêu bản thể phát động một đạo Nguyên Dương chân khí công bản thể, uy lực doạ người.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Đối phôi thai linh túy 9 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi 9 Lần công kích sẽ đối mục tiêu địch nhân một lần phát động pháp thuật</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_LongXinYinYangGui" sParam="Item">
+      <ThingName>Long Tâm Âm Dương Khuê</ThingName>
+      <Desc>Từ Chúc Long lưu lại Nguyên Thần bên trong lĩnh ngộ bí bảo, bảo vật này lấy trăm cân mã não thêm Chúc Long âm dương bản nguyên cô đọng bản thể, lại mượn nhờ liên tục chín ngày tử buổi trưa thời điểm linh cơ biến hóa mới có thể thành linh. Có thể trên diện rộng đề cao đối hộ thể chi đạo lĩnh ngộ.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Tại giữa trưa hoặc là nửa đêm u túy thành công lại tiếp tục 9 Trời</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Hộ thể kỹ năng đề cao 10</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_DaiShenZhu" sParam="Item">
+      <ThingName>Đại Thân Châu</ThingName>
+      <Desc>Bách độc chân kinh truyền lại bí bảo, lấy một viên yêu thú Huyền Tẫn Châu làm cơ sở, tan lấy Ngũ Hành linh dược luyện thành bản thể, lại lấy linh túy chi thuật đem Ngũ Hành linh dược theo thứ tự tôi nhập châu bên trong. Vật này luyện thành tuy không công kích hộ ngự chi năng, nhưng lại có thể thay chết một lần, mười phần huyền diệu.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Nếm thử linh túy bảo vật 25 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Lấy vỡ vụn làm đại giá, ngăn cản một lần tử vong cũng khôi phục tất cả tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_QiJueShenZhen" sParam="Item">
+      <ThingName>Thâu Thiên Thất Tuyệt Châm</ThingName>
+      <Desc>Thượng Cổ tu sĩ vì cùng trời liều mạng mà luyện chế pháp bảo, lấy bảy loại thiên tài địa bảo phân biệt cô đọng bảy cái thần châm, lặp đi lặp lại rèn luyện đến hữu hình vô hình ở giữa, hợp lại làm một trở thành châm thai, lúc này bởi vì vật tính tương xung chôn vùi nguyên cớ, thần châm ngược lại như phàm vật. Cần lấy u túy chi pháp đem uy lực của nó dần dần một lần nữa kích phát, cuối cùng thành dụng cụ. Ngự sử bảo vật này, tự thân càng tiếp cận tuổi thọ thời hạn, uy lực càng mạnh.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Đem bảo vật thành công u túy 11 Lần.</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Người sử dụng càng tiếp cận tuổi thọ cực hạn pháp bảo uy lực lớn</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_XiXingShenSuo" sParam="Item">
+      <ThingName>Hấp Tinh Thần Toa</ThingName>
+      <Desc>Thượng cổ thái âm dạy bí truyền chi bảo, lấy hàn tinh chi tinh kết hợp giao long phần đuôi kinh lạc chế tạo thành phôi thai, lại lấy thiếu nữ tiên thiên chi tức uẩn dưỡng thành linh. Lấy bảo vật này phát động công kích, có thể đem tạo thành tổn thương một bộ phận chuyển thành pháp bảo tự thân linh khí.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Từ đồng nữ mang theo uẩn dưỡng một năm</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Tạo thành tổn thương 10% Sẽ bổ sung vì pháp bảo tự thân linh khí.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TaiYiFenGuangJian" sParam="Item">
+      <ThingName>Thái Ất Phân Quang Kiếm</ThingName>
+      <Desc>Thượng cổ đạo môn truyền lại thần kiếm. Tinh luyện ngàn cân ngọc thạch hỗn lấy trăm lượng mã não cô đọng Kiếm Thai, lấy thiên kiếp chi lực rèn luyện kiếm linh phân hoá. Tế ra sau kiếm quang sẽ phân hoá mấy đầu, thần diệu phi thường.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo bảo vật vượt qua 7 Lần phi thăng thiên kiếp</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi công kích 7 Lần, sinh ra 1 Đạo Kiếm Quang Phân Hóa, tiếp tục 7 Giây</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_WuqiLeiFu" sParam="Item">
+      <ThingName>Ngũ Khí Lôi Phù</ThingName>
+      <Desc>Huyền Nhất đạo cổ truyền bí bảo, lấy tiên thức thần niệm vẽ ấn phù, lại mượn nhờ Ngũ Hành thiên kiếp chi lực thành linh. Nhưng trên diện rộng đề cao đối thuật pháp chi đạo cảm ngộ..</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo bảo vật vượt qua Kim thuộc tính thiên kiếp</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.ActiveCondition.1.des>Mang theo bảo vật vượt qua Mộc thuộc tính thiên kiếp</Item.Fabao.ActiveCondition.1.des>
+      <Item.Fabao.ActiveCondition.2.des>Mang theo bảo vật vượt qua Thủy thuộc tính thiên kiếp</Item.Fabao.ActiveCondition.2.des>
+      <Item.Fabao.ActiveCondition.3.des>Mang theo bảo vật vượt qua Hỏa thuộc tính thiên kiếp</Item.Fabao.ActiveCondition.3.des>
+      <Item.Fabao.ActiveCondition.4.des>Mang theo bảo vật vượt qua Thổ thuộc tính thiên kiếp</Item.Fabao.ActiveCondition.4.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Thuật pháp kỹ năng đề cao 10</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_JinFabao" sParam="Item">
+      <ThingName>Tố Sắc Vân Giới Kỳ</ThingName>
+      <Desc>Thiên địa Ngũ Phương Kỳ một trong, lấy hung phượng kiên xương vì cán, yêu thú mềm dai da cùng Lang Gia quả ép chi tinh hoa vẽ vì mặt cờ, lại mượn nhất phẩm Thổ hệ Kim Đan thành đan lúc thiên địa chi lực thành linh. Lấy tuy là hàng nhái, nhưng y nguyên thần diệu phi thường. Bảo vật này đối Mộc thuộc tính khả tạo thành gấp bội tổn thương.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai kết thổ 1 Phẩm Kim Đan</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Đối Mộc thuộc tính mục tiêu tổn thương làm sâu sắc 100%</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_MuFabao" sParam="Item">
+      <ThingName>Thanh Liên Bảo Sắc Kỳ</ThingName>
+      <Desc>Thiên địa Ngũ Phương Kỳ một trong, lấy hung phượng kiên xương vì cán, yêu thú mềm dai da cùng mộc Khô Đằng ép chi tinh hoa vẽ vì mặt cờ, lại mượn nhất phẩm Thủy hệ Kim Đan thành đan lúc thiên địa chi lực thành linh. Tuy là hàng nhái, nhưng y nguyên thần diệu phi thường. Bảo vật này đối Thổ thuộc tính khả tạo thành gấp bội tổn thương.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai kết nước 1 Phẩm Kim Đan</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Đối Thổ thuộc tính mục tiêu tổn thương làm sâu sắc 100%</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ShuiFabao" sParam="Item">
+      <ThingName>Chân Vũ Tạo Điêu Kỳ</ThingName>
+      <Desc>Thiên địa Ngũ Phương Kỳ một trong, lấy hung phượng kiên xương vì cán, yêu thú mềm dai da cùng ngũ sắc Kim Liên ép chi tinh hoa vẽ vì mặt cờ, lại mượn nhất phẩm kim hệ Kim Đan thành đan lúc thiên địa chi lực thành linh. Tuy là hàng nhái, nhưng y nguyên thần diệu phi thường. Bảo vật này đối Hỏa thuộc tính khả tạo thành gấp bội tổn thương.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai kết kim 1 Phẩm Kim Đan</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Đối Hỏa thuộc tính mục tiêu tổn thương làm sâu sắc 100%</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_HuoFabao" sParam="Item">
+      <ThingName>Ly Địa Diễm Quang Kỳ</ThingName>
+      <Desc>Thiên địa Ngũ Phương Kỳ một trong, lấy hung phượng kiên xương vì cán, yêu thú mềm dai da cùng chu quả ép chi tinh hoa vẽ vì mặt cờ, lại mượn nhất phẩm Mộc hệ Kim Đan thành đan lúc thiên địa chi lực thành linh. Tuy là hàng nhái, nhưng y nguyên thần diệu phi thường. Bảo vật này đối Kim thuộc tính khả tạo thành gấp bội tổn thương.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai kết mộc 1 Phẩm Kim Đan</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Đối Kim thuộc tính mục tiêu tổn thương làm sâu sắc 100%</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TuFabao" sParam="Item">
+      <ThingName>Mậu Kỷ Hạnh Hoàng Kỳ</ThingName>
+      <Desc>Thiên địa Ngũ Phương Kỳ một trong, lấy hung phượng kiên xương vì cán, yêu thú mềm dai da cùng giả hoàng tinh ép chi tinh hoa vẽ vì mặt cờ, lại mượn nhất phẩm Hỏa hệ Kim Đan thành đan lúc thiên địa chi lực thành linh. Tuy là hàng nhái, nhưng y nguyên thần diệu phi thường. Bảo vật này đối Thủy thuộc tính khả tạo thành gấp bội tổn thương.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai kết lửa 1 Phẩm Kim Đan</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Đối Thủy thuộc tính mục tiêu tổn thương làm sâu sắc 100%</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_JinLianShenZuo" sParam="Item">
+      <ThingName>Kim Liên Thần Tọa</ThingName>
+      <Desc>Sớm đã di thất Phật tông hộ thân bí bảo, lấy ngũ sắc Kim Liên vì thai, luyện vào sáu sáu số lượng giao long huyền vảy, lấy bản thân tinh nguyên uẩn dưỡng linh tính mà thành. Bảo vật này linh khí dung lượng cực kỳ hùng hậu, tế ra về sau tuy không đả thương địch thủ chi năng, nhưng cũng hộ ngự quanh thân không thụ địch người phi kiếm xâm hại.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo bảo vật tiêu hao 10W Tinh nguyên</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Vờn quanh quanh thân sẽ không chủ động tiến công, chuyên chú phòng ngự.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TunLingShenJian" sParam="Item">
+      <ThingName>Thôn Linh Thần Tiễn</ThingName>
+      <Desc>Thượng cổ đạo môn phỏng chế nuốt Linh thú luyện chế kỳ bảo, bảo vật này lấy 2 Chi giao long Thiên Giác làm cơ sở, dung luyện vạn cân linh thạch rèn luyện mà thành. Ngự bảo vật này lúc tiêu hao linh khí càng nhiều, bảo vật này uy lực càng mạnh.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai tổng cộng tiêu hao 100000000 Điểm linh khí</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi tiêu hao 10000 Điểm linh khí, tổn thương đề cao 10%, tối cao đề cao 1000%. Pháp bảo bổ sung linh khí lúc thiết lập lại.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ShenNongDing" sParam="Item">
+      <ThingName>Thần Nông Đỉnh</ThingName>
+      <Desc>Nghe nói là mô phỏng thượng cổ Thần Nông luyện dược chi đỉnh chế, lấy ngàn lăng thần ngọc điêu mài thân đỉnh, hung phượng thật diễm ngọc vì hỏa chủng, lại dung hợp vạn cân linh tiên cỏ chi thuần hậu dược tính luyện thành. Khống chế bảo vật này lúc, dùng qua đan dược loại hình càng nhiều, càng có thể kích hoạt bảo vật này uy lực.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai luyện chế 36 Lô đan dược</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi dùng qua một loại đan dược, uy lực đề cao 5%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_QingNingFeiYu" sParam="Item">
+      <ThingName>Thanh Ninh Phi Vũ</ThingName>
+      <Desc>Từ dị giới bên trong lưu truyền ra bảo vật. Lấy hung phượng tẫn diệt chi vũ cùng che trời chi vũ hợp luyện, lại lấy vạn cân thanh tâm cỏ chi tinh hoa trung hoà hỏa khí cuối cùng thành thai. Sau đó lại cần tại ít ai lui tới, khí tức thanh tĩnh chỗ bế quan rèn luyện thành linh. Lấy bảo vật này công kích có khả năng kích phát thanh tĩnh chi tức phản hồi tự thân, giảm bớt 1 Giây điều tức thời gian.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai với thiên đỉnh điểm đóng quân 36 Trời</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi 2 Lần công kích sẽ giảm bớt 1 Giây kỹ năng CD.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_YuanShenXinJian" sParam="Item">
+      <ThingName>Nguyên Thần Tâm Kiếm</ThingName>
+      <Desc>Nghe nói là phật môn bí bảo, lấy phi thăng tiên nhân còn sót lại hài cốt làm hạch tâm, dung nhập 99 Thanh kiếm khí, lại lấy một viên kiếm tâm nhập định hơn trăm năm thành linh. Có thể trên diện rộng đề cao đối ngự kiếm chi đạo lĩnh ngộ.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo phôi thai nhập định 360 Năm</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Ngự kiếm kỹ năng đề cao 10</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZhuXianJian" sParam="Item">
+      <ThingName>Tru Tiên Kiếm</ThingName>
+      <Desc>Truyền lại từ thượng cổ thần kiếm, tuy là phỏng chế, nhưng y nguyên có được vô cùng lăng lệ chi sát cơ. Kiếm này lấy giao long chi Thiên Giác làm hạch tâm, chín cái tinh tủy cô đọng Kiếm Thai, ngũ hành thuộc tính kim, hấp thu trời Lôi Thành linh, cùng địch nhân phi kiếm pháp bảo đối bính có thể thành lần đề cao uy lực.( Trang bị sau phải khóa lấy nếm thử hấp thu lôi bạo thời tiết )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Hấp thu lôi bạo thời tiết 9 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Cùng pháp bảo đánh nhau chết sống lúc, tạo thành 1.5 Lần tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_LuXianJian" sParam="Item">
+      <ThingName>Lục Tiên Kiếm</ThingName>
+      <Desc>Truyền lại từ thượng cổ thần kiếm, tuy là phỏng chế, nhưng y nguyên có được vô cùng lăng lệ chi sát cơ. Kiếm này lấy giao long chi Thiên Giác làm hạch tâm, trăm cân hỏa tinh mỏ cô đọng Kiếm Thai, Ngũ Hành thuộc hỏa, hấp thu gió phơn thành linh, phát động công kích thường có cơ hội bộc phát linh cơ, tạo thành nhiều lần tổn thương.( Trang bị sau phải khóa lấy nếm thử hấp thu gió phơn thời tiết )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Hấp thu gió phơn thời tiết 9 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Tạo thành tổn thương lúc, có 10% Tỉ lệ tạo thành 5 Lần tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_XianXianJian" sParam="Item">
+      <ThingName>Hãm Tiên Kiếm</ThingName>
+      <Desc>Truyền lại từ thượng cổ thần kiếm, tuy là phỏng chế, nhưng y nguyên có được vô cùng lăng lệ chi sát cơ. Kiếm này lấy giao long chi Thiên Giác làm hạch tâm, chín nhánh ngô đồng thần mộc cô đọng Kiếm Thai, Ngũ Hành thuộc mộc, hấp thu chướng khí thành linh, phát động công kích lúc ngậm ăn mòn chi lực, có thể đối Linh Khí Hộ Thuẫn tạo thành ngoài định mức tổn thương.( Trang bị sau phải khóa lấy nếm thử hấp thu chướng khí thời tiết )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Hấp thu chướng khí thời tiết 9 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Công kích địch quân bản thể lúc, tạo thành 1.5 Lần tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_JueXianJian" sParam="Item">
+      <ThingName>Tuyệt Tiên Kiếm</ThingName>
+      <Desc>Truyền lại từ thượng cổ thần kiếm, tuy là phỏng chế, nhưng y nguyên có được vô cùng lăng lệ chi sát cơ. Kiếm này lấy giao long chi Thiên Giác làm hạch tâm, chín cái cột trụ trời cô đọng Kiếm Thai, Ngũ Hành thuộc thổ, hấp thu bão cát thành linh, phát động công kích thường có khả năng căn cứ vào đối phương linh khí nhiều ít tạo thành sát thương.( Trang bị sau phải khóa lấy nếm thử hấp thu bão cát thời tiết )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Hấp thu bão cát thời tiết 9 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Công kích địch quân bản thể thường có 1% Tỉ lệ ngoài định mức tạo thành mục tiêu trước mắt linh khí 30% Kèm theo tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianLangDing" sParam="Item">
+      <ThingName>Thiên Lang Văn Tu Đinh</ThingName>
+      <Desc>Truyền lại từ ngoại vực tà môn pháp bảo, lấy tiên nhân sau khi phi thăng còn sót lại chi tà niệm làm dẫn, cô đọng mộc Khô Đằng chi tinh hoa tại Yêu Lang răng nanh phía trên, lại lấy tự thân tinh huyết uẩn dưỡng linh tính. Khống chế bảo vật này đối địch, nhỏ như muỗi kêu cần, một khi phát động liền sẽ phân liệt thành 9 Đạo phân hình công kích địch nhân, ác độc phi thường.( Trang bị sau phải khóa lấy nuôi nấng tinh huyết )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Lấy tinh huyết nuôi nấng bảo vật 18 Lần</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi công kích 3 Lần, sinh ra 9 Đạo muỗi cần phân hình, tiếp tục 3 Giây.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianShu" sParam="Item">
+      <ThingName>Thiên Xu Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo uy lực.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo uy lực tăng thêm 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianQuan" sParam="Item">
+      <ThingName>Thiên Quyền Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo linh khí.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo linh khí tăng thêm 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianJi" sParam="Item">
+      <ThingName>Thiên Cơ Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo chống lại lui năng lực.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo chống lại lui 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianXuan" sParam="Item">
+      <ThingName>Thiên Tuyền Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo chuyển biến tốc độ.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo chuyển biến tốc độ 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_YuHeng" sParam="Item">
+      <ThingName>Ngọc Hành Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo linh khí tốc độ khôi phục.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo linh khí khôi phục 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_KaiYang" sParam="Item">
+      <ThingName>Khai Dương Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo đánh lui năng lực.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo đánh lui khoảng cách 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_YaoGuang" sParam="Item">
+      <ThingName>Dao Quang Kiếm</ThingName>
+      <Desc>Thượng cổ truyền lại Bắc Đẩu thần binh một trong, lấy giao long chi trảo dựa vào cúng thất tuần số lượng huyền thiết luyện thành Kiếm Thai, lại mượn nhờ Bắc Đẩu tinh lực cô đọng thành linh, có thể từ trên căn bản đề cao pháp bảo tốc độ phi hành.( Trang bị sau phải khóa lấy nếm thử hấp thu Bắc Đẩu tinh chỉ riêng )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Liên tục hấp thu 7 Trời Bắc Đẩu tinh chỉ riêng</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Từ trên căn bản đề cao tự thân pháp bảo tốc độ phi hành 30%.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_KuiHuaShenJian" sParam="Item">
+      <ThingName>Nhất Kiếm</ThingName>
+      <Desc>Quỳ Hoa luyện thần đại pháp truyền lại bí kiếm, lấy 3 Mai ngàn lăng thần ngọc điêu mài hợp lại mà thành, lại khảm nạm 1 Khỏa tạo hóa ngọc tử, hấp thu Vĩnh Dạ chưa hết chi tức thành linh. Dùng cái này kiếm đối địch, mỗi lần xuất kiếm kích thứ nhất có thể phát huy mấy lần uy lực.( Trang bị sau phải khóa lấy nếm thử hấp thu Vĩnh Dạ chi tức )</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Hấp thu 12 Lần Vĩnh Dạ khí tức</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Kiếm thứ nhất uy lực gia tăng 500%, pháp bảo bổ sung linh khí thiết lập lại.</Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZhuXianZhenTu" sParam="Item">
+      <ThingName>Tru Tiên Trận Đồ</ThingName>
+      <Desc>Ghi chép Tru Tiên kiếm trận trận đồ bí phổ, nghe đồn trận này chính là thượng cổ thứ nhất sát trận, không có gì bất diệt, không gì không phá.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_QiXingZhenTu" sParam="Item">
+      <ThingName>Bắc Đấu Chân Vũ Lục Ma Trận Đồ</ThingName>
+      <Desc>Ghi chép Bắc Đẩu Chân Vũ lục ma trận trận đồ bí phổ, nghe đồn trận này nhưng dẫn Bắc Đẩu phá vọng thần quang, có được thấm nhuần hết thảy diệt ma chi lực.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_TianDiWuFangZhenTu" sParam="Item">
+      <ThingName>Thiên Địa Ngũ Phương Bất Diệt Trận Đồ</ThingName>
+      <Desc>Ghi chép thiên địa ngũ phương bất diệt trận trận đồ bí phổ, nghe đồn trận này có thể thiên địa Ngũ Phương Kỳ bày ra bất diệt kết giới, hộ ngự chu thiên vạn giới.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_LiuYuZhenTu" sParam="Item">
+      <ThingName>Chư Thiên Lục Ngự Nghi Quỹ Tổng Đồ</ThingName>
+      <Desc>Ghi chép chư thiên lục ngự nghi quỹ tổng đồ trận đồ bí phổ, nghe đồn trận này chính là Thiên Đình lục ngự đình cung linh phân chi trận, bày ra có thể hóa nhân gian như tiên cảnh, khiến người tinh thần thanh minh không lo.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_LongXingZhenTu" sParam="Item">
+      <ThingName>Cửu Ngự Phú Long Hình Trận Đồ</ThingName>
+      <Desc>Ghi chép chín ngự phú hình rồng trận trận đồ bí phổ, nghe đồn trận này chính là Ngự Long chi trận, bày ra có thể mượn trợ long hồn thi triển một chút uy lực mạnh mẽ trận pháp thần thông.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_FengHunZhenTu" sParam="Item">
+      <ThingName>Chân Hoàng Vũ Kiếm Trận Đồ</ThingName>
+      <Desc>Ghi chép Chân Hoàng vũ kiếm trận trận đồ bí phổ, nghe đồn trận này chính là ngự phượng chi trận, bày ra có thể mượn trợ phượng hồn thi triển một chút uy lực mạnh mẽ trận pháp thần thông.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_YinYangZhenTu" sParam="Item">
+      <ThingName>Âm Dương Nhị Hành Trận Đồ</ThingName>
+      <Desc>Ghi chép âm dương hai đi thần trận trận đồ bí phổ, nghe đồn trận này khống chế đạo âm dương mà bố trí, âm dương tướng hóa, cực kỳ linh hoạt.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_SanYinZhenTu" sParam="Item">
+      <ThingName>Tam Âm Tam Tuyệt Trận Đồ</ThingName>
+      <Desc>Ghi chép tam âm Tam Tuyệt trận trận đồ bí phổ, nghe đồn trận này tụ thuần âm chi lực mà thành, dùng cái này ngự pháp, uy lực đại tăng.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_BaMenZhenTu" sParam="Item">
+      <ThingName>Bát Môn Thiên Kiếp Kiếm Trận Đồ</ThingName>
+      <Desc>Ghi chép tám môn thiên kiếp kiếm trận trận đồ bí phổ, nghe đồn trận này lấy tám môn lý lẽ thành trận, tiến có thể giết phạt, lui nhưng hộ thân, phi thường huyền diệu.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ShenMuZhenTu" sParam="Item">
+      <ThingName>Tiên Thiên Giáp Ất Mộc Thần Trận Đồ</ThingName>
+      <Desc>Ghi chép tiên thiên Giáp Ất mộc thần trận trận đồ bí phổ, nghe đồn trận này lấy nhưng tỉnh lại giữa thiên địa sinh sôi chi khí, khôi phục vạn vật.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MiBao_WuYueZhenTu" sParam="Item">
+      <ThingName>Ngũ Phong Trấn Quy Khư Trận Đồ</ThingName>
+      <Desc>Ghi chép ngũ phong trấn Quy Khư trận đồ bí phổ, nghe đồn trận này bày ra có thể ngũ phong chi hình trấn hộ một phương, lao không thể gãy.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ lĩnh hội trận đồ.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Wonder_BaBaoGongDe" sParam="Item">
+      <ThingName>Bát Bảo Công Đức Chi Tâm</ThingName>
+      <Desc>Bát Bảo Công Đức Trì bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_WanDaoZunFaZuo" sParam="Item">
+      <ThingName>Vạn Đạo Tôn Pháp Chi Tâm</ThingName>
+      <Desc>Vạn đạo tôn pháp tòa bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_QiQingQingTongShu" sParam="Item">
+      <ThingName>Thất Tình Chi Tâm</ThingName>
+      <Desc>Thất tình thanh đồng Kiến Mộc bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_ZhouTianXingDouPan" sParam="Item">
+      <ThingName>Chu Thiên Tinh Đấu Chi Tâm</ThingName>
+      <Desc>Chu Thiên Tinh Đấu trong mâm ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_WuLongXuanJinTa" sParam="Item">
+      <ThingName>Huyền Dương Chi Tâm</ThingName>
+      <Desc>Ngũ long Huyền Dương tháp bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_ShuShanJianChi" sParam="Item">
+      <ThingName>Kiếm Chi Tâm</ThingName>
+      <Desc>Thanh Liên kiếm trì bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_LingYuFeng" sParam="Item">
+      <ThingName>Linh Ngọc Chi Tâm</ThingName>
+      <Desc>Linh Ngọc phong bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_WanGuXieFaTan" sParam="Item">
+      <ThingName>Vạn Cốt Chi Tâm</ThingName>
+      <Desc>Vạn xương tà pháp trong vò ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_XuanCiTianKeng" sParam="Item">
+      <ThingName>Huyền Từ Chi Tâm</ThingName>
+      <Desc>Huyền từ trong hố trời ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_QiShaShenBei" sParam="Item">
+      <ThingName>Thất Sát Chi Tâm</ThingName>
+      <Desc>Thất Sát thần bia bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_XuanYinShengQuan" sParam="Item">
+      <ThingName>Huyền Âm Chi Tâm</ThingName>
+      <Desc>Huyền Âm thánh tuyền bên trong ngưng tụ tinh hoa chân ý, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_YaoZuYiHai" sParam="Item">
+      <ThingName>Yêu Tổ Di Hài</ThingName>
+      <Desc>Yêu Tổ di hài bên trong Yêu Tổ còn sót lại tinh thần ngưng tụ thể, cũng là huyền diệu căn bản vị trí.</Desc>
+    </Text>
+    <Text Name="Item_Wonder_QianKunLingJing" sParam="Item">
+      <ThingName>Càn Khôn Linh Tinh</ThingName>
+      <Desc>Một khối kỳ dị tinh thể, ẩn chứa trong đó có một cỗ huyền diệu không gian chi lực, tựa hồ có cái gì đặc biệt diệu dụng.</Desc>
+    </Text>
+  </List>
+</Texts>

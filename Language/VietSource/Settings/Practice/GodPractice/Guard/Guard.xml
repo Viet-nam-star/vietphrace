@@ -1,0 +1,294 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Guard_LeiBu_1">
+      <DisplayName>Lôi Công</DisplayName>
+      <Names>Huỳnh</Names>
+      <Desc>Chưởng khống lôi minh chi lực hộ pháp, cung phụng nhưng toàn diện đề cao các hạng năng lực, cũng ngoài định mức đề cao ngự khí kỹ năng đẳng cấp, pháp bảo uy lực, nhưng sẽ giảm xuống pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_2">
+      <DisplayName>Điện Mẫu</DisplayName>
+      <Names>Giang</Names>
+      <Desc>Chưởng khống tránh Điện Chi Lực hộ pháp, cung phụng nhưng toàn diện đề cao các hạng năng lực, cũng ngoài định mức đề cao ngự khí kỹ năng đẳng cấp, pháp bảo linh khí tốc độ khôi phục, nhưng sẽ giảm xuống pháp bảo uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_3">
+      <DisplayName>Vân Đình Thần Tương</DisplayName>
+      <Names>Thiểm</Names>
+      <Desc>Chưởng khống bố mây thao phong lực hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, cũng ngoài định mức đề cao hộ thể kỹ năng đẳng cấp, nhưng sẽ giảm xuống pháp bảo uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_4">
+      <DisplayName>Ngự Lôi Thần Tương</DisplayName>
+      <Names>Chấn</Names>
+      <Desc>Chưởng khống hóa mưa sinh Lôi chi lực hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, cũng ngoài định mức đề cao hộ thể kỹ năng đẳng cấp, nhưng sẽ giảm xuống pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_5">
+      <DisplayName>Liệt Khuyết Sử</DisplayName>
+      <Names>Cung</Names>
+      <Desc>Lôi bộ năm làm cho một, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức đề cao pháp bảo uy lực, pháp bảo linh khí, pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_6">
+      <DisplayName>Phích Lịch Sử</DisplayName>
+      <Names>Lôi</Names>
+      <Desc>Lôi bộ năm làm cho một, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức đề cao pháp bảo uy lực, nhưng sẽ giảm xuống hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_7">
+      <DisplayName>Thần Tiêu Sử</DisplayName>
+      <Names>Huyền</Names>
+      <Desc>Lôi bộ năm làm cho một, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức đề cao pháp bảo uy lực, thuật pháp uy lực, thuật pháp tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_8">
+      <DisplayName>Thiên Đô Sử</DisplayName>
+      <Names>Định</Names>
+      <Desc>Lôi bộ năm làm cho một, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức đề cao ngự khí kỹ năng đẳng cấp, thuật pháp kỹ năng đẳng cấp, hộ thể kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Guard_LeiBu_9">
+      <DisplayName>Ngọc Xu Sử</DisplayName>
+      <Names>Trụ</Names>
+      <Desc>Lôi bộ năm làm cho một, cung phụng nhưng trên diện rộng đề cao tuổi thọ cùng linh khí cực đại nhất, cũng tập được thần thông: Quy nhất xem.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_1">
+      <DisplayName>Thiên Nhân</DisplayName>
+      <Names>Đế</Names>
+      <Desc>Tám bộ chúng đứng đầu, cung phụng nhưng trên diện rộng toàn diện đề cao tất cả năng lực, cũng tập được thần thông: Thần tâm xem.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_2">
+      <DisplayName>Long Vương</DisplayName>
+      <Names>Long</Names>
+      <Desc>Tám bộ chúng bên trong chưởng khống hải dương chúng sinh chi vương, cung phụng nhưng chút ít đề cao tất cả năng lực, tập được thuật pháp: Ngự Long rít gào, cũng ngoài định mức đề cao thuật pháp kỹ năng đẳng cấp, thuật pháp uy lực, nhưng sẽ gấp bội đề cao thuật pháp tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_3">
+      <DisplayName>Dạ Xoa</DisplayName>
+      <Names>La</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu nhanh nhẹn cùng bí ẩn hộ pháp chi vương, cung phụng nhưng chút ít đề cao các hạng năng lực, tập được thuật pháp: Dạ Xoa huyết chú, cũng ngoài định mức đề cao thuật pháp uy lực, thuật pháp tiêu hao, giảm xuống thuật pháp ngâm xướng thời gian, điều tức thời gian.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_4">
+      <DisplayName>Càn Đạt Bà</DisplayName>
+      <Names>Huyễn</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu mờ mịt biến hóa chi hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, cũng ngoài định mức đề cao pháp bảo linh khí tốc độ khôi phục, giảm xuống thuật pháp linh khí tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_5">
+      <DisplayName>A Tu La</DisplayName>
+      <Names>Ma</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu giết chóc ác niệm chi hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, tập được thuật pháp: Tu La Kiếm, cũng ngoài định mức đề cao chiến đấu kỹ năng đẳng cấp, ngự khí kỹ năng đẳng cấp, thuật pháp kỹ năng đẳng cấp, hộ thể kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_6">
+      <DisplayName>Già Lâu La</DisplayName>
+      <Names>Bằng</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu thần uy trang nghiêm chi hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, cũng ngoài định mức đề cao ngự khí tốc độ phi hành, pháp bảo tốc độ, pháp bảo chuyển biến tốc độ.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_7">
+      <DisplayName>Khẩn Na La</DisplayName>
+      <Names>Nhạc</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu mỹ hảo yên tĩnh chi hộ pháp, cung phụng nhưng chút ít đề cao các hạng năng lực, tập được thuật pháp: Yên tĩnh, cũng ngoài định mức đề cao mị lực, tuổi thọ, linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Guard_BaBuZhong_8">
+      <DisplayName>Ma Hồ La Già</DisplayName>
+      <Names>Kiếp</Names>
+      <Desc>Tám bộ chúng bên trong đại biểu mặt đất chúng sinh chi vương, cung phụng nhưng chút ít đề cao các hạng năng lực, thu hoạch được thần thông: Quy nhất xem, cũng ngoài định mức đề cao hộ thuẫn kỹ năng đẳng cấp, hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_1">
+      <DisplayName>Thông U Phán Quan</DisplayName>
+      <Names>Lý</Names>
+      <Desc>U Minh thế giới chưởng quản sinh tử chi hộ pháp, cung phụng có thể đề cao tất cả năng lực, cũng thu hoạch được thần thông: Âm dương nghịch chuyển, ngoài định mức đề cao hộ ngự kỹ năng đẳng cấp, linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_2">
+      <DisplayName>Hắc Y Vô Thường</DisplayName>
+      <Names>Phạm</Names>
+      <Desc>U Minh thế giới câu hồn làm, cung phụng nhưng chút ít đề cao tất cả năng lực, tập được thuật pháp: Vô thường chi hộ, cũng ngoài định mức đề cao ngự khí kỹ năng đẳng cấp, pháp bảo uy lực, pháp bảo linh khí, pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_3">
+      <DisplayName>Bạch Bào Vô Thường</DisplayName>
+      <Names>Tạ</Names>
+      <Desc>U Minh thế giới câu hồn làm, cung phụng nhưng chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao thuật pháp kỹ năng đẳng cấp, thuật pháp uy lực, thuật pháp tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_4">
+      <DisplayName>Ngưu Đầu U Sử</DisplayName>
+      <Names>Ngưu</Names>
+      <Desc>U Minh thế giới người tuần tra, cung phụng nhưng chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao hộ thuẫn cường độ, pháp bảo uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_5">
+      <DisplayName>Mã Diện Quỷ Tương</DisplayName>
+      <Names>Mã</Names>
+      <Desc>U Minh thế giới người tuần tra, cung phụng nhưng chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao hộ thuẫn cường độ, thuật pháp uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_6">
+      <DisplayName>Dẫn Độ Nhân</DisplayName>
+      <Names>Mạnh</Names>
+      <Desc>U Minh thế giới Minh Hà dẫn độ người, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức thu hoạch được thần thông: Hoàn hồn thuật, ngoài định mức đề cao pháp bảo uy lực, thuật pháp uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_YouMing_7">
+      <DisplayName>Âm Sơn Vệ</DisplayName>
+      <Names>Hà</Names>
+      <Desc>U Minh thế giới Âm Sơn người thủ vệ, cung phụng có thể đề cao tuổi thọ cùng linh khí cực đại nhất, cũng ngoài định mức đề cao hộ thuẫn cường độ, cũng ngoài định mức thu hoạch được thần thông: Quy nhất xem.</Desc>
+    </Text>
+    <Text Name="Guard_Other_1">
+      <DisplayName>Tham Lang Tinh</DisplayName>
+      <Names>Lục</Names>
+      <Desc>Tinh tú chi linh, hung thần phi thường, cung phụng sẽ đề cao tất cả năng lực, cũng ngoài định mức tăng lên pháp bảo uy lực, uy lực pháp thuật, nhưng sẽ diện rộng hạ thấp tuổi thọ.</Desc>
+    </Text>
+    <Text Name="Guard_Other_2">
+      <DisplayName>Thất Sát Tinh</DisplayName>
+      <Names>Sát</Names>
+      <Desc>Tinh tú chi linh, hung thần phi thường, cung phụng sẽ đề cao tất cả năng lực, cũng ngoài định mức tăng lên pháp bảo uy lực, uy lực pháp thuật, nhưng sẽ diện rộng hạ thấp linh khí hạn mức cao nhất.</Desc>
+    </Text>
+    <Text Name="Guard_Other_3">
+      <DisplayName>Phá Quân Tinh</DisplayName>
+      <Names>Quân</Names>
+      <Desc>Tinh tú chi linh, hung thần phi thường, cung phụng sẽ đề cao tất cả năng lực, cũng ngoài định mức tăng lên pháp bảo uy lực, uy lực pháp thuật, nhưng sẽ diện rộng hạ thấp hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_Other_4">
+      <DisplayName>Xích Linh</DisplayName>
+      <Names>Xích</Names>
+      <Desc>Thượng cổ ngũ phương Ngũ Hành hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao pháp thuật kỹ năng đẳng cấp, uy lực pháp thuật.</Desc>
+    </Text>
+    <Text Name="Guard_Other_5">
+      <DisplayName>Bạch Linh</DisplayName>
+      <Names>Bạch</Names>
+      <Desc>Thượng cổ ngũ phương Ngũ Hành hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao pháp bảo kỹ năng đẳng cấp, pháp bảo uy lực, pháp bảo linh khí hạn mức cao nhất, pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_Other_6">
+      <DisplayName>Hoàng Linh</DisplayName>
+      <Names>Cơ</Names>
+      <Desc>Thượng cổ ngũ phương Ngũ Hành hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao hộ thể kỹ năng đẳng cấp, hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_Other_7">
+      <DisplayName>Hắc Linh</DisplayName>
+      <Names>Trấp</Names>
+      <Desc>Thượng cổ ngũ phương Ngũ Hành hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao khí cảm.</Desc>
+    </Text>
+    <Text Name="Guard_Other_8">
+      <DisplayName>Thanh Linh</DisplayName>
+      <Names>Linh</Names>
+      <Desc>Thượng cổ ngũ phương Ngũ Hành hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Guard_Other_9">
+      <DisplayName>Hải Linh</DisplayName>
+      <Names>Uông</Names>
+      <Desc>Không biết truyền lại từ loại nào thần đạo hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao thuật pháp uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_Other_10">
+      <DisplayName>Sơn Linh</DisplayName>
+      <Names>Thái</Names>
+      <Desc>Dãy núi hộ pháp chi linh, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức tăng lên hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_Other_11">
+      <DisplayName>Hoa Linh</DisplayName>
+      <Names>Hương</Names>
+      <Desc>Bách hoa hộ pháp chi linh, cung phụng sẽ chút ít đề cao tất cả năng lực, tập được thuật pháp: Vạn hoa chú, cũng ngoài định mức đề cao linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Guard_Other_12">
+      <DisplayName>Cự Linh</DisplayName>
+      <Names>Sùng</Names>
+      <Desc>Thân phụ cự lực hộ pháp, cung phụng sẽ chút ít đề cao tất cả năng lực, cũng ngoài định mức đề cao pháp bảo đánh lui năng lực, pháp bảo chống lại lui năng lực.</Desc>
+    </Text>
+    <Text Name="Guard_Base_1">
+      <DisplayName>Kim Tinh</DisplayName>
+      <Names>Nhận</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo kỹ năng đẳng cấp, pháp bảo uy lực, pháp bảo linh khí hạn mức cao nhất, pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_Base_2">
+      <DisplayName>Mộc Tinh</DisplayName>
+      <Names>Diệp</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Guard_Base_3">
+      <DisplayName>Thủy Tinh</DisplayName>
+      <Names>Lưu</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao khí cảm.</Desc>
+    </Text>
+    <Text Name="Guard_Base_4">
+      <DisplayName>Hỏa Tinh</DisplayName>
+      <Names>Diễm</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp thuật kỹ năng đẳng cấp, uy lực pháp thuật.</Desc>
+    </Text>
+    <Text Name="Guard_Base_5">
+      <DisplayName>Thổ Tinh</DisplayName>
+      <Names>Trần</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao hộ thể kỹ năng đẳng cấp, hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_Base_6">
+      <DisplayName>Thổ Sát</DisplayName>
+      <Names>Tham</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao tuổi thọ.</Desc>
+    </Text>
+    <Text Name="Guard_Base_7">
+      <DisplayName>Mộc Sát</DisplayName>
+      <Names>Linh</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao lớn nhất linh khí giá trị.</Desc>
+    </Text>
+    <Text Name="Guard_Base_8">
+      <DisplayName>Kim Sát</DisplayName>
+      <Names>Diệt</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo uy lực.</Desc>
+    </Text>
+    <Text Name="Guard_Base_9">
+      <DisplayName>Hồ Tinh</DisplayName>
+      <Names>Vu</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo linh khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Guard_Base_10">
+      <DisplayName>Tinh Tinh</DisplayName>
+      <Names>Minh</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo linh khí.</Desc>
+    </Text>
+    <Text Name="Guard_Base_11">
+      <DisplayName>Nham Tinh</DisplayName>
+      <Names>Hậu</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao hộ thuẫn cường độ.</Desc>
+    </Text>
+    <Text Name="Guard_Base_12">
+      <DisplayName>Hỏa Sát</DisplayName>
+      <Names>Sí</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp thuật tổn thương.</Desc>
+    </Text>
+    <Text Name="Guard_Base_13">
+      <DisplayName>Thủy Sát</DisplayName>
+      <Names>Quyết</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể giảm xuống pháp thuật tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_Base_14">
+      <DisplayName>Phong Tinh</DisplayName>
+      <Names>Khiếu</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp thuật pháp bảo tốc độ phi hành.</Desc>
+    </Text>
+    <Text Name="Guard_Base_15">
+      <DisplayName>Phong Sát</DisplayName>
+      <Names>Minh</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo chuyển biến tốc độ.</Desc>
+    </Text>
+    <Text Name="Guard_Base_16">
+      <DisplayName>Nham Sát</DisplayName>
+      <Names>Chấp</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo đánh lui khoảng cách.</Desc>
+    </Text>
+    <Text Name="Guard_Base_17">
+      <DisplayName>Nhận Sát</DisplayName>
+      <Names>Kiên</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao pháp bảo đánh lui chống cự.</Desc>
+    </Text>
+    <Text Name="Guard_Base_18">
+      <DisplayName>Mộc Cương</DisplayName>
+      <Names>Diệp</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể giảm xuống pháp thuật ngâm xướng thời gian.</Desc>
+    </Text>
+    <Text Name="Guard_Base_19">
+      <DisplayName>Thủy Cương</DisplayName>
+      <Names>Ba</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể giảm xuống pháp thuật tiêu hao.</Desc>
+    </Text>
+    <Text Name="Guard_Base_20">
+      <DisplayName>Kim Cương</DisplayName>
+      <Names>Đồng</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao ngự khí kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Guard_Base_21">
+      <DisplayName>Hỏa Cương</DisplayName>
+      <Names>Diễm</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao thuật pháp kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Guard_Base_22">
+      <DisplayName>Thổ Cương</DisplayName>
+      <Names>Mạch</Names>
+      <Desc>Giữa thiên địa khắp nơi có thể thấy được vô chủ hộ pháp. Cung phụng này hộ pháp có thể đề cao hộ thể kỹ năng đẳng cấp.</Desc>
+    </Text>
+  </List>
+</Texts>

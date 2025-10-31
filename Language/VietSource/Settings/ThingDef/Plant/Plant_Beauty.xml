@@ -1,0 +1,44 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Dandelion" sParam="Plant">
+      <ThingName>Bồ Công Anh</ThingName>
+      <Desc>Mỹ lệ tiểu hoa.</Desc>
+    </Text>
+    <Text Name="Flower1" sParam="Plant">
+      <ThingName>Xuân Hi Thảo</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Mộc thuộc tính.</Desc>
+    </Text>
+    <Text Name="IceFlower1" sParam="Plant">
+      <ThingName>Băng Hoa</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Mộc thuộc tính.</Desc>
+    </Text>
+    <Text Name="Flower2" sParam="Plant">
+      <ThingName>Kim Hà Hoa</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Kim thuộc tính.</Desc>
+    </Text>
+    <Text Name="Flower3" sParam="Plant">
+      <ThingName>Xích Nhiễm Hương</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Hỏa thuộc tính.</Desc>
+    </Text>
+    <Text Name="Flower4" sParam="Plant">
+      <ThingName>Thủy Lam Tiên</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Thủy thuộc tính.</Desc>
+    </Text>
+    <Text Name="Flower5" sParam="Plant">
+      <ThingName>Trầm Yên Hoa</ThingName>
+      <Desc>Mỹ lệ thực vật, khá là đẹp đẽ, có yếu ớt Thổ thuộc tính.</Desc>
+    </Text>
+    <Text Name="ShiChe" sParam="Plant">
+      <ThingName>Thỉ Xa Cúc</ThingName>
+      <Desc>Mỹ lệ thực vật, sinh trưởng trong sa mạc.</Desc>
+    </Text>
+    <Text Name="CongRong" sParam="Plant">
+      <ThingName>Thung Dung</ThingName>
+      <Desc>Mỹ lệ thực vật, sinh trưởng trong sa mạc.</Desc>
+    </Text>
+    <Text Name="CamelSting" sParam="Plant">
+      <ThingName>Lạc Đà Thứ</ThingName>
+      <Desc>Mỹ lệ thực vật, sinh trưởng trong sa mạc.</Desc>
+    </Text>
+  </List>
+</Texts>

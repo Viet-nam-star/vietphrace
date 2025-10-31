@@ -1,0 +1,23 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LostPart">
+      <DisplayName>Thất Lạc Chi Vật</DisplayName>
+    </Text>
+    <Text Name="SYS_ATK">
+      <DisplayName>Tiến Công Tư Thái</DisplayName>
+      <Desc>Luyện Thể giả toàn lực đột kích địch nhân bản thể, nhưng lại bởi vậy suy yếu bí thể năng lực phòng ngự.</Desc>
+    </Text>
+    <Text Name="SYS_NORMAL">
+      <DisplayName>Phổ Thông Tư Thái</DisplayName>
+      <Desc>Luyện Thể giả bình thường phương án chiến đấu, sẽ ưu tiên giải quyết địch nhân phi kiếm, lại tiến công địch nhân bản thể, này trạng thái dưới cả công lẫn thủ, các phương diện năng lực cũng tương đối bình quân.</Desc>
+    </Text>
+    <Text Name="BPAttitudes_ManJi">
+      <DisplayName>Man Cực Chiến Ý</DisplayName>
+      <Desc>Lấy mãnh liệt ý thức chiến đấu chi phối toàn thân hành động, trực tiếp đột kích địch nhân bản thể, trên diện rộng đề cao tiến công lực, cũng bảo trì bản năng năng lực phòng ngự.</Desc>
+    </Text>
+    <Text Name="BPAttitudes_WangZhe">
+      <DisplayName>Vương Giả Chiến Ý</DisplayName>
+      <Desc>Lấy vương đạo chi tâm đối mặt chiến đấu, ung dung không vội, giảm xuống bí thể tiêu hao.</Desc>
+    </Text>
+  </List>
+</Texts>

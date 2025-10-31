@@ -1,0 +1,34 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SpellEsoterica_1">
+      <DisplayName>Tam Động Ngọc Hàm</DisplayName>
+      <Desc>Đạo môn bí truyền, ghi chép ba loại tại tu hành vô cùng hữu ích phù lục.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Động thần phù \n Động Huyền phù \n Động chân phù</EffectDesc>
+    </Text>
+    <Text Name="SpellEsoterica_2">
+      <DisplayName>Ngũ Khí Thần Phù Kinh</DisplayName>
+      <Desc>Ghi chép năm loại nội môn phù lục bí sách.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Phân ảnh độn không phù \n Ngũ phương Linh Bảo phù \n Vạn hóa nhận đan phù \n Thiên Tâm phù \n Bình tâm phù</EffectDesc>
+    </Text>
+    <Text Name="SpellEsoterica_3">
+      <DisplayName>Lục Sắc Ngũ Phương Thần Phù Kim Thư</DisplayName>
+      <Desc>Ghi chép có sáu loại phổ biến lại thực dụng phù lục, đối phàm nhân có tác dụng lớn.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Thần Hành Phù \n Dược sư khử bệnh phù \n Ngàn dặm thần xem phù \n Chu công địch thần phù \n Tích Cốc phù \n Uống khí phù \n Trường Lạc phù</EffectDesc>
+    </Text>
+    <Text Name="SpellEsoterica_4">
+      <DisplayName>Dữ Đế Phù Văn Thư</DisplayName>
+      <Desc>Hoàng thất bí truyền phù lục điển tịch, thu thập từ các đời thụ phong Tiên gia.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Mặt trời phù \n Thái âm phù \n Văn Xương phù \n Võ Xương phù \n Thần cần phù \n Thiên Công phù \n Phì nhiêu phù \n Dược vương phù</EffectDesc>
+    </Text>
+    <Text Name="SpellEsoterica_5">
+      <DisplayName>Thái Bình Phù Lục Yếu Sách</DisplayName>
+      <Desc>Tương đối đầy đủ phù lục tập hợp, đã bao hàm đại đa số phổ biến phù chú.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Chu công địch thần phù \n Tích Cốc phù \n Trường Lạc phù \n Mặt trời phù \n Thái âm phù \n Thần cần phù \n Thiên Công phù \n Phì nhiêu phù \n Dược vương phù</EffectDesc>
+    </Text>
+    <Text Name="SpellEsoterica_6">
+      <DisplayName>Nghênh Xuân Đồ Sách</DisplayName>
+      <Desc>Đến từ dị giới thần bí sách, ghi chép có thật nhiều đến từ một cái vĩ đại quốc gia phong tục văn hóa.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Vạn phúc đồ \n Vạn lộc đồ \n Vạn thọ đồ \n\n Giải tỏa Kiến trúc: \n Đèn lồng - Vạn hóa an \n Đèn lồng - Tứ hải cùng \n Nóc nhà - Nghênh xuân \n Nóc nhà - Hưởng phúc \n Pháo hoa - Rồng ca</EffectDesc>
+    </Text>
+  </List>
+</Texts>

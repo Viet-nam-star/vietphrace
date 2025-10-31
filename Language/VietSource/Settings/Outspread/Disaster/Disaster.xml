@@ -1,0 +1,16 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Drought">
+      <DisplayName>Hạn Tai</DisplayName>
+    </Text>
+    <Text Name="Flood">
+      <DisplayName>Hồng Thủy</DisplayName>
+    </Text>
+    <Text Name="Siberia">
+      <DisplayName>Hàn Triều</DisplayName>
+    </Text>
+    <Text Name="EarthQuake">
+      <DisplayName>Địa Chấn</DisplayName>
+    </Text>
+  </List>
+</Texts>

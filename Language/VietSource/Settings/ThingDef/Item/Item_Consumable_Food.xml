@@ -1,0 +1,27 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="SimpleFoodBase" sParam="Item">
+      <Item.FabaoSuffix>Linh Bảo</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Cake" sParam="Item">
+      <ThingName>Diện Bính</ThingName>
+      <Desc>Đơn giản lương khô, có thể đỡ đói.</Desc>
+      <Item.FabaoSuffix>Bính</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Jerky" sParam="Item">
+      <ThingName>Nhục Cán</ThingName>
+      <Desc>Đơn giản lương khô, có thể đỡ đói.</Desc>
+      <Item.FabaoSuffix>Cán</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_PreservedFruit" sParam="Item">
+      <ThingName>Lý Thị Long Tiên Quả Bô</ThingName>
+      <Desc>[color=#FFA500] Cố hữu quả này, vị như mật.\n Phơi chi trên mái hiên, mà đối đãi ngày cưới.\n Hiện có người này, đôi mắt đẹp như mật.\n Cớ gì trông mong này, ngày cưới đã qua đời?\n[/color] Long Tiên quả khó mà chứa đựng, chỉ có Kim Lăng Lý thị độc môn bí phương có thể đem chế thành mứt mà dược tính không mất.</Desc>
+      <Item.FabaoSuffix>Quả</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Yao_BoarMeat" sParam="Item">
+      <ThingName>Trư Yêu Đích Tinh Nhục</ThingName>
+      <Desc>Trư yêu tinh hoa thịt, không cách nào dùng phàm hỏa xào nấu. Trực tiếp phục dụng có thể đại bổ tinh nguyên.</Desc>
+      <Item.FabaoSuffix>Cán</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

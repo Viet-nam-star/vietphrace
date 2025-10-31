@@ -1,0 +1,31 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Place_Level3Base">
+      <Desc>3 Cấp địa điểm mô bản</Desc>
+    </Text>
+    <Text Name="Place_QingLianShan">
+      <DisplayName>Thanh Liên Sơn</DisplayName>
+      <Desc>Nơi đây chính là Thanh Liên tiên nhân trước khi phi thăng ẩn cư chỗ, giấu ở Nam Hải một giọt nhâm quý chân thủy bên trong. Như không bí pháp chỉ dẫn, không có khả năng tìm được ngọn tiên sơn này.</Desc>
+    </Text>
+    <Text Name="Place_ChiLianYuan">
+      <DisplayName>Quỳnh Lâu</DisplayName>
+      <Desc>Nơi đây chính là thế giới này vị thứ nhất phi thăng tiên nhân Nam Cung Hồng lưu lại biệt phủ, giấu tại biển trời ở giữa một phương Tiên gia động thiên bên trong, nếu không có truyền thừa bí pháp, không có khả năng tìm tới nơi đây.</Desc>
+    </Text>
+    <Text Name="Place_LongTai">
+      <DisplayName>Long Đài</DisplayName>
+      <Desc>Nghe đồn tích nhật long tộc tại Long Đài có giấu ngàn vạn bảo tàng, cũng thực hiện vô số cấm chế phong ấn. Bây giờ tuế nguyệt trôi qua, lại thêm ngàn năm linh triều xung kích, những cấm chế này phần lớn mất đi hiệu lực, không thiếu có người mạo hiểm nhập Long Đài cầu lấy cơ duyên.</Desc>
+    </Text>
+    <Text Name="Place_XuanKongDong">
+      <DisplayName>Huyền Không Động</DisplayName>
+      <Desc>Cổ tiên Viên như tuyết quy ẩn chỗ, truyền thuyết Viên như tuyết đem suốt đời trân tàng đều lưu tại toà này biệt phủ, lưu cho hậu thế người hữu duyên. Thường có mới ra đời chính đạo người tu hành chỗ này đụng chút cơ duyên.</Desc>
+    </Text>
+    <Text Name="Place_GuZhanChang">
+      <DisplayName>Tiên Ma Chiến Tràng</DisplayName>
+      <Desc>Thượng Cổ thời đại thời kì cuối lần thứ nhất Tiên Ma đại chiến chiến trường di tích, trong đó trân tàng vô số, nhưng cũng dày đặc thời không mảnh vỡ, hung hiểm dị thường. Lúc đó tu hành giới dần dần sinh ra chính tà phân chia, Cổ tu sĩ ở giữa tranh chấp càng diễn càng liệt, cuối cùng tại nam lục bộc phát quyết chiến. Trận chiến này tiếp tục hơn tháng, sinh linh đồ thán. Giữa thiên địa đạo âm dương nơi này băng liệt, vậy mà tại nhân gian hiển hóa ra Chúc Long chi chân hình. Chúc Long giận dữ, Lục Trầm biển thăng, nam lục băng liệt, kết thúc Tiên Ma lần thứ nhất đại chiến. Đây cũng là bây giờ Nam Hoang chi địa tồn tại.</Desc>
+    </Text>
+    <Text Name="Place_YiJieLieFeng">
+      <DisplayName>Dị Giới Liệt Phùng</DisplayName>
+      <Desc>Truyền thuyết mảnh này vỡ vụn không gian có thể thông hướng từng cái dị thường thời không, chính là thượng cổ lần thứ hai Tiên Ma đại chiến sản phẩm, mấy ngàn năm qua biến mất không còn tăm tích, ai ngờ giờ phút này vậy mà lại lần nữa hiện thế. Bất quá nơi đây dị thường hung hiểm, như không đặc thù cơ duyên, coi như Đại La Kim Tiên cũng sẽ thất thủ trong đó.</Desc>
+    </Text>
+  </List>
+</Texts>

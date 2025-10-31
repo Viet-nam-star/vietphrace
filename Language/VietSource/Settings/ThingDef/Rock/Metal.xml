@@ -1,0 +1,20 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="IronOre" sParam="Plant">
+      <ThingName>Thiết Khoáng Mạch</ThingName>
+      <Desc>Giàu có quặng sắt ngọn núi, có thể từ đó khai thác ra quặng sắt.</Desc>
+    </Text>
+    <Text Name="CopperOre" sParam="Plant">
+      <ThingName>Hỏa Đồng Khoáng Mạch</ThingName>
+      <Desc>Giàu có lửa mỏ đồng ngọn núi, có thể từ đó khai thác ra lửa mỏ đồng.</Desc>
+    </Text>
+    <Text Name="SilverOre" sParam="Plant">
+      <ThingName>Hàn Ngọc Khoáng Mạch</ThingName>
+      <Desc>Giàu có hàn tinh mỏ ngọn núi, có thể từ đó khai thác ra hàn tinh mỏ.</Desc>
+    </Text>
+    <Text Name="RockLing" sParam="Plant">
+      <ThingName>Linh Thạch Khoáng Mạch</ThingName>
+      <Desc>Chứa linh thạch ngọn núi, có thể từ đó khai thác ra linh thạch.</Desc>
+    </Text>
+  </List>
+</Texts>

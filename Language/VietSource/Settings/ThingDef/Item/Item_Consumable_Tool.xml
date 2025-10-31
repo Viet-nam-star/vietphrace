@@ -1,0 +1,113 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Dice" sParam="Item">
+      <ThingName>Đầu Tử</ThingName>
+      <Desc>Một đôi xúc xắc, mang ở trên người có thể lúc không có chuyện gì làm dùng để giải buồn, đề cao tâm tình, nhưng là sẽ ảnh hưởng công việc hiệu suất.</Desc>
+      <Item.FabaoSuffix>Đầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SmallBell" sParam="Item">
+      <ThingName>Linh Đang</ThingName>
+      <Desc>Một con linh đang, mang theo trên thân có thể để tâm tình biến tốt, cũng có thể hấp dẫn người bên ngoài chú ý, khiến cho bọn hắn vui với cùng ngươi giao lưu.</Desc>
+      <Item.FabaoSuffix>Linh</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Bracelet" sParam="Item">
+      <ThingName>Thủ Trạc</ThingName>
+      <Desc>Một đối thủ vòng tay, mang ở trên người để ngươi trở nên càng có mị lực.</Desc>
+      <Item.FabaoSuffix>Trạc,Trác</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Handkerchief" sParam="Item">
+      <ThingName>Thủ Mạt</ThingName>
+      <Desc>Một cái khăn tay, tùy thân mang theo có thể để ngươi tại trong mắt người khác trở thành rất người ý tứ.</Desc>
+      <Item.FabaoSuffix>Mạt,Quyên,Bạch</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_PerfumeBag" sParam="Item">
+      <ThingName>Hương Nang</ThingName>
+      <Desc>Một cái túi thơm, nội môn đệ tử đeo có thể đề cao tâm cảnh.</Desc>
+      <Item.FabaoSuffix>Nang</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WhiteHair" sParam="Item">
+      <ThingName>Bi Thương Thi Tập</ThingName>
+      <Desc>Một bản thi tập, ký thác nồng hậu dày đặc bi thương khí tức, người đeo sẽ bị sầu tư chỗ nhiễm mà mái đầu bạc trắng, tản mát ra u buồn khí tức, để cho người ta cảm thấy rất có mị lực.</Desc>
+      <Item.FabaoSuffix>Sách,Thư,Giản,Quyển</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LunHui_PerfectWorld" sParam="Item">
+      <ThingName>Mỹ Hảo Thế Giới</ThingName>
+      <Desc>Một cái đến từ thế giới khác hộp, lấy thần niệm đắm chìm trong đó có thể du ngoạn một cái thú vị mà cảm động trò chơi.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LunHui_QiYuanZhiXin" sParam="Item">
+      <ThingName>Kỳ Nguyện Chi Tâm</ThingName>
+      <Desc>Hoàn toàn phàm nhân đối hỉ nhạc chi cầu nguyện ngưng tụ mà thành bảo vật.</Desc>
+      <Item.FabaoSuffix>Tâm</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LunHui_DongFangHeShenZhen" sParam="Item">
+      <ThingName>Đông Phương Hách Thần Châm</ThingName>
+      <Desc>Vật này vốn là một vị Kiếm Tiên bản mệnh pháp bảo, mặc dù tại thuận theo chủ nhân luân hồi quá trình bên trong thần uy mất hết, nhưng y nguyên giữ lại phi phàm bản chất.</Desc>
+      <Item.FabaoSuffix>Châm</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_MuBai_BaiYuShi" sParam="Item">
+      <ThingName>Bạch Ngọc Thạch</ThingName>
+      <Desc>Mộc Bạch tiên nhân lưu lại đá bạch ngọc, nhìn qua thường thường không có gì lạ, nhưng lại có thể cực lớn đề cao người đeo tự nhiên sức khôi phục.</Desc>
+      <Item.FabaoSuffix>Thạch</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_QingLianShan_SiXiang" sParam="Item">
+      <ThingName>Tứ Tượng Già Thiên Đồ</ThingName>
+      <Desc>Thanh Liên tiên nhân lấy đại pháp lực lưu lại thần bí trận đồ, người đeo có thể mượn nhờ bản địa khí mạch, tiến hành đại thiên thế giới bốn mùa lưu chuyển chi lực, che đậy tự thân thiên cơ chín năm, không nhận thiên kiếp bối rối. Như trong quá trình này nếu như dỡ xuống đồ quyển, thì thiên kiếp sẽ trong nháy mắt giáng lâm.</Desc>
+      <Item.FabaoSuffix>Đồ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Other_PuppetTest" sParam="Item">
+      <ThingName>Khôi Lỗi</ThingName>
+      <Desc>Một bộ khôi lỗi. Nghe đồn 《 Thái hòa mười sáu động thiên 》 Bên trong ghi chép có giao phó khôi lỗi linh tính bí pháp.</Desc>
+      <Item.FabaoSuffix>Khôi Lỗi</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Yao_RabbitLuck" sParam="Item">
+      <ThingName>Thỏ Yêu Đích Cước</ThingName>
+      <Desc>Truyền thuyết có thể mang đến hảo vận.</Desc>
+    </Text>
+    <Text Name="Item_Yao_WolfAtk" sParam="Item">
+      <ThingName>Yêu Lang Đích Tiêm Nha</ThingName>
+      <Desc>Hoàn chỉnh Yêu Lang răng nanh, sát khí mười phần, đeo có thể từ trên căn bản đề cao nhân vật pháp bảo tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Yao_SnakeHanLin" sParam="Item">
+      <ThingName>Yêu Xà Đích Hàn Lân</ThingName>
+      <Desc>Yêu xà trên thân ngưng tụ toàn bộ âm khí lân phiến, có thể để cho người ta không sợ nhiệt độ cao, tâm cảnh thanh minh.</Desc>
+    </Text>
+    <Text Name="Item_Yao_BearPiMao" sParam="Item">
+      <ThingName>Hùng Yêu Đích Bột Cảnh Mao</ThingName>
+      <Desc>Gấu yêu chỗ cổ tinh hoa nhất lông tóc, ẩn chứa bàng bạc dương cương chi khí. Đeo có thể để cho người ta không sợ nhiệt độ thấp, đề cao tốc độ tu luyện.</Desc>
+    </Text>
+    <Text Name="Item_Yao_TurtleKe" sParam="Item">
+      <ThingName>Cự Quy Đích Kiên Giáp</ThingName>
+      <Desc>Cự quy cứng rắn giáp xác, đeo có thể cực lớn đề cao đối với linh khí tổn thương chống cự.</Desc>
+    </Text>
+    <Text Name="Item_Yao_TigerZhui" sParam="Item">
+      <ThingName>Hổ Vương Cốt</ThingName>
+      <Desc>Hổ yêu tràn ngập uy nghiêm khí tức cốt phiến, đeo có thể gia tăng mị lực cùng đạo hạnh.</Desc>
+    </Text>
+    <Text Name="Item_Yao_CattleJiao" sParam="Item">
+      <ThingName>Yêu Ngưu Giác</ThingName>
+      <Desc>Yêu trâu bách luyện chi kiên sừng, đeo có thể đề cao một chút căn cốt.</Desc>
+    </Text>
+    <Text Name="Item_Yao_ChickenGuan" sParam="Item">
+      <ThingName>Kim Dương Quan</ThingName>
+      <Desc>Kê tinh đỉnh đầu ngưng tụ tinh hoa mặt trời mà thành bảo quan, đeo có thể khiến người thần thức thanh minh, ngộ tính đề cao.</Desc>
+    </Text>
+    <Text Name="Item_StoneCutter" sParam="Item">
+      <ThingName>Hồ Nê Đao</ThingName>
+      <Desc>Phi thường cùn, vốn là dùng để hái ngọc, bởi vì là cùn khí, dùng để kiến trúc cũng rất nhanh.</Desc>
+    </Text>
+    <Text Name="Item_SewingDefender" sParam="Item">
+      <ThingName>Phùng Nhân Hộ Oản</ThingName>
+      <Desc>Thoạt nhìn là cái hộ oản, kì thực có thể mượn trợ khuỷu tay lực lượng tăng tốc may tốc độ.</Desc>
+    </Text>
+    <Text Name="Item_MillVell" sParam="Item">
+      <ThingName>Ma Diện Chi Già</ThingName>
+      <Desc>Che mặt, bởi vì sẽ không có người nhận ra ngươi đến, có thể không chút kiêng kỵ mài mặt, thậm chí cái khác thủ công công việc cũng thay đổi nhanh, dù sao làm tốt xấu người khác cũng không biết là ngươi làm.</Desc>
+    </Text>
+    <Text Name="Item_Sys_RanSeYu" sParam="Item">
+      <ThingName>Nhiễm Sắc Ngọc</ThingName>
+      <Desc>Một loại kì lạ ngọc thạch, lấy pháp thuật kích phát có thể hóa thành sương mù, bám vào tại người nào đó trên thân, hoàn toàn không cách nào bị phát giác. Nhưng mà thi thuật giả lại có thể cảm thụ vật này hành tung khí tức.</Desc>
+      <Item.FabaoSuffix>Ngọc</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

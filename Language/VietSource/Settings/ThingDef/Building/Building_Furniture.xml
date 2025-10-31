@@ -1,0 +1,103 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Bed" sParam="Building">
+      <ThingName>Sàng</ThingName>
+      <Desc>Một trương có thể cung cấp một mình sử dụng giường, có thể để ngươi ngủ ngon giấc.</Desc>
+    </Text>
+    <Text Name="DoubleBed" sParam="Building">
+      <ThingName>Song Nhân Sàng</ThingName>
+      <Desc>Một trương thích hợp hai cái có cần người sử dụng giường lớn.</Desc>
+    </Text>
+    <Text Name="SmallTable" sParam="Building">
+      <ThingName>Trác Tử</ThingName>
+      <Desc>Giản dị cái bàn, có thể cung cấp mọi người ở phía trên ăn cơm.</Desc>
+    </Text>
+    <Text Name="Table" sParam="Building">
+      <ThingName>Tiểu Phương Trác</ThingName>
+      <Desc>Truyền thống bàn vuông, có thể cung cấp mọi người ở phía trên ăn cơm.</Desc>
+    </Text>
+    <Text Name="WaterTank" sParam="Building">
+      <ThingName>Thủy Hang</ThingName>
+      <Desc>Một ngụm có thể dùng đến lọ đựng nước, có thể tịnh hóa nước chất, đặt ở cần tấp nập dùng nước trường hợp có thể cung cấp cực đại thuận tiện.</Desc>
+    </Text>
+    <Text Name="SmallPool" sParam="Building">
+      <ThingName>Tạo Hóa Linh Trì</ThingName>
+      <Desc>Lấy lửa đồng hàn tinh chế tạo Linh Trì, hạch tâm dung nhập một viên tạo hóa ngọc tử. Linh hiệu nhưng chậm chạp cải thiện chung quanh thổ chất.</Desc>
+    </Text>
+    <Text Name="StreetLight" sParam="Building">
+      <ThingName>Đăng Trụ</ThingName>
+      <Desc>Tinh mỹ chiếu sáng kiến trúc, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="StreetLight1" sParam="Building">
+      <ThingName>Đăng Trụ</ThingName>
+      <Desc>Tinh mỹ chiếu sáng kiến trúc, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="StreetLight2" sParam="Building">
+      <ThingName>Đăng Trụ</ThingName>
+      <Desc>Tinh mỹ chiếu sáng kiến trúc, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern" sParam="Building">
+      <ThingName>Đăng Lung</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern1" sParam="Building">
+      <ThingName>Đăng Lung</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern2" sParam="Building">
+      <ThingName>Đăng Lung - Chiếu Ảnh</ThingName>
+    </Text>
+    <Text Name="Lantern3" sParam="Building">
+      <ThingName>Đăng Lung</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern4" sParam="Building">
+      <ThingName>Đăng Lung</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern5" sParam="Building">
+      <ThingName>Đăng Lung - Vạn Hóa An</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern6" sParam="Building">
+      <ThingName>Đăng Lung - Tứ Hải Đồng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Lantern_S1" sParam="Building">
+      <ThingName>Thần Hạc Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Candlestick" sParam="Building">
+      <ThingName>Du Đăng</ThingName>
+      <Desc>Trong phòng thường dùng chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="TicTacToe" sParam="Building">
+      <ThingName>Tỉnh Tự Kỳ</ThingName>
+      <Desc>Không cần cái gì chế tác vật liệu, chỉ là trên mặt đất vạch ra một khối đất trống, ở phía trên hạ giếng chữ cờ.</Desc>
+    </Text>
+    <Text Name="GoTable" sParam="Building">
+      <ThingName>Vi Kỳ Trác</ThingName>
+      <Desc>Một trương đánh cờ dùng bàn thấp, mặt bàn có khắc mười chín đường bàn cờ, có thể cung cấp hai người đánh cờ, sản xuất tên cục.</Desc>
+    </Text>
+    <Text Name="GuzhengTable" sParam="Building">
+      <ThingName>Cầm Đài</ThingName>
+      <Desc>Bày ra đàn tranh cái bàn, có thể cung cấp một người đánh đàn, viết lên khúc đàn.</Desc>
+    </Text>
+    <Text Name="CalligraphyTable" sParam="Building">
+      <ThingName>Họa Phù Trác</ThingName>
+      <Desc>Một trương cất đặt bút mực giấy nghiên trác kỷ án, có thể ở phía trên chế tác phù chú. Trừ cái đó ra, cũng có thể nhàn hạ thời điểm cung cấp người giải trí.</Desc>
+    </Text>
+    <Text Name="CageShelf" sParam="Building">
+      <ThingName>Trùng Điểu Giá</ThingName>
+      <Desc>Một cái cho người nuôi chim đùa trùng giải trí công trình, cấu tạo tinh xảo mà mỹ quan.</Desc>
+    </Text>
+    <Text Name="Building_Tomb" sParam="Building">
+      <ThingName>Phần Mộ</ThingName>
+      <Desc>Dùng để mai táng người chết đơn sơ mộ huyệt.</Desc>
+    </Text>
+    <Text Name="Building_BigTomb" sParam="Building">
+      <ThingName>Lăng Mộ</ThingName>
+      <Desc>Dùng để mai táng người chết mộ huyệt.</Desc>
+    </Text>
+  </List>
+</Texts>

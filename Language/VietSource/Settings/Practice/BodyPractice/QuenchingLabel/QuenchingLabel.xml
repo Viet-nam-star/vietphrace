@@ -1,0 +1,526 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BQLabel_LOST">
+      <DisplayName>Thất Lạc Chi Vật</DisplayName>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Base">
+      <DisplayName>Xác Từ Điều</DisplayName>
+    </Text>
+    <Text Name="QuenchingLabel_Special1">
+      <DisplayName>Cửu Liệt Chi Tích</DisplayName>
+      <Desc>Lấy bí pháp đặc thù rèn luyện cột sống, khiến cho phát sinh căn bản tính dị biến.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả xương cốt rèn luyện điều mục hạn mức cao nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Special2">
+      <DisplayName>Thái Hư Chi Não</DisplayName>
+      <Desc>Lấy bí pháp đặc thù rèn luyện đại não, khiến cho phát sinh căn bản tính dị biến.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả khí quan rèn luyện điều mục hạn mức cao nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Special3">
+      <DisplayName>Siêu Việt Chi Tâm</DisplayName>
+      <Desc>Lấy bí pháp đặc thù rèn luyện trái tim, khiến cho phát sinh căn bản tính dị biến.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả huyết nhục rèn luyện điều mục hạn mức cao nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Base_Organ">
+      <DisplayName>Bách Luyện Tạng Phủ</DisplayName>
+      <Desc>Khí quan trải qua rèn luyện, sinh cơ trở nên càng thêm tràn đầy. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện thân thể, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thật khí cực đại nhất \n Chút ít đề cao sở thuộc bí thể thật khí tốc độ khôi phục \n Chút ít đề cao Luyện Thể giả cường độ thân thể [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Base_Bone">
+      <DisplayName>Bách Luyện Cốt Cách</DisplayName>
+      <Desc>Thân thể trải qua rèn luyện, trở nên càng tăng mạnh hơn mềm dai. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện thân thể, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Từ trên căn bản trung lượng đề cao sở thuộc bí thể uy lực \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể cứng cỏi \n Vi lượng đề cao Luyện Thể giả thật khí cực đại nhất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Chút ít đề cao Luyện Thể giả cường độ thân thể \n Chút ít đề cao Luyện Thể giả tuổi thọ \n Chút ít đề cao Luyện Thể giả sức ăn [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Base_Flesh">
+      <DisplayName>Bách Luyện Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục trải qua rèn luyện, trở nên càng thêm linh hoạt. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện thân thể, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Vi lượng đề cao Luyện Thể giả thật khí cực đại nhất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Chút ít đề cao Luyện Thể giả cường độ thân thể \n Chút ít đề cao Luyện Thể giả tuổi thọ \n Chút ít đề cao Luyện Thể giả sức ăn [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Spine">
+      <DisplayName>Bách Luyện Chi Tích</DisplayName>
+      <Desc>Cột sống trải qua rèn luyện, trở nên càng tăng mạnh hơn mềm dai. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện thân thể, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Vi lượng đề cao Luyện Thể giả thật khí cực đại nhất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Chút ít đề cao Luyện Thể giả cường độ thân thể \n Chút ít đề cao Luyện Thể giả tuổi thọ \n Chút ít đề cao Luyện Thể giả sức ăn \n Vi lượng đề cao Luyện Thể giả xương cốt rèn luyện điều mục hạn mức cao nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Brain">
+      <DisplayName>Bách Luyện Chi Não</DisplayName>
+      <Desc>Đại não trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng tăng lên thống khổ hồi ức lớn nhất ký ức số lượng \n Vi lượng đề cao Luyện Thể giả kích cuồng chi nộ tiếp tục thời gian \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Đại lượng đề cao Luyện Thể giả đau đớn nhẫn nại \n Vi lượng đề cao Luyện Thể giả khí quan rèn luyện điều mục hạn mức cao nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Eye">
+      <DisplayName>Bách Luyện Chi Nhãn</DisplayName>
+      <Desc>Mắt trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả toàn cục trốn tránh suất \n Vi lượng đề cao Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác \n Vi lượng đề cao Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công \n Vi lượng đề cao Luyện Thể giả tất cả bí thể pháp bảo trấn áp tỉ lệ \n Vi lượng đề cao Luyện Thể giả cảm giác phạm vi \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Ear">
+      <DisplayName>Bách Luyện Chi Nhĩ</DisplayName>
+      <Desc>Tai trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả toàn cục trốn tránh suất \n Vi lượng đề cao Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác \n Vi lượng đề cao Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công \n Vi lượng đề cao Luyện Thể giả tất cả bí thể pháp bảo trấn áp tỉ lệ \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Nose">
+      <DisplayName>Bách Luyện Chi Tị</DisplayName>
+      <Desc>Mũi trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục \n Vi lượng đề cao Luyện Thể giả thổ nạp hiệu suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Mouth">
+      <DisplayName>Bách Luyện Chi Khẩu</DisplayName>
+      <Desc>Miệng trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm cấp bậc cao nhất \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa tỉ lệ \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Throat">
+      <DisplayName>Bách Luyện Chi Hầu</DisplayName>
+      <Desc>Hầu trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục \n Vi lượng đề cao Luyện Thể giả thổ nạp hiệu suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Heart">
+      <DisplayName>Bách Luyện Chi Tâm</DisplayName>
+      <Desc>Trái tim trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất \n Vi lượng đề cao Luyện Thể giả tôi thể tốc độ \n Vi lượng đề cao Luyện Thể giả huyết nhục rèn luyện điều mục hạn mức cao nhất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Liver">
+      <DisplayName>Bách Luyện Chi Can</DisplayName>
+      <Desc>Gan trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả tôi thể tốc độ \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Spleen">
+      <DisplayName>Bách Luyện Chi Tỳ</DisplayName>
+      <Desc>Lá lách trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả nhục thể tự lành suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Lung">
+      <DisplayName>Bách Luyện Chi Phế</DisplayName>
+      <Desc>Phế Kinh qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục \n Vi lượng đề cao Luyện Thể giả thổ nạp hiệu suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Kidney">
+      <DisplayName>Bách Luyện Chi Thận</DisplayName>
+      <Desc>Thận trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục \n Vi lượng đề cao Luyện Thể giả thật khí hạn mức cao nhất \n Trung lượng đề cao Luyện Thể giả tinh nguyên thu hoạch được suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Stomach">
+      <DisplayName>Bách Luyện Chi Vị</DisplayName>
+      <Desc>Vị Kinh qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Chút ít đề cao Luyện Thể giả thôn phệ vật phẩm cấp bậc cao nhất \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa tỉ lệ \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng \n Trung lượng đề cao Luyện Thể giả đồ ăn tiêu hao tăng thêm \n Trung lượng đề cao Luyện Thể giả tinh nguyên thu hoạch được suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Đại lượng đề cao Luyện Thể giả sức ăn [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Intestines">
+      <DisplayName>Bách Luyện Chi Tràng</DisplayName>
+      <Desc>Ruột trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm cấp bậc cao nhất \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa tỉ lệ \n Vi lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng \n Trung lượng đề cao Luyện Thể giả đồ ăn tiêu hao tăng thêm \n Trung lượng đề cao Luyện Thể giả tinh nguyên thu hoạch được suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv0_Genitals">
+      <DisplayName>Bách Luyện Chi Khí</DisplayName>
+      <Desc>Dương căn trải qua rèn luyện, cơ sở cơ năng đạt được tăng cường. Sử dụng sinh cơ tinh hoa, sinh mệnh bản nguyên, tạo hóa mệnh nguyên rèn luyện, có thể gia tốc nên quá trình.[size=10][color=#D06508]\n Vi lượng đề cao Luyện Thể giả tâm tình cơ sở giá trị \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_F01_All">
+      <DisplayName>Linh Hóa Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục trở nên càng có linh tính, thậm chí có thể tùy tâm ý mà động, loại này biến hóa tại bình thường rèn luyện huyết nhục lúc, có càng kỷ trà cao hơn suất thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_B01_All">
+      <DisplayName>Nhuệ Hóa Cốt Cách</DisplayName>
+      <Desc>Xương cốt duệ hóa, trở nên càng có tính công kích. Loại này biến hóa tại bình thường rèn luyện xương cốt lúc, có càng kỷ trà cao hơn suất thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_B02_All">
+      <DisplayName>Cương Hóa Cốt Cách</DisplayName>
+      <Desc>Xương cốt vừa hóa, trở nên càng có thể chống cự tổn thương. Loại này biến hóa tại bình thường rèn luyện xương cốt lúc, có càng kỷ trà cao hơn suất thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_O01_All">
+      <DisplayName>Cơ Năng Hoạt Hóa</DisplayName>
+      <Desc>Khí quan cơ năng càng thêm hoạt hoá, vì Luyện Thể giả cung cấp càng nhiều thật khí. Loại này biến hóa tại bình thường rèn luyện nội tạng lúc, có càng kỷ trà cao hơn suất thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao Luyện Thể giả thật khí cực đại nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_All">
+      <DisplayName>Huyết Nhục Tăng Sinh</DisplayName>
+      <Desc>Huyết nhục đại lượng sinh trưởng, trở nên càng thêm dày hơn thực tráng kiện, loại này biến hóa tại bình thường rèn luyện huyết nhục lúc, có tỉ lệ thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F02_All">
+      <DisplayName>Xâm Thực Chi Huyết</DisplayName>
+      <Desc>Huyết dịch trở nên có ăn mòn tính, tại Luyện Thể giả tiến công lúc lưu động càng nhanh, loại này biến hóa tại bình thường rèn luyện huyết nhục lúc, có tỉ lệ thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_All">
+      <DisplayName>Huyền Sát Chi Cốt</DisplayName>
+      <Desc>Xương cốt bám vào huyền sát chi lực, tại tiến công lúc có được cường đại lực xuyên thấu, loại này biến hóa tại bình thường rèn luyện xương cốt lúc, có tỉ lệ thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản trung lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_All">
+      <DisplayName>Vô Sinh Chi Tức</DisplayName>
+      <Desc>Khí quan nội uẩn sinh ra huyền diệu, có thể không bên trong sinh ra sinh ra thật khí. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có tỉ lệ thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_All">
+      <DisplayName>Hoạt Hóa Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục hoạt hoá, tại đứng trước uy hiếp lúc lại tự động kéo căng, loại này biến hóa tại bình thường rèn luyện huyết nhục lúc, có bàn nhỏ suất thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_All">
+      <DisplayName>Thông Linh Ngọc Cốt</DisplayName>
+      <Desc>Xương cốt trở nên càng có linh tính, như ý tùy tâm, loại này biến hóa tại bình thường rèn luyện xương cốt lúc, có bàn nhỏ suất thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_All">
+      <DisplayName>Tuyệt Cảnh Tiềm Năng</DisplayName>
+      <Desc>Kích phát khí quan nội uẩn tiềm năng, nhưng tại trong tuyệt cảnh bộc phát ra. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có bàn nhỏ suất thu hoạch được. Sử dụng phong thuỷ sát lực rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít rút ngắn Luyện Thể giả tại thật khí hao hết sau suy yếu thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O02_All">
+      <DisplayName>Tiên Thiên Phản Chiếu</DisplayName>
+      <Desc>Khí quan bên trong dung nhập một sợi Tiên Thiên chi khí, nhưng cuồn cuộn không dứt sinh ra thật khí. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có bàn nhỏ suất thu hoạch được. Sử dụng phong thuỷ linh cơ rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_F01_All">
+      <DisplayName>Nguyên Tổ Hóa</DisplayName>
+      <Desc>Thức tỉnh ngàn vạn năm trước tiên tổ huyết mạch, làm huyết nhục trên phạm vi lớn tăng cường. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có cực nhỏ tỉ lệ thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_B01_All">
+      <DisplayName>Nguyên Tổ Hóa</DisplayName>
+      <Desc>Thức tỉnh ngàn vạn năm trước tiên tổ huyết mạch, làm xương cốt trên phạm vi lớn tăng cường. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có cực nhỏ tỉ lệ thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể uy lực \n Đại lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_O01_All">
+      <DisplayName>Nguyên Tổ Hóa</DisplayName>
+      <Desc>Thức tỉnh ngàn vạn năm trước tiên tổ huyết mạch, làm khí quan trên phạm vi lớn tăng cường. Loại này biến hóa tại bình thường rèn luyện khí quan lúc, có cực nhỏ tỉ lệ thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả thật khí cực đại nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_A01_Jin">
+      <DisplayName>Kim Linh Hóa</DisplayName>
+      <Desc>Đem Kim linh chi lực luyện vào thân thể, làm cho có kim chi linh hiệu, loại này biến hóa tại bình thường rèn luyện thân thể lúc, có bàn nhỏ suất thu hoạch được. Sử dụng kim tinh rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_A01_Mu">
+      <DisplayName>Mộc Linh Hóa</DisplayName>
+      <Desc>Đem mộc linh chi lực luyện vào thân thể, làm cho có mộc chi linh hiệu, loại này biến hóa tại bình thường rèn luyện thân thể lúc, có bàn nhỏ suất thu hoạch được. Sử dụng mộc tinh rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_A01_Shui">
+      <DisplayName>Thủy Linh Hóa</DisplayName>
+      <Desc>Đem thủy linh chi lực luyện vào thân thể, làm cho có Thủy Chi Linh hiệu, loại này biến hóa tại bình thường rèn luyện thân thể lúc, có bàn nhỏ suất thu hoạch được. Sử dụng thủy tinh rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_A01_Huo">
+      <DisplayName>Hỏa Linh Hóa</DisplayName>
+      <Desc>Đem hỏa linh chi lực luyện vào thân thể, làm cho có hỏa chi linh hiệu, loại này biến hóa tại bình thường rèn luyện thân thể lúc, có bàn nhỏ suất thu hoạch được. Sử dụng hỏa tinh rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv1_A01_Tu">
+      <DisplayName>Thổ Linh Hóa</DisplayName>
+      <Desc>Đem Thổ Linh chi lực luyện vào thân thể, làm cho có Thổ Chi Linh hiệu, loại này biến hóa tại bình thường rèn luyện thân thể lúc, có bàn nhỏ suất thu hoạch được. Sử dụng thổ tinh rèn luyện, thì sẽ ở đây cơ sở bên trên trên diện rộng đề cao nên tỉ lệ.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_Chun">
+      <DisplayName>Tái Sinh Chi Huyết</DisplayName>
+      <Desc>Huyết dịch có được nhất định tái sinh tính, nhưng giảm bớt sử dụng lúc thật khí phụ tải. Loại này biến hóa tại sử dụng nảy mầm chi tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_Chun">
+      <DisplayName>Phục Nguyên Chi Cốt</DisplayName>
+      <Desc>Xương cốt sinh ra nhất định tự động chữa trị năng lực, nhưng giảm bớt sử dụng lúc thật khí phụ tải. Loại này biến hóa tại sử dụng nảy mầm chi tinh hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_Chun">
+      <DisplayName>Cơ Năng Phục Tân</DisplayName>
+      <Desc>Khí quan có được thay đổi phục mới chi lực, có thể sinh ra càng nhiều thật khí, loại này biến hóa tại sử dụng nảy mầm chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_Xia">
+      <DisplayName>Kích Dũng Chi Huyết</DisplayName>
+      <Desc>Huyết dịch lưu động trở nên kịch liệt, làm cơ thể phản ứng càng thêm nhanh nhẹn. Loại này biến hóa tại sử dụng thịnh phóng chi tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_Xia">
+      <DisplayName>Kích Sinh Chi Cốt</DisplayName>
+      <Desc>Xương cốt lại lần nữa sinh trưởng, làm cường độ đạt được tăng thêm một bước. Loại này biến hóa tại sử dụng thịnh phóng chi tinh hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể uy lực \n Chút ít đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_Xia">
+      <DisplayName>Cơ Năng Kích Hóa</DisplayName>
+      <Desc>Khí quan cơ năng đạt được kích thích, tại thời khắc mấu chốt có được càng mạnh lực bộc phát. Loại này biến hóa tại sử dụng thịnh phóng chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất.[/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_Qiu">
+      <DisplayName>Điêu Linh Chi Huyết</DisplayName>
+      <Desc>Huyết dịch phát sinh cải biến, có nhất định tính ăn mòn, nhưng những này tính ăn mòn cũng sẽ ảnh hưởng tự thân sức chịu đòn. Loại này biến hóa tại sử dụng suy vong chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất \n Chút ít giảm xuống sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_Qiu">
+      <DisplayName>Cực Tận Chi Cốt</DisplayName>
+      <Desc>Xương cốt kết cấu phát sinh cải biến, tăng cường xương cốt lực bộc phát lượng năng lực, nhưng sẽ tổn thất một chút sức chịu đòn. Loại này biến hóa tại sử dụng suy vong chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Chút ít giảm xuống sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_Qiu">
+      <DisplayName>Cơ Năng Viên Thục</DisplayName>
+      <Desc>Khí quan hoàn toàn phát huy ra tự thân cơ năng, nhưng cũng trình độ nhất định tiêu hao sở thuộc bí thể năng lượng, tổn thất một chút sức chịu đòn. Loại này biến hóa tại sử dụng suy vong chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục \n Chút ít giảm xuống sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_Dong">
+      <DisplayName>Trầm Miên Chi Huyết</DisplayName>
+      <Desc>Huyết dịch phát sinh cải biến, lưu động cực kỳ chậm chạp, thấp xuống tốc độ phản ứng, nhưng đề cao thời khắc mấu chốt lực bộc phát, loại này biến hóa tại sử dụng Quy Tàng chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít giảm xuống sở thuộc bí thể phòng ngự xác suất thành công \n Trung lượng đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_Dong">
+      <DisplayName>Phong Tuyệt Chi Cốt</DisplayName>
+      <Desc>Xương cốt kết cấu phát sinh cải biến, mất đi cường độ nhất định, nhưng đề cao thời khắc mấu chốt lực bộc phát, loại này biến hóa tại sử dụng Quy Tàng chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít giảm xuống sở thuộc bí thể uy lực \n Chút ít giảm xuống sở thuộc bí thể cứng cỏi \n Trung lượng đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất.[/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_Dong">
+      <DisplayName>Cơ Năng Quy Tàng</DisplayName>
+      <Desc>Khí quan cơ năng nội liễm, thấp xuống thật khí vận chuyển hiệu suất, nhưng đề cao thời khắc mấu chốt lực bộc phát, loại này biến hóa tại sử dụng Quy Tàng chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể thật khí tốc độ khôi phục \n Trung lượng đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất.[/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_DaYaoYuanJing">
+      <DisplayName>Yêu Thực Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục bị yêu lực ăn mòn phát sinh biến dị, phản ứng trên diện rộng đề cao, nhưng càng khó chưởng khống. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít giảm xuống sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_DaYaoYuanJing">
+      <DisplayName>Yêu Thực Hài Cốt</DisplayName>
+      <Desc>Xương cốt bị yêu lực ăn mòn phát sinh biến dị, cường độ trên diện rộng đề cao, nhưng càng khó khu động. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất \n Chút ít đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_DaYaoYuanJing">
+      <DisplayName>Yêu Thực Tạng Khí</DisplayName>
+      <Desc>Khí quan bị yêu lực ăn mòn phát sinh biến dị, có thể lực lớn bức đề cao, nhưng sẽ tổn thương căn nguyên. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục \n Trung lượng giảm xuống Luyện Thể giả thật khí cực đại nhất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F02_DaYaoYuanJing">
+      <DisplayName>Cuồng Khí Chi Huyết</DisplayName>
+      <Desc>Huyết nhục bị yêu lực ăn mòn phát sinh biến dị, tràn ngập lực lượng cuồng mãnh. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Chút ít giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít giảm xuống sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B02_DaYaoYuanJing">
+      <DisplayName>Cuồng Khí Chi Cốt</DisplayName>
+      <Desc>Xương cốt bị yêu lực ăn mòn phát sinh biến dị, tràn ngập lực lượng cuồng mãnh. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Chút ít giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít giảm xuống sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O02_DaYaoYuanJing">
+      <DisplayName>Cuồng Khí Hóa Sinh</DisplayName>
+      <Desc>Khí quan bị yêu lực ăn mòn phát sinh biến dị, có thể thúc đẩy sinh trưởng ra rất có tiến công tính dị chủng thật khí. Loại này biến hóa tại sử dụng đại yêu nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Chút ít giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Chút ít giảm xuống sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_GuShouJingXue">
+      <DisplayName>Thất Khống Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục sinh ra dị biến, sinh ra một tia bản năng ý thức, mặc dù lực khống chế hạ xuống dẫn đến bí thể uy lực cùng cứng cỏi giảm xuống, nhưng huyết nhục bản năng phản ứng lại có thể căn cứ các loại tình huống làm ra thỏa đáng nhất ứng đối. Loại này biến hóa tại sử dụng cổ thú tinh huyết rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể uy lực \n Trung lượng giảm xuống sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_GuShouGuFen">
+      <DisplayName>Man Hóa Cốt Cách</DisplayName>
+      <Desc>Xương cốt sinh ra dị biến, như rất Hoang Cổ thú xương cốt điên cuồng sinh trưởng. Mặc dù dạng này xương cốt đối bình thường Luyện Thể giả mà nói phi thường khó mà khống chế, nhưng uy lực của nó cũng xác thực cường đại dị thường. Loại này biến hóa tại sử dụng cổ thú bột xương rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể uy lực \n Trung lượng giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Trung lượng giảm xuống sở thuộc bí thể phòng ngự xác suất thành công \n Trung lượng giảm xuống sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_SiHunZhiXi">
+      <DisplayName>Diệt Hoạt Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục phát sinh biến dị, nhưng kích phát ra có thể diệt sát hoạt tính thật khí. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Chút ít đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_SiHunZhiXi">
+      <DisplayName>Khát Huyết Chi Cơ</DisplayName>
+      <Desc>Huyết nhục phát sinh biến dị, nhỏ bé huyết mạch hoại tử, cơ bắp bởi vậy khát vọng từ ngoại giới thu hoạch được máu tươi mà trở nên tràn ngập tính công kích. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể uy lực \n Trung lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F02_SiHunZhiXi">
+      <DisplayName>Vô Cảm Chi Cơ</DisplayName>
+      <Desc>Huyết nhục tầng ngoài chất sừng hóa, mất đi đại bộ phận cảm giác. Hộ ngự càng mạnh, lại không sợ phổ thông xâm tổn thương. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể cứng cỏi \n Trung lượng đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_SiHunZhiXi">
+      <DisplayName>Hôi Hóa Cốt Cách</DisplayName>
+      <Desc>Xương cốt bị tử khí xâm nhiễm, màu sắc chuyển thành màu xám. Nhưng kích phát ra có suy yếu lực lượng thật khí. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể cứng cỏi \n Chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_SiHunZhiXi">
+      <DisplayName>Không Tủy Cốt</DisplayName>
+      <Desc>Xương cốt phát sinh dị biến, biến thành rỗng ruột kết cấu. Cực lớn tăng cường độ nhạy. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Trung lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_SiHunZhiXi">
+      <DisplayName>Hủ Sinh Tạng Khí</DisplayName>
+      <Desc>Khí quan phát sinh hoại tử tính dị biến, có thể sinh ra tính ăn mòn cực mạnh thật khí. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_SiHunZhiXi">
+      <DisplayName>Tiềm Mặc Minh Tức</DisplayName>
+      <Desc>Khí quan chống cự tử khí xâm nhiễm lúc phát sinh dị biến, nhưng từ trong hư không trống rỗng uẩn sinh kì lạ minh hơi thở cung cấp tự thân. Loại này biến hóa tại sử dụng tử linh chi tức rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_F01_WuHuiJingHua">
+      <DisplayName>Đột Xúc Tăng Biến</DisplayName>
+      <Desc>Huyết nhục tại ác liệt kích thích bên trong phát sinh dị biến, sinh trưởng ra rất nhiều leo lên tính mầm thịt. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_WuHuiJingHua">
+      <DisplayName>Ký Sinh Nhục Đồng</DisplayName>
+      <Desc>Huyết nhục tại ác liệt kích thích bên trong phát sinh dị biến, sinh trưởng ra rất nhiều có được năng lực nhận biết mắt thường. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_B01_WuHuiJingHua">
+      <DisplayName>Tà Sinh Cốt Văn</DisplayName>
+      <Desc>Xương cốt tại ác liệt kích thích bên trong phát sinh dị biến, sinh trưởng ra rất nhiều tà dị hoa văn, cực lớn đề cao lúc bộc phát gánh chịu lực. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao Luyện Thể giả kích cuồng chi nộ trạng thái tiếp tục thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_WuHuiJingHua">
+      <DisplayName>Thôn Linh Chi Cốt</DisplayName>
+      <Desc>Xương cốt tại ác liệt kích thích bên trong phát sinh dị biến, cực độ khát vọng năng lượng, mặc dù đề cao khống chế gánh vác, nhưng cũng khiến cho có thể tốt hơn suy yếu địch nhân Linh Khí Hộ Thuẫn. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất \n Trung lượng đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B02_WuHuiJingHua">
+      <DisplayName>Ngoại Thực Cơ Sinh</DisplayName>
+      <Desc>Xương cốt tại ác liệt kích thích bên trong phát sinh dị biến, đột phá huyết nhục tại bên ngoài cơ thể hình thành một chút nhiễu sóng kết cấu, ki sinh xương cốt ảnh hưởng điều khiển lực, nhưng cũng trên diện rộng đề cao cường độ. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể cứng cỏi \n Trung lượng giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác \n Trung lượng giảm xuống sở thuộc bí thể phòng ngự xác suất thành công \n Trung lượng giảm xuống sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv2_O01_WuHuiJingHua">
+      <DisplayName>Nội Thể Kích Biến</DisplayName>
+      <Desc>Khí quan tại ác liệt kích thích bên trong phát sinh dị biến, tăng sinh ra ứng kích tính sinh ra thật khí tổ chức. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng rút ngắn Luyện Thể giả tại thật khí hao hết sau suy yếu thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_WuHuiJingHua">
+      <DisplayName>Tạng Khí Liệt Thực</DisplayName>
+      <Desc>Khí quan tại ác liệt kích thích bên trong phát sinh dị biến, chia ra nhiều cái từ thể, mặc dù đối gánh nặng của thân thể đề cao, nhưng cũng trên diện rộng đề cao sức chịu đòn. Loại này biến hóa tại sử dụng ô uế chi tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể cứng cỏi \n Trung lượng đề cao sở thuộc bí thể thật khí tiêu hao tốc độ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_WuXingZhiJing">
+      <DisplayName>Hư Hóa Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục dần dần biến hóa thành vô hình vô sắc hư hóa huyết nhục, mặc dù cường độ hạ xuống, nhưng lại có thể để người khó mà phát giác cùng chú ý tới tự thân động tác chi tiết. Loại này biến hóa tại sử dụng vô hình chi tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể uy lực \n Trung lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Trung lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_WuXingZhiJing">
+      <DisplayName>Huyễn Hình Chi Cốt</DisplayName>
+      <Desc>Xương cốt dần dần trở nên mềm mại, nhưng tùy tâm ý biến đổi hình dạng, mặc dù cường độ có chỗ hạ xuống, nhưng lại có thể hoàn thành càng nhiều độ khó cao kỹ xảo. Loại này biến hóa tại sử dụng vô hình chi tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể cứng cỏi \n Trung lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất \n Trung lượng đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_WuXingZhiJing">
+      <DisplayName>Không Hóa Chi Lực</DisplayName>
+      <Desc>Khí quan phát sinh biến dị, nhưng sinh ra vờn quanh quanh thân không màu vô hình không hóa chi lực. Loại này biến hóa tại sử dụng vô hình chi tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít đề cao Luyện Thể giả toàn cục trốn tránh suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing">
+      <DisplayName>Long Lân Hóa</DisplayName>
+      <Desc>Huyết nhục phát sinh dị biến, sinh trưởng ra như là vảy rồng lân phiến. Loại này biến hóa tại sử dụng giao long nguyên tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_JiaoLongYuanJing">
+      <DisplayName>Long Văn Giác Cốt</DisplayName>
+      <Desc>Xương cốt phát sinh dị biến, sinh trưởng ra như là sừng rồng hoa văn. Loại này biến hóa tại sử dụng giao long nguyên tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_JiaoLongYuanJing">
+      <DisplayName>Lôi Ngự Chi Tức</DisplayName>
+      <Desc>Khí quan phát sinh dị biến, có thể sinh ra dung nhập lôi đình chi lực kì lạ thật khí, làm cho mang theo mãnh liệt tê liệt chi lực. Loại này biến hóa tại sử dụng giao long nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_XiongFengYuanJing">
+      <DisplayName>Thị Hỏa Chi Huyết</DisplayName>
+      <Desc>Huyết nhục phát sinh dị biến, dung nhập như là Phượng Huyết cực nóng mà kịch liệt. Loại này biến hóa tại sử dụng hung Phượng Nguyên tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_XiongFengYuanJing">
+      <DisplayName>Không Kiên Phượng Tủy</DisplayName>
+      <Desc>Xương cốt phát sinh dị biến, như là hung phượng cứng rắn lại nhẹ nhàng. Loại này biến hóa tại sử dụng hung Phượng Nguyên tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_XiongFengYuanJing">
+      <DisplayName>Hỏa Ngự Chi Tức</DisplayName>
+      <Desc>Khí quan phát sinh dị biến, có thể sinh sôi ra kì lạ thật khí sẽ như cùng hỏa diễm bám vào tại mục tiêu bên trên tiếp tục thiêu đốt. Loại này biến hóa tại sử dụng hung Phượng Nguyên tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_ZhuLongYuanJing">
+      <DisplayName>U Ảnh Chi Huyết</DisplayName>
+      <Desc>Huyết dịch phát sinh dị biến, dung nhập Huyền Âm chi lực, đen như mực. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F02_ZhuLongYuanJing">
+      <DisplayName>Minh Quang Chi Cơ</DisplayName>
+      <Desc>Cơ bắp phát sinh dị biến, dung nhập Thuần Dương chi lực, lấy thật khí thôi động liền sẽ tản mát ra huy quang. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể cứng cỏi \n Trung lượng giảm xuống sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing">
+      <DisplayName>Ác Ngục Chi Hài</DisplayName>
+      <Desc>Xương cốt phát sinh dị biến, trong đó trầm tích ác phách chi tức, tại khi tất yếu có thể bộc phát ra. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể uy lực \n Trung lượng giảm xuống sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B02_ZhuLongYuanJing">
+      <DisplayName>Thiện Đình Chi Cốt</DisplayName>
+      <Desc>Xương cốt phát sinh dị biến, trong đó uẩn dưỡng có ôn nhuận chi lực, mặc dù đánh mất nhuệ khí, nhưng thắng công chính bình thản, ổn định như núi. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng giảm xuống sở thuộc bí thể uy lực \n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_ZhuLongYuanJing">
+      <DisplayName>U Minh Luân Chuyển</DisplayName>
+      <Desc>Khí quan phát sinh dị biến, diễn sinh ra âm dương hai cỗ thật khí luân chuyển không thôi, mang đến cực kỳ kéo dài khí cơ, nhưng một khi thật khí hao hết, liền sẽ khó khôi phục. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả thật khí tốc độ khôi phục \n Đại lượng kéo dài Luyện Thể giả tại thật khí hao hết sau suy yếu thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O02_ZhuLongYuanJing">
+      <DisplayName>Thiện Ác Kiêm Hình</DisplayName>
+      <Desc>Khí quan phát sinh dị biến, thai nghén ra ác phách chi lực cùng ôn nhuận chi lực cùng tồn tại tương xung, không ngừng kích động, khiến cho khí quan cơ năng bảo trì tại quá tải trạng thái. Loại này biến hóa tại sử dụng Chúc Long nguyên tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao sở thuộc bí thể thật khí tiêu hao tốc độ \n Đại lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_YongJiJingSui">
+      <DisplayName>Xích Dị Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục phát sinh quỷ dị biến hóa, chính nhận thân thể những bộ vị khác bài xích mà sinh ra một chút cục bộ tính hoại tử. Loại này biến hóa tại sử dụng vĩnh tịch chi tinh túy rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít giảm xuống sở thuộc bí thể tính năng \n Chút ít đề cao Luyện Thể giả huyết nhục rèn luyện điều mục hạn mức cao nhất \n Trung lượng trì hoãn lần tiếp theo thiên kiếp tiến đến thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_YongJiJingSui">
+      <DisplayName>Xích Dị Chi Hài</DisplayName>
+      <Desc>Xương cốt phát sinh quỷ dị biến hóa, chính nhận thân thể những bộ vị khác bài xích mà sinh ra một chút cục bộ tính hoại tử. Loại này biến hóa tại sử dụng vĩnh tịch chi tinh túy rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít giảm xuống sở thuộc bí thể tính năng \n Chút ít đề cao Luyện Thể giả xương cốt rèn luyện điều mục hạn mức cao nhất \n Trung lượng trì hoãn lần tiếp theo thiên kiếp tiến đến thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_YongJiJingSui">
+      <DisplayName>Xích Dị Chi Lực</DisplayName>
+      <Desc>Khí quan phát sinh quỷ dị biến hóa, chính nhận thân thể những bộ vị khác bài xích mà sinh ra một chút cục bộ tính hoại tử. Loại này biến hóa tại sử dụng vĩnh tịch chi tinh túy rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Chút ít giảm xuống sở thuộc bí thể tính năng \n Chút ít đề cao Luyện Thể giả khí quan rèn luyện điều mục hạn mức cao nhất \n Trung lượng trì hoãn lần tiếp theo thiên kiếp tiến đến thời gian [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_EXJin">
+      <DisplayName>Ngũ Linh Thông Lôi Chi Cơ</DisplayName>
+      <Desc>Huyết nhục dung nhập tiên thiên Kim hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên kim tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_EXJin">
+      <DisplayName>Thiên Kim Nhận Hóa Chi Cốt</DisplayName>
+      <Desc>Xương cốt dung nhập tiên thiên Kim hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên kim tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_EXJin">
+      <DisplayName>Canh Tân Kim Cực Hóa Tương</DisplayName>
+      <Desc>Khí quan dung nhập tiên thiên Kim hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên kim tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng suy yếu sở thuộc bí thể tiếp nhận Mộc thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_EXMu">
+      <DisplayName>Trọng Minh Mạn Sinh Chi Cơ</DisplayName>
+      <Desc>Huyết nhục dung nhập tiên thiên Mộc hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên mộc tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_EXMu">
+      <DisplayName>Sinh Huyền Mộc Hóa Chi Cốt</DisplayName>
+      <Desc>Xương cốt dung nhập tiên thiên Mộc hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên mộc tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_EXMu">
+      <DisplayName>Giáp Ất Mộc Cực Hóa Tương</DisplayName>
+      <Desc>Khí quan dung nhập tiên thiên Mộc hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên mộc tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng suy yếu sở thuộc bí thể tiếp nhận Thổ thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_EXShui">
+      <DisplayName>Vạn Lưu Hối Linh Chi Huyết</DisplayName>
+      <Desc>Huyết nhục dung nhập tiên thiên Thủy hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thủy tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_EXShui">
+      <DisplayName>Thông Hình Triệt Minh Chi Tủy</DisplayName>
+      <Desc>Xương cốt dung nhập tiên thiên Thủy hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thủy tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể thật khí tốc độ khôi phục [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_EXShui">
+      <DisplayName>Nhâm Quý Thủy Cực Hóa Tương</DisplayName>
+      <Desc>Khí quan dung nhập tiên thiên Thủy hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thủy tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng suy yếu sở thuộc bí thể tiếp nhận Hỏa thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_EXHuo">
+      <DisplayName>Hoàng Tận Sí Nhiên Chi Huyết</DisplayName>
+      <Desc>Huyết nhục dung nhập tiên thiên hỏa hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên hỏa tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_EXHuo">
+      <DisplayName>Địa Hỏa Thiên Luyện Chi Cốt</DisplayName>
+      <Desc>Xương cốt dung nhập tiên thiên hỏa hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên hỏa tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_EXHuo">
+      <DisplayName>Bính Đinh Hỏa Cực Hóa Tương</DisplayName>
+      <Desc>Khí quan dung nhập tiên thiên hỏa hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên hỏa tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng suy yếu sở thuộc bí thể tiếp nhận Kim thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_EXTu">
+      <DisplayName>Tụ Sinh Sa Hóa Huyết Nhục</DisplayName>
+      <Desc>Huyết nhục dung nhập tiên thiên Thổ hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thổ tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể công kích tỉ lệ chính xác \n Từ trên căn bản chút ít đề cao sở thuộc bí thể phòng ngự xác suất thành công \n Đại lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_EXTu">
+      <DisplayName>Nham Hóa Vạn Quân Chi Cốt</DisplayName>
+      <Desc>Xương cốt dung nhập tiên thiên Thổ hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thổ tinh rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản chút ít đề cao sở thuộc bí thể uy lực \n Từ trên căn bản chút ít đề cao sở thuộc bí thể cứng cỏi \n Đại lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_EXTu">
+      <DisplayName>Mậu Kỷ Thổ Cực Hóa Tương</DisplayName>
+      <Desc>Khí quan dung nhập tiên thiên Thổ hành chi lực mà phát sinh thuế biến, loại này biến hóa tại sử dụng tiên thiên thổ tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng suy yếu sở thuộc bí thể tiếp nhận Thủy thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_TaiYangJingHua">
+      <DisplayName>Nhật Huy Chi Huyết</DisplayName>
+      <Desc>Huyết dịch phát sinh dị biến, nóng hổi mà phát ra hào quang chói sáng, loại này biến hóa tại sử dụng tinh hoa mặt trời rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả tôi thể tốc độ \n Đại lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_TaiYangJingHua">
+      <DisplayName>Nhiên Sí Chi Hài</DisplayName>
+      <Desc>Xương cốt phát ra dị biến, từ trong đến ngoài lan tràn ra hừng hực nhiệt lượng, phảng phất có ngọn lửa vô hình kịch liệt thiêu đốt. Loại này biến hóa tại sử dụng tinh hoa mặt trời rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả tôi thể tốc độ \n Đại lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_TaiYangJingHua">
+      <DisplayName>Thái Dương Chi Tức</DisplayName>
+      <Desc>Khí quan nội hạch đản sinh ra một mảnh khoang trống, trong đó sinh ra như là vi hình như mặt trời phản ứng, nhưng tại cần lúc bộc phát cung cấp cuồng mãnh thật khí. Loại này biến hóa tại sử dụng tinh hoa mặt trời rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả tôi thể tốc độ \n Đại lượng đề cao Luyện Thể giả kích cuồng chi nộ lúc năng lực tăng lên bội suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_F01_TaiYinJingHua">
+      <DisplayName>Nguyệt Hoa Chi Cơ</DisplayName>
+      <Desc>Huyết nhục phát sinh tiến hóa, trở nên óng ánh sáng long lanh, như là ánh trăng bám vào, loại này biến hóa tại sử dụng thái âm tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả toàn cục trốn tránh suất \n Đại lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_B01_TaiYinJingHua">
+      <DisplayName>Hàn Triệt Chi Cốt</DisplayName>
+      <Desc>Xương cốt phát sinh tiến hóa, từ trong đến ngoài sinh ra kinh người nhiệt độ thấp, phảng phất cốt tủy hóa thành hàn băng, loại này biến hóa tại sử dụng thái âm tinh hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả toàn cục trốn tránh suất \n Đại lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv3_O01_TaiYinJingHua">
+      <DisplayName>Thái Âm Chi Tức</DisplayName>
+      <Desc>Khí quan nội hạch đản sinh ra một mảnh khoang trống, trong đó thai nghén ra có thể đem hừng hực hóa thành bình tĩnh thật khí. Loại này biến hóa tại sử dụng thái âm tinh hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao Luyện Thể giả toàn cục trốn tránh suất \n Trung lượng suy yếu sở thuộc bí thể tiếp nhận thuộc tính cường độ công kích [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A01_JieMieJingHua">
+      <DisplayName>Phá Diệt Chi Lực</DisplayName>
+      <Desc>Thân thể dung nhập một tia thiên đạo khí tức mà sinh ra dị biến, Thiên Hình không quen, phá diệt hết thảy. Loại này biến hóa tại sử dụng kiếp diệt tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản lượng lớn đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A02_JieMieJingHua">
+      <DisplayName>Đạo Hóa Chi Lực</DisplayName>
+      <Desc>Thân thể dung nhập một tia thiên đạo khí tức mà sinh ra dị biến, hóa thân thành đạo, ngoại tà đều khuất phục. Loại này biến hóa tại sử dụng kiếp diệt tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Từ trên căn bản lượng lớn đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A03_JieMieJingHua">
+      <DisplayName>Thiên Địa Chi Quang Trần</DisplayName>
+      <Desc>Thân thể dung nhập một tia thiên đạo khí tức mà sinh ra dị biến, cùng thiên chi chỉ riêng, cùng địa chi bụi. Loại này biến hóa tại sử dụng kiếp diệt tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Đại lượng đề cao Luyện Thể giả thổ nạp hiệu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_F01_JiuYangZhenHua">
+      <DisplayName>Tam Dương Xích Huyết</DisplayName>
+      <Desc>Huyết dịch dung hợp tam dương chi lực mà biến phảng phất màu đỏ lưu sa tính chất. Loại này biến hóa tại sử dụng Cửu Dương thật hoa rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua">
+      <DisplayName>Cửu Hoàng Viêm Hài</DisplayName>
+      <Desc>Xương cốt dung nhập Thái Dương chi lực tinh túy mà thuế biến, mỗi một tấc xương cốt đều sinh ra chín đóa thật diễm vờn quanh. Loại này biến hóa tại sử dụng Cửu Dương thật hoa rèn luyện xương cốt thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_O01_JiuYangZhenHua">
+      <DisplayName>Hồng Lô Ngoại Diễn</DisplayName>
+      <Desc>Khí quan nội bộ phát sinh kịch liệt phản ứng, như là hoả lò lấy chảy qua thật khí vì đồng, đem bách luyện thành vừa. Loại này biến hóa tại sử dụng Cửu Dương thật hoa rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_F01_XuanYueZhenJing">
+      <DisplayName>Thái Tố Băng Cơ</DisplayName>
+      <Desc>Huyết nhục dung hợp tam âm chi lực mà trở nên như là thủy tinh tính chất. Loại này biến hóa tại sử dụng Huyền Nguyệt thật tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_B01_XuanYueZhenJing">
+      <DisplayName>Linh Minh Ngọc Cốt</DisplayName>
+      <Desc>Xương cốt kết hợp Thái Âm chi lực tinh túy phát sinh dị biến, màu sắc hóa thành thanh bạch ngọc chất, trên đó sinh ra hình dạng xoắn ốc quầng sáng. Loại này biến hóa tại sử dụng Huyền Nguyệt thật tinh rèn luyện huyết nhục thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản trung lượng đề cao sở thuộc bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_O01_XuanYueZhenJing">
+      <DisplayName>Huyền Khiếu Nội Sinh</DisplayName>
+      <Desc>Khí quan kết cấu bên trong phát sinh cải biến, ứng Cửu Âm chi lực mà sinh ra chín cái khoang trống, làm thật khí có được bách chiết ngàn nhu đặc tính. Loại này biến hóa tại sử dụng Huyền Nguyệt thật tinh rèn luyện khí quan thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Từ trên căn bản tăng lên sở thuộc bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A01_TaiXuJingHua">
+      <DisplayName>Thái Hư Thần Nguyên</DisplayName>
+      <Desc>Thân thể cùng thời gian chi đầu nguồn Thái Hư Thiên quật sinh ra trong minh minh liên hệ, thể nội thật khí hơi nhiễm lên một tia thái hư thần nguyên. Loại này biến hóa tại sử dụng thái hư tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể uy lực [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A02_TaiXuJingHua">
+      <DisplayName>Bát Cực Chân Lực</DisplayName>
+      <Desc>Thân thể cùng không gian chi đầu nguồn Bát Cực khiếu sinh ra trong minh minh liên hệ, thể nội thật khí hơi nhiễm lên một tia Bát Cực chân lực. Loại này biến hóa tại sử dụng thái hư tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể cứng cỏi [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A03_TaiXuJingHua">
+      <DisplayName>Ngũ Hành Vạn Hóa</DisplayName>
+      <Desc>Thân thể cùng hỗn độn chi lực sinh ra trong minh minh liên hệ, có được một tia nhỏ xíu diễn hóa Ngũ Hành vạn vật lực lượng. Loại này biến hóa tại sử dụng thái hư tinh hoa rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể pháp bảo trấn áp tỉ lệ [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A01_XuanTianZiQi">
+      <DisplayName>Chu Thiên Tinh Huy</DisplayName>
+      <Desc>Thân thể cùng chu thiên ba trăm sáu mươi lăm tinh đấu sinh ra trong minh minh liên hệ, thể nội thật khí hơi nhiễm lên một tia chu thiên tinh huy. Loại này biến hóa tại sử dụng Huyền Thiên tử khí rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A02_XuanTianZiQi">
+      <DisplayName>Tam Viên Tôn Lực</DisplayName>
+      <Desc>Thân thể cùng Tử Vi, quá nhỏ, trời thị ba viên sinh ra trong minh minh liên hệ, thể nội thật khí hơi nhiễm lên một tia ba viên tôn lực. Loại này biến hóa tại sử dụng Huyền Thiên tử khí rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công [/color][/size]</Desc>
+    </Text>
+    <Text Name="QuenchingLabel_Lv4_A03_XuanTianZiQi">
+      <DisplayName>Ngũ Đức Tịch Kiếp</DisplayName>
+      <Desc>Thân thể cùng hỗn độn chi lực sinh ra trong minh minh liên hệ, có được một tia nhỏ xíu ngăn cách Ngũ Hành vạn vật lực lượng. Loại này biến hóa tại sử dụng Huyền Thiên tử khí rèn luyện thân thể thường có càng kỷ trà cao hơn suất thu hoạch được.[size=10][color=#D06508]\n Trung lượng đề cao sở thuộc bí thể tính năng \n Chút ít tăng lên Luyện Thể giả tất cả bí thể Linh Khí Hộ Thuẫn xuyên thấu suất [/color][/size]</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,187 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="GodCity_Housing">
+      <DisplayName>Thần Dân Cư Sở</DisplayName>
+      <Desc>Vì thần quốc thần dân cung cấp chỗ ở, có thể đề cao thần dân hạn mức cao nhất.</Desc>
+    </Text>
+    <Text Name="GodCity_Guard">
+      <DisplayName>Hộ Pháp Điện</DisplayName>
+      <Desc>Cung phụng hộ pháp công trình, có thể nhờ vào đó thu hoạch được hộ pháp phù hộ đề cao thần đạo người tu hành tự thân năng lực.</Desc>
+    </Text>
+    <Text Name="GodCity_FaithWay">
+      <DisplayName>Diễn Diệu Đường</DisplayName>
+      <Desc>Mỗi một tòa diễn diệu đường đều có thể câu thông một cái thế gian thành thị đại diện điểm cung phụng pho tượng, cứ như vậy, thần đạo người tu hành liền có thể tùy thời tùy chỗ thu hoạch pho tượng bên trên tích lũy phàm nhân tín ngưỡng, cũng nhờ vào đó phát huy một chút thần dị.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoRateUp">
+      <DisplayName>Thánh Bảo Các</DisplayName>
+      <Desc>Lấy tín ngưỡng chi lực cấu trúc điện đường, tự thân tín ngưỡng thần khí tại thần quốc bên trong chiếu rọi. Đề cao Thánh bảo các đẳng cấp liền có thể tăng cường tự thân tín ngưỡng thần khí.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd1">
+      <DisplayName>Thánh Bảo Các - Phong Vân Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo phong vân chi khí, càng thêm linh động phiêu dật.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd2">
+      <DisplayName>Thánh Bảo Các - Quân Thiên Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo thiên quân chi lực, càng có uy lực.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd3">
+      <DisplayName>Thánh Bảo Các - Chân Cương Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo thật vừa chi lực, càng cứng rắn hơn.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd4">
+      <DisplayName>Thánh Bảo Các - Thiên Nhu Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo ngàn nhu chi lực, càng có mềm dẻo.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd5">
+      <DisplayName>Thánh Bảo Các - Huyền Nhận Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo huyền lưỡi đao chi lực, sắc bén vô song.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd6">
+      <DisplayName>Thánh Bảo Các - Hồn Trầm Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo hồn trầm chi lực, không gì không phá.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd7">
+      <DisplayName>Thánh Bảo Các - Giới Tử Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo giới tử chi lực, thu nhỏ hình thể, khiến người khó xem xét.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd8">
+      <DisplayName>Thánh Bảo Các - Thiên Lôi Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo thiên lôi chi lực, uy năng vô phương.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd9">
+      <DisplayName>Thánh Bảo Các - Vạn Linh Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo vạn linh chi lực, nội tình hùng hậu.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd10">
+      <DisplayName>Thánh Bảo Các - Khiếu Phong Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo Khiếu Phong chi lực, trong nháy mắt vượt qua nghìn dặm.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd11">
+      <DisplayName>Thánh Bảo Các - Huyền Trùng Điện</DisplayName>
+      <Desc>Có thể để thánh vật kèm theo Huyền Trùng chi lực, không ai có thể ngăn cản.</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd1">
+      <DisplayName>Thánh Bảo Các - Ngũ Độc Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được ngũ độc chi lực. Mỗi 36 Lần công kích người tu hành bản thể, sẽ xuyên thấu hộ thuẫn tạo thành ngoài định mức tổn thương.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Mỗi 36 Lần công kích người tu hành bản thể, sẽ xuyên thấu hộ thuẫn tạo thành ngoài định mức tổn thương.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd2">
+      <DisplayName>Thánh Bảo Các - Linh Trùng Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được linh xông chi lực. Mỗi 18 Lần công kích sẽ đối mục tiêu địch nhân một lần phát động pháp thuật.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Mỗi 18 Lần công kích sẽ đối mục tiêu địch nhân một lần phát động pháp thuật.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd3">
+      <DisplayName>Thánh Bảo Các - Thánh Hộ Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được thánh hộ chi lực. Hộ thể kỹ năng đề cao 5.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Hộ thể kỹ năng đề cao 3.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd4">
+      <DisplayName>Thánh Bảo Các - Thánh Pháp Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được thánh pháp chi lực. Thuật pháp kỹ năng đề cao 5.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Thuật pháp kỹ năng đề cao 3.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd5">
+      <DisplayName>Thánh Bảo Các - Thánh Ngự Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được thánh ngự chi lực. Ngự khí kỹ năng đề cao 5.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Ngự khí kỹ năng đề cao 3.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd6">
+      <DisplayName>Thánh Bảo Các - Linh Quy Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được linh quy chi lực. Tạo thành tổn thương 3% Sẽ bổ sung vì pháp bảo tự thân linh khí.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Tạo thành tổn thương 3% Sẽ bổ sung vì pháp bảo tự thân linh khí.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd7">
+      <DisplayName>Thánh Bảo Các - Phân Quang Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được phân quang chi lực. Mỗi công kích 15 Lần, sinh ra 1 Đạo Kiếm Quang Phân Hóa, tiếp tục 15 Giây.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Mỗi công kích 15 Lần, sinh ra 1 Đạo Kiếm Quang Phân Hóa, tiếp tục 15 Giây.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd8">
+      <DisplayName>Thánh Bảo Các - Hồi Tức Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được về hơi thở chi lực. Mỗi 7 Lần công kích sẽ giảm bớt 1 Giây kỹ năng CD.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Mỗi 7 Lần công kích sẽ giảm bớt 1 Giây kỹ năng CD.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd9">
+      <DisplayName>Thánh Bảo Các - Cửu Cực Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được chín cực chi lực. Tạo thành tổn thương lúc, có 4% Tỉ lệ tạo thành 9 Lần tổn thương.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Tạo thành tổn thương lúc, có 4% Tỉ lệ tạo thành 9 Lần tổn thương.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd10">
+      <DisplayName>Thánh Bảo Các - Vô Cực Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được Vô Cực chi lực. Kiếm thứ nhất uy lực gia tăng 3 Lần, pháp bảo bổ sung linh khí thiết lập lại.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Kiếm thứ nhất uy lực gia tăng 3 Lần, pháp bảo bổ sung linh khí thiết lập lại.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd11">
+      <DisplayName>Thánh Bảo Các - Phá Cương Điện</DisplayName>
+      <Desc>Có thể để thánh vật có được phá cương chi lực. Công kích địch quân bản thể lúc, tạo thành 1.25 Lần tổn thương.</Desc>
+      <Levels.0.Effects.0.Ability.Desc>Công kích địch quân bản thể lúc, tạo thành 1.25 Lần tổn thương.</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_WishTree">
+      <DisplayName>Kỳ Nguyện Chi Thụ</DisplayName>
+      <Desc>Từ phàm nhân nguyện vọng ngưng tụ cây cối, có thể mượn trợ những này hồng trần chi khí hơi giảm xuống thần tính.</Desc>
+    </Text>
+    <Text Name="GodCity_XinyangShendian">
+      <DisplayName>Tín Ngưỡng Thần Điện</DisplayName>
+      <Desc>Ngưng tụ tín ngưỡng chi lực thần điện, có thể đề cao từ thần quốc sinh ra tín ngưỡng hiệu suất.</Desc>
+    </Text>
+    <Text Name="GodCity_LiuLiShenDian">
+      <DisplayName>Lưu Ly Thần Điện</DisplayName>
+      <Desc>Phóng đại hộ pháp chi lực thần điện, có thể đề cao từ hộ pháp mang đến năng lực cường độ.</Desc>
+    </Text>
+    <Text Name="GodCity_ThunderDefend">
+      <DisplayName>Ngự Thiên Điện</DisplayName>
+      <Desc>Ngưng tụ tín ngưỡng chi lực, lấy bài trừ gạt bỏ thiên uy, có thể giảm xuống thiên kiếp uy lực.</Desc>
+    </Text>
+    <Text Name="GodCity_FengShenTai">
+      <DisplayName>Phong Thần Đài</DisplayName>
+      <Desc>Thần linh sắc phong tòng thần chỗ, đem hoàn toàn tín ngưỡng hạch tâm tín đồ sắc phong làm hộ pháp.</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_A">
+      <DisplayName>Thiên Kim Cư</DisplayName>
+      <Desc>Đề cao hạch tâm tín đồ hạn mức cao nhất</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_B">
+      <DisplayName>U Mộc Cư</DisplayName>
+      <Desc>Đề cao hạch tâm tín đồ hạn mức cao nhất</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_C">
+      <DisplayName>Huyền Thủy Cư</DisplayName>
+      <Desc>Đề cao hạch tâm tín đồ hạn mức cao nhất</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_D">
+      <DisplayName>Sí Hỏa Cư</DisplayName>
+      <Desc>Đề cao hạch tâm tín đồ hạn mức cao nhất</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_E">
+      <DisplayName>Hậu Thổ Cư</DisplayName>
+      <Desc>Đề cao hạch tâm tín đồ hạn mức cao nhất</Desc>
+    </Text>
+    <Text Name="GodCity_Housing_Lv2">
+      <DisplayName>Phổ Hóa Cư</DisplayName>
+      <Desc>Cao cấp thần dân cư chỗ, có thể chứa đựng đại lượng thần dân.</Desc>
+    </Text>
+    <Text Name="GodCity_Housing_Lv2_2">
+      <DisplayName>Thông Hóa Cư</DisplayName>
+      <Desc>Cao cấp thần dân cư chỗ, có thể chứa đựng đại lượng thần dân.</Desc>
+    </Text>
+    <Text Name="GodCity_HongChenKuHai">
+      <DisplayName>Hồng Trần Khổ Hải</DisplayName>
+      <Desc>Dẫn hồng trần chúng sinh nỗi khổ như thần quốc, có thể diện rộng hạ thấp thần tính.</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_1">
+      <DisplayName>Cảm Triệu Đường</DisplayName>
+      <Desc>Tại 1 Cấp 2 Cấp 3 Cấp thời gian đừng đề cập cung cấp thần thông: 《 Cảm hoá thuật 》《 Ứng nguyện thuật 》《 Duy tôn pháp 》. Có thể tại trong một khoảng thời gian đề cao mình thần linh phụ thân chỗ khu vực cơ sở vật tư sản xuất.</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_2">
+      <DisplayName>Thông Tâm Các</DisplayName>
+      <Desc>1 Cấp cung cấp thần thông 《 Tĩnh tâm 》: Đối một cái không phải thần tu nhân vật phóng thích, khiến cho cảm xúc phóng đại hệ số giảm xuống 25%, tiếp tục 7 Trời.\n2 Cấp cung cấp thần thông 《 Địch tâm 》: Vì nhân vật hóa giải một cái chấp niệm. Cũng thu hoạch được một cái chấp niệm kết tinh.</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_3">
+      <DisplayName>Thần Uy Các</DisplayName>
+      <Desc>1 Cấp cung cấp thần thông 《 Thần hóa 》: Thi pháp làm tự thân thần tính lâm thời đề cao đến cực hạn, trên diện rộng đề cao sức chiến đấu.\n2 Cấp cung cấp thần thông 《 Thần ân ban thưởng mệnh 》: Tiêu hao tự thân nhân tính, nếm thử vì thực vật thông linh, thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Thực vật tại thông linh bên trong lúc không thể bị lần nữa thông linh.</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_4">
+      <DisplayName>Kiền Tâm Đường</DisplayName>
+      <Desc>1 Cấp cung cấp thần thông 《 Khuyến thiện 》: Khuyến thiện phe bạn hoặc là trung lập nội môn nhân vật, nếm thử đem chuyển hóa thành hạch tâm tín đồ.\n2 Cấp cung cấp thần thông 《 Thần linh hỏi tung pháp 》: Lựa chọn một vai, nếm thử thu hoạch hành tung. Thần dân số lượng càng nhiều, hiểu rõ tin tức càng nhiều, thu hoạch hành tung xác suất thành công càng cao.</Desc>
+    </Text>
+  </List>
+</Texts>

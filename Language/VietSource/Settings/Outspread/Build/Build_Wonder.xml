@@ -1,0 +1,86 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="StarDustLake">
+      <DisplayName>Lạc Tinh Đàm</DisplayName>
+      <Desc>Bát phương dòng nước trải qua nhân công đào móc hội tụ đến nơi này, lại hướng chảy nơi xa, có thể nói xuyên suốt đông tây nam bắc, ban đêm liền Ngân Hà đều muốn thò một chân vào.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Giải tỏa thu thập thiên đạo chính sách</Effect>
+    </Text>
+    <Text Name="XiuXianCollege">
+      <DisplayName>Đại Đạo Viện</DisplayName>
+      <Desc>Giáo dục cũng nên lựa chọn thanh tịnh mà chỗ thật xa, dạng này học sinh không đọc sách liền sẽ cực độ nhàm chán, muốn chạy trốn cũng trốn không thoát.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Kiến thiết tiêu hao -20%</Effect>
+    </Text>
+    <Text Name="HugeToolCabin">
+      <DisplayName>Thiên Cơ Các</DisplayName>
+      <Desc>Thiên Cơ các không tầm thường kiến trúc, các bộ ti chức, nhưng vì trong lòng bàn tay vật không thể. Lấy dệt áo, như ngàn tia xuyên vân. Lấy chế giới, như Vạn Nhận gọt núi.----《 Vạn Tượng ghi chép 》</Desc>
+      <Effect>Đưa tặng hai cái khôi lỗi.</Effect>
+    </Text>
+    <Text Name="CelestialCommercial">
+      <DisplayName>Bạch Vân Thương Hội</DisplayName>
+      <Desc>Này thương hội ở vào quần sơn trong, sắp đặt to lớn trận pháp phòng ngừa phá hư, đã đạt thế gian pháp cực hạn, là các đại tiên nhà hành thương căn cứ. Vì cái gì các đại môn phái không có loại trận pháp này liền không được biết rồi.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Tất cả nhân vật tư bớt hai mươi phần trăm.</Effect>
+    </Text>
+    <Text Name="GreenBrothel">
+      <DisplayName>Lục Lâu Phường</DisplayName>
+      <Desc>Tọa lạc tại trên hồ lục lâu phường phàm nhân nhìn chỉ là cấp cao khách sạn, người có tu hành thì có thể thu hoạch được bài trừ tạp niệm đặc thù phục vụ, có lẽ đây cũng là tu hành hấp dẫn người địa phương một trong đi.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Đến đây lịch luyện có thể đạt được hảo tâm tình.</Effect>
+    </Text>
+    <Text Name="AppTower">
+      <DisplayName>Ân Đức Tháp</DisplayName>
+      <Desc>Vì thần xây dẫn độ chỗ, này đại ân đại đức không thể báo đáp.----《 Vạn Tượng ghi chép 》</Desc>
+      <Effect>Tất cả thần tu người +1 Thần quốc khu vực.</Effect>
+    </Text>
+    <Text Name="RiverDam">
+      <DisplayName>Giang Yển</DisplayName>
+      <Desc>Ngẫm lại bất kỳ một cái nào to lớn kiến trúc phía sau rốt cuộc muốn nhiều ít cái da mặt dày bạo quân? Thần tiên liền không thể giúp đỡ chút?----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Tất cả thần tu người +1 Thần quốc khu vực.</Effect>
+    </Text>
+    <Text Name="MountTemple">
+      <DisplayName>Trấn Sơn Lâu</DisplayName>
+      <Desc>Ngàn dặm con đê, bại tại tổ kiến. Vạn trượng núi non, hợp nhỏ bé trị được xốp, dù chí cao sáng mắt khéo tay không thể đến cũng.----《 Vạn Tượng ghi chép 》</Desc>
+      <Effect>Tất cả thần tu người +1 Thần quốc khu vực.</Effect>
+    </Text>
+    <Text Name="SanQingTemple">
+      <DisplayName>Tam Thanh Điện</DisplayName>
+      <Desc>Tất cả mọi người muốn một cái cho phụng Tam Thanh địa phương. Nhưng ở thế gian tu thứ này thật đúng là tốn công mà không có kết quả.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Tất cả môn phái thêm một cái nhân tình.</Effect>
+    </Text>
+    <Text Name="TreeGrave">
+      <DisplayName>Táng Mộc Hải</DisplayName>
+      <Desc>Tại Nam Cương, mọi người tin tưởng cây cối giống động vật đồng dạng, không xử lý thi thể liền dễ dàng đưa tới oán hận. Chết đi cổ thụ bị thu thập làm thành cây dáng vẻ, giống như có thể thu thập vạn vật linh.----《 Vạn Tượng ghi chép 》</Desc>
+      <Effect>Giải tỏa thu thập thiên đạo chính sách.</Effect>
+    </Text>
+    <Text Name="GroundAlter">
+      <DisplayName>Địa Đàn</DisplayName>
+      <Desc>Phàm nhân rất khó tìm đến trong núi sâu, có cái cự đại hình tám cạnh hố to, trong hầm lấp kín trên núi chảy xuống nước suối, ở giữa có cái đại đỉnh.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Giải tỏa thu thập thiên đạo chính sách.</Effect>
+    </Text>
+    <Text Name="WaterTemple">
+      <DisplayName>Tu Di Viện</DisplayName>
+      <Desc>Toà này chùa miếu giống thuyền đồng dạng, đứng ở phía trên còn có thể cảm nhận được nặng nề lay động, đồng thời cũng có thể cảm nhận được an toàn cùng ổn định. Ta không khỏi nghĩ đến, Phật có phải là chỉ phiêu tại trên nước chùa miếu?----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Trận pháp ổn định độ tăng lên 20%.</Effect>
+    </Text>
+    <Text Name="CelestialPalace">
+      <DisplayName>Tử Tiêu Cung</DisplayName>
+      <Desc>Tử Tiêu Cung giống như Thiên Đình thánh địa, mọi người đều biết, không xa không giới.----《 Vạn Tượng ghi chép 》</Desc>
+      <Effect>Tất cả môn phái thêm một cái nhân tình.</Effect>
+    </Text>
+    <Text Name="CircleTemple">
+      <DisplayName>Viên Huyền Quan</DisplayName>
+      <Desc>Bởi vì cái gọi là địa phương Việt đại nhân càng nhiều, tròn huyền xem quảng trường diện tích cử thế vô song, đến đây bái phỏng khách tới cũng là chen vai thích cánh.----《 Lục đạo tạp ký 》</Desc>
+      <Effect>Nơi đây tín ngưỡng / Oán hận thu thập tốc độ gấp bội.</Effect>
+    </Text>
+    <Text Name="CityMansion">
+      <DisplayName>Thành Trại</DisplayName>
+      <Desc>
+城寨：所有地点人口提高速度增加100%。“城寨是一种全新的民房建设形式，它几乎可以建在任何地方，只需要很少的资源。只可惜人再多也无法解决吃饭问题。”</Desc>
+      <Effect>Nơi đây đề cao tốc độ gia tăng 100%.</Effect>
+    </Text>
+    <Text Name="RedTombstone">
+      <DisplayName>Hồng Bi Lâm</DisplayName>
+      <Desc>
+“碑林中记载了数人的生平。其中有皇帝也有凡人，唯一的共同点就是他们都死了。”----《六道杂记》“碑中所记乃变幻之根源，世间七情六欲皆在其内，观止不禁仰叹，不胜惶恐。恐为人难越碑而行，恐为人只步向其中之一。”----《万象录》</Desc>
+      <Effect>Có thể trực tiếp nhìn rõ tất cả mọi người một cái yêu thích.</Effect>
+    </Text>
+  </List>
+</Texts>

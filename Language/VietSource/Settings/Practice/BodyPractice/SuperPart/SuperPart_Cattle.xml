@@ -1,0 +1,20 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Cattle_1">
+      <Prefix>Tứ Tượng huyền hóa</Prefix>
+      <Suffix>Phúc</Suffix>
+      <Desc>Ngưu yêu nhất tộc bí truyền chi thể, lấy Kim Mộc Thủy Hỏa tứ hạnh chi lực rèn luyện dạ dày, làm cho tiêu hóa lực đại tăng.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả thôn phệ vật phẩm cấp bậc cao nhất \n Đại lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa tỉ lệ \n Đại lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng \n Đại lượng đề cao Luyện Thể giả đồ ăn tiêu hao tăng thêm \n Đại lượng đề cao Luyện Thể giả tinh nguyên thu hoạch được suất \n Lượng lớn đề cao Luyện Thể giả sức ăn</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Cattle_2">
+      <Prefix>Xâu tinh</Prefix>
+      <Suffix>Giác</Suffix>
+      <Desc>Ngưu yêu nhất tộc bí truyền chi thể, tuyệt sát chi bí thể, tu luyện tới cực hạn có thể dẫn động tinh tú chi lực, không gì không phá.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản trên diện rộng đề cao bí thể uy lực</Levels.1.Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,20 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="YinYangErosion">
+      <DisplayName>Âm Dương Xâm Thực</DisplayName>
+      <Desc>Sử dụng âm dương chi lực giảm xuống địch nhân phòng ngự.</Desc>
+    </Text>
+    <Text Name="BambooBedFeel">
+      <DisplayName>Lương Ý</DisplayName>
+      <Desc>Giường trúc mang đến trận trận ý lạnh</Desc>
+    </Text>
+    <Text Name="Modifier_YG_YinYangForce">
+      <DisplayName>Nguyên Thân Chân Lực ( Hỗn )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao ngự khí uy lực, bí thể uy lực, Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Fish_EndureHunger">
+      <DisplayName>Nại Ngạ</DisplayName>
+      <Desc>Ăn kim hoàng ngắn điêu, càng thêm nhịn đói.</Desc>
+    </Text>
+  </List>
+</Texts>

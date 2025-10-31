@@ -1,0 +1,31 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Region_Base">
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc.</Desc>
+    </Text>
+    <Text Name="zhongyuan">
+      <DisplayName>Trung Nguyên</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất đại lượng tông thạch, chút ít gỗ thô cùng lúa mì.</Desc>
+    </Text>
+    <Text Name="JiangAnWoYe">
+      <DisplayName>Giang Ngạn Ốc Dã</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất đại lượng lúa mì, chút ít tông thạch.</Desc>
+    </Text>
+    <Text Name="DaXueYuan">
+      <DisplayName>Đại Tuyết Nguyên</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất đại lượng linh thạch, chút ít gỗ thô.</Desc>
+    </Text>
+    <Text Name="DaMo">
+      <DisplayName>Đại Mạc</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất đại lượng linh thạch, chút ít vật liệu đá.</Desc>
+    </Text>
+    <Text Name="NanHuang">
+      <DisplayName>Nam Hoang</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất đại lượng gỗ thô.</Desc>
+    </Text>
+    <Text Name="OurPlace">
+      <DisplayName>Lĩnh Nam</DisplayName>
+      <Desc>Nơi đây vì địa khu, nhưng kiến thiết các loại sản xuất hình kiến trúc. Nhưng sản xuất gỗ thô, vật liệu đá, lúa mì.</Desc>
+    </Text>
+  </List>
+</Texts>

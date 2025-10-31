@@ -1,0 +1,42 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Boss_PartFight">
+      <DisplayName>Boss Thông Dụng Bộ Vị Chiến Đấu Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Boss_Jiaolong">
+      <DisplayName>Giao Long</DisplayName>
+    </Text>
+    <Text Name="Boss_JiaolongFight">
+      <DisplayName>Giao Long Chiến Đấu Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Boss_Jiaolong_Part">
+      <DisplayName>Giao Long Bộ Vị</DisplayName>
+    </Text>
+    <Text Name="Boss_Jiaolong_Part1">
+      <DisplayName>Giao Long Bộ Vị Hư Nhược</DisplayName>
+    </Text>
+    <Text Name="Boss_Jiaolong_JiSiGongYang">
+      <DisplayName>Thành Trường</DisplayName>
+      <Desc>Yêu Long từ tế phẩm bên trong thu hoạch lực lượng, linh khí trở nên càng hùng hậu.</Desc>
+    </Text>
+    <Text Name="Boss_Jiaolong_Shuiling">
+      <DisplayName>Thủy Linh Chi Lực</DisplayName>
+      <Desc>Ngưng tụ thủy linh chi lực, đạt tới 100 Tầng sẽ phóng thích trạch quốc.</Desc>
+    </Text>
+    <Text Name="Boss_Jiaolong_LongNu">
+      <DisplayName>Long Nộ</DisplayName>
+      <Desc>Yêu Long tiến vào phẫn nộ trạng thái, toàn thuộc tính đề cao.</Desc>
+    </Text>
+    <Text Name="Boss_Jiaolong_Longxi">
+      <DisplayName>Long Hấp Thuật</DisplayName>
+      <Desc>Yêu Long hít vào một hơi thật dài, nhân vật trong thân thể trình độ ngay tại nhanh chóng xói mòn!</Desc>
+    </Text>
+    <Text Name="Boss_Jiaolong_zhenlong">
+      <DisplayName>Chân Long</DisplayName>
+    </Text>
+    <Text Name="Boss_Jiaolong_fanshi">
+      <DisplayName>Phệ - Giao Long Phản Phệ</DisplayName>
+      <Desc>Sau một khoảng thời gian đem phản phệ pháp bảo, pháp bảo linh khí cắt giảm một nửa, Hỏa thuộc tính pháp bảo hiệu quả gấp bội, Thổ thuộc tính pháp bảo hiệu quả giảm phân nửa.</Desc>
+    </Text>
+  </List>
+</Texts>

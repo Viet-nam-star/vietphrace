@@ -1,0 +1,91 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobMine">
+      <DisplayName>Oạt Khoáng</DisplayName>
+    </Text>
+    <Text Name="JobCarry">
+      <DisplayName>Bàn Vận</DisplayName>
+    </Text>
+    <Text Name="JobBuild">
+      <DisplayName>Kiến Tạo</DisplayName>
+    </Text>
+    <Text Name="JobFixBuilding">
+      <DisplayName>Tu Lý</DisplayName>
+    </Text>
+    <Text Name="JobMoveBuilding">
+      <DisplayName>Di Động Kiến Trúc</DisplayName>
+    </Text>
+    <Text Name="JobSetupBuilding">
+      <DisplayName>An Trang Kiến Trúc</DisplayName>
+    </Text>
+    <Text Name="JobPlant">
+      <DisplayName>Chủng Thực</DisplayName>
+    </Text>
+    <Text Name="JobOutFire">
+      <DisplayName>Diệt Hỏa</DisplayName>
+    </Text>
+    <Text Name="JobHarvest">
+      <DisplayName>Thu Hoạch</DisplayName>
+    </Text>
+    <Text Name="JobCutoff">
+      <DisplayName>Di Trừ</DisplayName>
+    </Text>
+    <Text Name="JobCutoffTree">
+      <DisplayName>Khảm Phạt</DisplayName>
+    </Text>
+    <Text Name="JobSeachItem">
+      <DisplayName>Sưu Tác</DisplayName>
+    </Text>
+    <Text Name="JobSeachNpc">
+      <DisplayName>Sưu Tác</DisplayName>
+    </Text>
+    <Text Name="JobCarryOut">
+      <DisplayName>Bàn Khai</DisplayName>
+    </Text>
+    <Text Name="JobDismantle">
+      <DisplayName>Sách Trừ</DisplayName>
+    </Text>
+    <Text Name="JobMakeItem">
+      <DisplayName>Chế Tạo</DisplayName>
+    </Text>
+    <Text Name="JobRemoveFloor">
+      <DisplayName>Di Trừ Địa Bản</DisplayName>
+    </Text>
+    <Text Name="JobTreatHim">
+      <DisplayName>Trị Liệu</DisplayName>
+    </Text>
+    <Text Name="JobCarryToBed">
+      <DisplayName>Bàn Nhân Thượng Sàng</DisplayName>
+    </Text>
+    <Text Name="JobFeedHim">
+      <DisplayName>Chiếu Cố</DisplayName>
+    </Text>
+    <Text Name="JobCarryWater">
+      <DisplayName>Thiêu Thủy</DisplayName>
+    </Text>
+    <Text Name="JobExplore">
+      <DisplayName>Tham Tác</DisplayName>
+    </Text>
+    <Text Name="JobBuryHim">
+      <DisplayName>Mai Táng</DisplayName>
+    </Text>
+    <Text Name="JobHunting">
+      <DisplayName>Thú Liệp</DisplayName>
+    </Text>
+    <Text Name="JobSlaughter">
+      <DisplayName>Đồ Tể</DisplayName>
+    </Text>
+    <Text Name="JobKill">
+      <DisplayName>Kích Sát</DisplayName>
+    </Text>
+    <Text Name="JobMoveNpc">
+      <DisplayName>Bàn Vận</DisplayName>
+    </Text>
+    <Text Name="JobCleanFloor">
+      <DisplayName>Thanh Khiết</DisplayName>
+    </Text>
+    <Text Name="JobSacrifice">
+      <DisplayName>Hiến Tế</DisplayName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,36 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Grass" sParam="Plant">
+      <ThingName>Dã Thảo</ThingName>
+      <Desc>Cỏ dại.</Desc>
+    </Text>
+    <Text Name="IceGrass" sParam="Plant">
+      <ThingName>Băng Thảo</ThingName>
+      <Desc>Băng nguyên sinh trưởng cỏ dại.</Desc>
+    </Text>
+    <Text Name="Reed" sParam="Plant">
+      <ThingName>Lô Vi</ThingName>
+      <Desc>Lớn ở mép nước thực vật, ngoại hình mỹ quan.</Desc>
+    </Text>
+    <Text Name="LongGrass" sParam="Plant">
+      <ThingName>Trường Thảo</ThingName>
+      <Desc>Cỏ dại.</Desc>
+    </Text>
+    <Text Name="Raspberry" sParam="Plant">
+      <ThingName>Long Tiên Quả</ThingName>
+      <Desc>Long tiên tưới tiêu sau quả dại, trái cây có khác linh dị, dùng ăn có thể nửa ngày bên trong không đói bụng không mệt. Nhưng là một khi lấy xuống sẽ rất nhanh hư thối.</Desc>
+    </Text>
+    <Text Name="Lotus" sParam="Plant">
+      <ThingName>Liên</ThingName>
+      <Desc>Sống dưới nước thực vật, ngoại hình mỹ lệ. Gốc rễ thân có thể ăn.</Desc>
+    </Text>
+    <Text Name="LittleRock" sParam="Plant">
+      <ThingName>Tiểu Nham Khối</ThingName>
+      <Desc>Tản mát trên mặt đất hòn đá nhỏ.</Desc>
+    </Text>
+    <Text Name="IceLittleRock" sParam="Plant">
+      <ThingName>Tiểu Băng Nham</ThingName>
+      <Desc>Tản mát trên mặt đất hòn đá nhỏ.</Desc>
+    </Text>
+  </List>
+</Texts>

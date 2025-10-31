@@ -1,0 +1,8 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="DLC_Plant_HuangJing" sParam="Plant">
+      <ThingName>Hoàng Tinh</ThingName>
+      <Desc>Sinh trưởng tại núi Võ Đang một loại linh dược. Tính thích che lấp, trồng đối thổ nhưỡng độ phì yêu cầu tương đối cao.</Desc>
+    </Text>
+  </List>
+</Texts>

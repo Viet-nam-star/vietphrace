@@ -1,0 +1,30 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BambooBed">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="BambooLight">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_BambooScreen1">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_BambooScreen2">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_WaterWheel">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_BambooPavilion">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="LsPanda_Carve">
+      <Type>Linh sủng</Type>
+    </Text>
+  </List>
+</Texts>

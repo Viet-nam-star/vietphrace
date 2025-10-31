@@ -1,0 +1,21 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="YinChaos">
+      <DisplayName>Vĩnh Dạ ( Âm Dương Kỳ Thạch )</DisplayName>
+    </Text>
+    <Text Name="Hotpot_Heat">
+      <DisplayName>Nhiệt Lãng ( Địa Phế Chi Khẩu )</DisplayName>
+      <StoryDesc>Địa phế miệng gần nhất không quá ổn định, không ngừng phun ra sóng nhiệt.</StoryDesc>
+    </Text>
+    <Text Name="ColdHole_Cold">
+      <DisplayName>Hàn Khí ( Huyền Băng Đan Lô )</DisplayName>
+      <StoryDesc>Huyền Băng Đan lô không quá ổn định, hàn khí không ngừng từ đó phun ra.</StoryDesc>
+    </Text>
+    <Text Name="Lightning_DragonHole">
+      <DisplayName>Lôi Bạo ( Thần Bí Động Huyệt )</DisplayName>
+    </Text>
+    <Text Name="DustStorm_Dimu">
+      <DisplayName>Trần Bạo ( Địa Mẫu Thạch Bi )</DisplayName>
+    </Text>
+  </List>
+</Texts>

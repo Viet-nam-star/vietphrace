@@ -1,0 +1,44 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Policy_TianDaoShenDan">
+      <DisplayName>Thu Tập Thiên Đạo</DisplayName>
+      <Desc>Khả quan đo tinh tượng hoặc phong thuỷ, mỗi cách một đoạn thời gian liền tạo ra thiên đạo thần đan.</Desc>
+    </Text>
+    <Text Name="Policy_TreasureHunt">
+      <DisplayName>Tầm Trân</DisplayName>
+      <Desc>Tiến về chưa mở qua địa phương tìm kiếm hiếm thấy trân bảo. Khác biệt trân bảo cần ngộ tính cao thấp cùng phương pháp không hoàn toàn giống nhau.</Desc>
+    </Text>
+    <Text Name="Policy_Acceleration">
+      <DisplayName>Lao Tác</DisplayName>
+      <Desc>Để người đại diện cùng đệ tử đi giám sát lao động, không định kỳ sẽ có ngoài định mức sản xuất. Đồng ruộng sản xuất nhận làm nông thuộc tính ảnh hưởng, quặng mỏ cùng linh thạch quảng trường sản xuất nhận kim thạch ảnh hưởng, đốn củi trận sản xuất nhận nhân số ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Policy_Discipline">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Tỉnh táo thế nhân không cần thiết phóng túng làm ác. Tình huống khác nhau hạ, cần khai thác khác biệt giới luật. Thành công hay không nhận chiến đấu ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Policy_Secret">
+      <DisplayName>Mật Mưu</DisplayName>
+      <Desc>Để thờ phụng cái khác đại diện thế lực người chuyển ném bên ta, hoặc là quấy nhiễu cái khác đại diện thế lực hành vi, hoặc là nhiễu loạn thường nhân sinh hoạt. Muốn thành công cần nhất định ngộ tính, hoặc là đặc thù nào đó phương pháp.</Desc>
+    </Text>
+    <Text Name="Policy_Sermon">
+      <DisplayName>Truyện Đạo</DisplayName>
+      <Desc>Hướng thế nhân tuyên truyền chúng ta dạy chỗ tốt. Quá trình bên trong cần ứng đối các loại vấn đề, kết quả nhận mị lực, lực hấp dẫn, ổn định độ ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Policy_Give">
+      <DisplayName>Bố Thi</DisplayName>
+      <Desc>Bằng vào chúng ta tất cả đưa cho có cần người, quá trình bên trong cần ứng đối các loại vấn đề. Có thể thu lấy được chút ít tín đồ, lực hấp dẫn, hoặc là ảnh hưởng giá trị.</Desc>
+    </Text>
+    <Text Name="Policy_Missionary">
+      <DisplayName>Bố Thi</DisplayName>
+      <Desc>Bằng vào chúng ta tất cả đưa cho có cần người, quá trình bên trong cần ứng đối các loại vấn đề. Có thể thu lấy được chút ít tín đồ, lực hấp dẫn, hoặc là ảnh hưởng giá trị.</Desc>
+    </Text>
+    <Text Name="Policy_Submiss">
+      <DisplayName>Thu Biên</DisplayName>
+      <Desc>Trở thành nơi đây duy nhất đại diện. Trong lúc đó, cần thông qua các loại sự kiện trùng điệp khảo nghiệm, thu hoạch hợp nhất tiến độ, đạt tới 20 Liền có thể hoàn thành hợp nhất. Như nửa đường một bước sơ hở, phàm nhân liền đối với chúng ta lòng còn sợ hãi, nhất định phải lại bắt đầu lại từ đầu. Như nửa đường khai thác cái khác chính sách, hợp nhất cũng sẽ gián đoạn.</Desc>
+    </Text>
+    <Text Name="Policy_God">
+      <DisplayName>Thần Tích</DisplayName>
+      <Desc>Để thần tu đệ tử ở chỗ này hiện ra thần tích.</Desc>
+    </Text>
+  </List>
+</Texts>

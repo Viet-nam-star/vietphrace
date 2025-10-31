@@ -1,0 +1,54 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="LingZhi_Huo" sParam="Plant">
+      <ThingName>Hỏa Linh Căn - Chu Quả Thụ</ThingName>
+      <Desc>Ngũ Hành thần dược chu quả cây, cần sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa. Bởi vì tính đặc dị, nhất định phải tại [temperature]200[/temperature] Trở lên hoàn cảnh bên trong mới có thể sinh trưởng.</Desc>
+    </Text>
+    <Text Name="LingZhi_Jin" sParam="Plant">
+      <ThingName>Kim Linh Căn - Lang Gia Thần Mộc</ThingName>
+      <Desc>Ngũ Hành thần dược Lang Gia quả cây, cần sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa. Đối nhiệt độ cao mười phần mẫn cảm, nhưng tương đối chịu rét, nhất định phải tại nhỏ hơn [temperature]20[/temperature] Hoàn cảnh bên trong mới có thể sinh trưởng.</Desc>
+    </Text>
+    <Text Name="LingZhi_Mu" sParam="Plant">
+      <ThingName>Mộc Linh Căn - Mộc Khô Đằng</ThingName>
+      <Desc>Ngũ Hành thần dược mộc Khô Đằng cây, cần sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa. Đối sinh trưởng đối nhiệt độ yêu cầu mười phần khắc nghiệt, nhất định phải tại [temperature]15[/temperature]-[temperature]35[/temperature] Phạm vi bên trong mới có thể sinh trưởng.</Desc>
+    </Text>
+    <Text Name="LingZhi_Shui" sParam="Plant">
+      <ThingName>Thủy Linh Căn - Ngũ Sắc Kim Liên</ThingName>
+      <Desc>Ngũ Hành thần dược ngũ sắc Kim Liên cây, cần sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu trong nước. Tính thích nhiệt độ thấp, nhất định phải tại [temperature]-120[/temperature] Trở xuống hoàn cảnh bên trong mới có thể sinh trưởng.</Desc>
+    </Text>
+    <Text Name="LingZhi_Tu" sParam="Plant">
+      <ThingName>Thổ Linh Căn - Giả Hoàng Tinh</ThingName>
+      <Desc>Ngũ Hành thần dược giả hoàng tinh cây, cần sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa. Sinh trưởng mười phần kiêng kị nhiệt độ thấp, nhất định phải tại [temperature]30[/temperature] Trở lên hoàn cảnh bên trong mới có thể sinh trưởng.</Desc>
+    </Text>
+    <Text Name="LingZhi_Huo_ZF" sParam="Plant">
+      <ThingName>Hỏa Linh Căn - Chu Quả Thụ</ThingName>
+      <Desc>Ngũ Hành thần dược chu quả cây, truyền ngôn chỉ có thể sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa.</Desc>
+      <StoryBnts.0.Name>Tế Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức cẩn thận quan sát.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Jin_ZF" sParam="Plant">
+      <ThingName>Kim Linh Căn - Lang Gia Thần Mộc</ThingName>
+      <Desc>Ngũ Hành thần dược Lang Gia quả cây, truyền ngôn chỉ có thể sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa.</Desc>
+      <StoryBnts.0.Name>Tế Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức cẩn thận quan sát.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Mu_ZF" sParam="Plant">
+      <ThingName>Mộc Linh Căn - Mộc Khô Đằng</ThingName>
+      <Desc>Ngũ Hành thần dược mộc Khô Đằng cây, truyền ngôn chỉ có thể sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa.</Desc>
+      <StoryBnts.0.Name>Tế Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức cẩn thận quan sát.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Shui_ZF" sParam="Plant">
+      <ThingName>Thủy Linh Căn - Ngũ Sắc Kim Liên</ThingName>
+      <Desc>Ngũ Hành thần dược ngũ sắc Kim Liên cây, truyền ngôn chỉ có thể sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa.</Desc>
+      <StoryBnts.0.Name>Tế Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức cẩn thận quan sát.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Tu_ZF" sParam="Plant">
+      <ThingName>Thổ Linh Căn - Giả Hoàng Tinh</ThingName>
+      <Desc>Ngũ Hành thần dược giả hoàng tinh cây, truyền ngôn chỉ có thể sinh trưởng tại linh khí nồng đậm, Ngũ Hành tương ứng, thổ nhưỡng phì nhiêu chi địa.</Desc>
+      <StoryBnts.0.Name>Tế Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức cẩn thận quan sát.</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

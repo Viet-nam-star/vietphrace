@@ -1,0 +1,133 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LeadExperienceAddtion">
+      <DisplayName>Kinh Lịch Điểm Số Gia Thành</DisplayName>
+    </Text>
+    <Text Name="BaseWorkSpeed">
+      <DisplayName>Cơ Sở Công Tác Tốc Độ</DisplayName>
+      <DisplayValue>{0} Điểm / Giây</DisplayValue>
+      <Desc>Nhân vật cơ sở công việc tốc độ, mỗi giây hoàn thành nhiều ít lượng công việc công việc.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BaseEmotionAddV">
+      <DisplayName>Tâm Tình Cơ Sở Trị</DisplayName>
+      <DisplayValue>{0} Điểm</DisplayValue>
+      <Desc>Nhân vật tâm tình cơ sở giá trị.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="MaxAge">
+      <DisplayName>Thọ Nguyên</DisplayName>
+      <DisplayValue>{0} Năm</DisplayValue>
+      <Desc>Nhân vật có thể sống đến người có tuổi nhất linh.</Desc>
+    </Text>
+    <Text Name="AgeCostSpeed">
+      <DisplayName>Thọ Nguyên Lưu Thệ Tốc Độ</DisplayName>
+      <Desc>Nhân vật tuổi thọ tự nhiên trôi qua lúc tốc độ</Desc>
+    </Text>
+    <Text Name="VisionRadius">
+      <DisplayName>Cảm Tri Phạm Vi</DisplayName>
+      <DisplayValue>{0:N2} Gạo</DisplayValue>
+      <Desc>Nhân vật cảm giác cảnh vật chung quanh phạm vi.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="MoveSpeed">
+      <DisplayName>Di Động Tốc Độ</DisplayName>
+      <DisplayValue>{0:N2} Gạo / Giây</DisplayValue>
+      <Desc>Nhân vật tốc độ di chuyển.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ComfyTMin">
+      <DisplayName>Tối Đê Thư Thích Ôn Độ</DisplayName>
+      <Desc>Nhân vật cảm thấy thoải mái dễ chịu độ ấm thấp nhất.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ComfyTMax">
+      <DisplayName>Tối Cao Thư Thích Ôn Độ</DisplayName>
+      <Desc>Nhân vật cảm thấy thoải mái dễ chịu nhiệt độ cao nhất độ.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ToleranceTMin">
+      <DisplayName>Tối Đê Cực Hạn Ôn Độ</DisplayName>
+      <Desc>Không ảnh hưởng nhân vật khỏe mạnh độ ấm thấp nhất.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ToleranceTMax">
+      <DisplayName>Tối Cao Cực Hạn Ôn Độ</DisplayName>
+      <Desc>Không ảnh hưởng nhân vật khỏe mạnh nhiệt độ cao nhất độ.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="RecoveryPower">
+      <DisplayName>Tự Nhiên Khôi Phục Lực</DisplayName>
+      <DisplayValue>{0}%/ Giây</DisplayValue>
+      <Desc>Nhân vật tự nhiên khôi phục tổn thương bệnh tốc độ.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="PainTolerance">
+      <DisplayName>Đông Thống Cực Hạn</DisplayName>
+      <Desc>Nhân vật đối đau đớn nhẫn nại trình độ.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="IntelligenceSkillEXPConstant">
+      <DisplayName>Học Tập Tốc Độ</DisplayName>
+      <Desc>Nhân vật từ trong thực tiễn thu hoạch kinh nghiệm tốc độ, cũng ảnh hưởng Kim Đan pháp người tu hành thu hoạch lĩnh hội tốc độ.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="EmotionAmplificationFactor">
+      <DisplayName>Tình Tự Phóng Đại Hệ Số</DisplayName>
+    </Text>
+    <Text Name="FavourChangeSpeedRate">
+      <DisplayName>Hảo Cảm Độ Biến Hóa Tốc Độ</DisplayName>
+    </Text>
+    <Text Name="NightmareHappenPercent">
+      <DisplayName>Ngạc Mộng Phát Sinh Kỷ Suất</DisplayName>
+      <Desc>Nhân vật lúc ngủ ác mộng phát sinh tỉ lệ.</Desc>
+    </Text>
+    <Text Name="NiceDreamHappenPercent">
+      <DisplayName>Mỹ Mộng Phát Sinh Kỷ Suất</DisplayName>
+      <Desc>Nhân vật lúc ngủ mộng đẹp phát sinh tỉ lệ.</Desc>
+    </Text>
+    <Text Name="FatigueConsumeConstant">
+      <DisplayName>Tinh Lực Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Nhân vật tinh lực tiêu hao bội suất.</Desc>
+    </Text>
+    <Text Name="FatigueRecoveryConstant">
+      <DisplayName>Tinh Lực Bổ Sung Gia Thành</DisplayName>
+      <Desc>Nhân vật tinh lực bổ sung bội suất.</Desc>
+    </Text>
+    <Text Name="NutritionConsumeConstant">
+      <DisplayName>Thực Vật Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Nhân vật đồ ăn tiêu hao bội suất.</Desc>
+    </Text>
+    <Text Name="NutritionRecoveryConstant">
+      <DisplayName>Thực Vật Bổ Sung Gia Thành</DisplayName>
+      <Desc>Nhân vật đồ ăn bổ sung bội suất.</Desc>
+    </Text>
+    <Text Name="WaterConsumeConstant">
+      <DisplayName>Ẩm Thủy Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Nhân vật uống nước tiêu hao bội suất.</Desc>
+    </Text>
+    <Text Name="WaterRecoveryConstant">
+      <DisplayName>Ẩm Thủy Bổ Sung Gia Thành</DisplayName>
+      <Desc>Nhân vật uống nước bổ sung bội suất.</Desc>
+    </Text>
+    <Text Name="HappyConsumeConstant">
+      <DisplayName>Ngu Nhạc Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Nhân vật giải trí tiêu hao bội suất.</Desc>
+    </Text>
+    <Text Name="HappyRecoveryConstant">
+      <DisplayName>Ngu Nhạc Bổ Sung Gia Thành</DisplayName>
+      <Desc>Nhân vật giải trí bổ sung bội suất.</Desc>
+    </Text>
+    <Text Name="PracticeFoodConsumeConstant">
+      <DisplayName>Tinh Nguyên Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Nhân vật tinh nguyên tiêu hao bội suất.</Desc>
+    </Text>
+    <Text Name="PracticeFoodRecoveryConstant">
+      <DisplayName>Tinh Nguyên Bổ Sung Gia Thành</DisplayName>
+      <Desc>Nhân vật tinh nguyên bổ sung bội suất.</Desc>
+    </Text>
+    <Text Name="MagicDamageRecoveryPowerAddV">
+      <DisplayName>Nội Môn Thương Tự Nhiên Khôi Phục Lực</DisplayName>
+    </Text>
+  </List>
+</Texts>

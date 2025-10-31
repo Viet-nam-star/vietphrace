@@ -1,0 +1,645 @@
+<Texts Type="Story">
+  <List>
+    <Text Name="Secrets_BadFight1">
+      <DisplayName>Tà Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện tà phái đệ tử hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.0.Tip>Luyện Khí kỳ</Selections.0.Tip>
+      <Selections.1.Display>Ngăn cản</Selections.1.Display>
+      <Selections.1.Tip>Luyện Khí kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_BadFight2">
+      <DisplayName>Tà Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện tà phái đệ tử hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.0.Tip>Kết Đan Kỳ</Selections.0.Tip>
+      <Selections.1.Display>Ngăn cản</Selections.1.Display>
+      <Selections.1.Tip>Kết Đan Kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_BadFight3">
+      <DisplayName>Tà Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện tà phái trưởng lão hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.0.Tip>Kim Đan kỳ</Selections.0.Tip>
+      <Selections.1.Display>Ngăn cản</Selections.1.Display>
+      <Selections.1.Tip>Kim Đan kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GoodFight1">
+      <DisplayName>Chính Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện mấy tên chính phái đệ tử hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.1.Display>Tập kích</Selections.1.Display>
+      <Selections.1.Tip>Luyện Khí kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GoodFight2">
+      <DisplayName>Chính Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện mấy tên chính phái đệ tử hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.1.Display>Tập kích</Selections.1.Display>
+      <Selections.1.Tip>Kết Đan Kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GoodFight3">
+      <DisplayName>Chính Phái Hành Tung</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phụ cận phát hiện mấy tên chính phái trưởng lão hành tung.</Desc>
+      <Selections.0.Display>Hỗ trợ</Selections.0.Display>
+      <Selections.1.Display>Tập kích</Selections.1.Display>
+      <Selections.1.Tip>Kim Đan kỳ</Selections.1.Tip>
+      <Selections.2.Display>Vô Thị</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_FabaoAppear1">
+      <DisplayName>Bảo Vật Xuất Thổ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện bảo vật sắp đào được.</Desc>
+      <Selections.0.Display>Tranh đoạt</Selections.0.Display>
+      <Selections.0.Tip>Luyện Khí kỳ</Selections.0.Tip>
+      <Selections.1.Display>Vô Thị</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_FabaoAppear2">
+      <DisplayName>Bảo Vật Xuất Thổ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện bảo vật sắp đào được.</Desc>
+      <Selections.0.Display>Tranh đoạt</Selections.0.Display>
+      <Selections.0.Tip>Kết Đan Kỳ</Selections.0.Tip>
+      <Selections.1.Display>Vô Thị</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_FabaoAppear3">
+      <DisplayName>Bảo Vật Xuất Thổ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện bảo vật sắp đào được.</Desc>
+      <Selections.0.Display>Tranh đoạt</Selections.0.Display>
+      <Selections.0.Tip>Kim Đan kỳ</Selections.0.Tip>
+      <Selections.1.Display>Vô Thị</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_FabaoAppear3_Cold">
+      <DisplayName>Bảo Vật Xuất Thổ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện pháp bảo sắp đào được, thụ pháp bảo phong ấn vỡ tan ảnh hưởng, bốn phía lâm vào băng thiên tuyết địa cực hàn bên trong, tu vi hơi kém căn bản là không có cách tới gần.</Desc>
+      <Selections.0.Display>Tranh đoạt</Selections.0.Display>
+      <Selections.0.Tip>Kim Đan kỳ</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_FabaoAppear3_Hot">
+      <DisplayName>Bảo Vật Xuất Thổ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện pháp bảo sắp đào được, thụ pháp bảo phong ấn vỡ tan ảnh hưởng, bốn phía hóa thành nóng bỏng Viêm ngục tuyệt địa, tu vi hơi kém căn bản là không có cách tới gần.</Desc>
+      <Selections.0.Display>Tranh đoạt</Selections.0.Display>
+      <Selections.0.Tip>Kim Đan kỳ</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppear">
+      <DisplayName>Tiên Gia Động Phủ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện một chỗ ngồi cổ tiên nhân động phủ một lần nữa hiện thế, trong đó cất giữ có không ít bảo vật trân quý.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Cơ Duyên</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppear_Cold">
+      <DisplayName>Tiên Gia Động Phủ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện một chỗ ngồi cổ tiên nhân động phủ một lần nữa hiện thế, trong đó cất giữ có không ít bảo vật trân quý. Chỉ là động phủ có cấm pháp thủ hộ, trong đó giá lạnh bao phủ, không có sức chống cự người đi vào hẳn phải chết.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Cơ Duyên</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppear_Hot">
+      <DisplayName>Tiên Gia Động Phủ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện một chỗ ngồi cổ tiên nhân động phủ một lần nữa hiện thế, trong đó cất giữ có không ít bảo vật trân quý. Chỉ là động phủ có cấm pháp thủ hộ, trong đó chân hỏa trải rộng, không có sức chống cự người đi vào hẳn phải chết.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Cơ Duyên</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppear_Manual">
+      <DisplayName>Tiên Gia Động Phủ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện một chỗ ngồi cổ tiên nhân động phủ một lần nữa hiện thế, trong đó cất giữ có không ít bảo vật trân quý. Động phủ chủ nhân vì Luyện Khí Tông Sư, trong đó lợi dụng thuật luyện khí thiết lập vô số cơ quan cấm pháp, nếu như không tinh luyện khí chi đạo, nửa bước khó đi.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Luyện khí kỹ năng</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppear_Medicine">
+      <DisplayName>Tiên Gia Động Phủ</DisplayName>
+      <Desc>[NAME] Tại [PLACE] Phát hiện một chỗ ngồi cổ tiên nhân động phủ một lần nữa hiện thế, trong đó cất giữ có không ít bảo vật trân quý. Động phủ chủ nhân vì luyện đan tông sư, trong đó lợi dụng thuật luyện đan thiết lập vô số cơ quan cấm pháp, nếu như không tinh luyện đan chi đạo, nửa bước khó đi.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Luyện đan kỹ năng</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Esoterica1">
+      <DisplayName>Cổ Thư Tung Tích</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], phát hiện đã có rất nhiều người tu hành tới đây tìm kiếm cổ thư tung tích.</Desc>
+      <Selections.0.Display>Diễn toán thiên cơ</Selections.0.Display>
+      <Selections.0.Tip>Cơ Duyên</Selections.0.Tip>
+      <Selections.1.Display>Tứ phía lục soát</Selections.1.Display>
+      <Selections.1.Tip>Cơ Duyên</Selections.1.Tip>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Esoterica2">
+      <DisplayName>Bí Tịch Xuất Thổ</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], phát hiện mọi người đã vì tranh đoạt bí tịch mà ra tay đánh nhau.</Desc>
+      <Selections.0.Display>Lực áp quần hùng</Selections.0.Display>
+      <Selections.0.Tip>Kim Đan kỳ</Selections.0.Tip>
+      <Selections.1.Display>Tùy thời cướp đoạt</Selections.1.Display>
+      <Selections.1.Tip>Cơ Duyên</Selections.1.Tip>
+      <Selections.2.Display>Ly Khai</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Magic">
+      <DisplayName>Thần Thông Hiện Thế</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], phát hiện vừa mới đào được rồng vách đá khắc phụ cận đã tụ tập không ít người tu hành.</Desc>
+      <Selections.0.Display>Tĩnh tọa lĩnh hội</Selections.0.Display>
+      <Selections.0.Tip>Ngộ Tính</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Magic_Cold">
+      <DisplayName>Thần Thông Hiện Thế</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], phát hiện vừa mới đào được rồng vách đá khắc phụ cận đã tụ tập không ít người tu hành. Chỉ là thụ thiên địa khí cơ can thiệp, khắc đá phụ cận lâm vào trời đông giá rét hoàn cảnh bên trong.</Desc>
+      <Selections.0.Display>Tĩnh tọa lĩnh hội</Selections.0.Display>
+      <Selections.0.Tip>Ngộ Tính</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Magic_Hot">
+      <DisplayName>Thần Thông Hiện Thế</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], phát hiện vừa mới đào được rồng vách đá khắc phụ cận đã tụ tập không ít người tu hành. Chỉ là thụ thiên địa khí cơ can thiệp, khắc đá phụ cận bị chân hỏa vây quanh, nóng bỏng khó nhịn.</Desc>
+      <Selections.0.Display>Tĩnh tọa lĩnh hội</Selections.0.Display>
+      <Selections.0.Tip>Ngộ Tính</Selections.0.Tip>
+      <Selections.1.Display>Bất đắc dĩ rời đi</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX1">
+      <DisplayName>Trùng Cốc Bí Văn</DisplayName>
+      <Desc>《 Ngự phong tử du ký: Quyển 6 》 Bên trong có ghi chép, năm đó Hỗn Nguyên tổ sư tự sáng tạo Bắc Đẩu động tâm kiếp, danh chấn thiên hạ. Lúc tuổi già tại Nam Hoang trùng cốc thụ ma đạo lục phái vây công mà mất tích, tùy thân chí bảo cũng bởi vậy thất lạc tại trùng trong cốc.[NAME] Làm theo y chang, đi vào trùng cốc, hi vọng có thể có thu hoạch. </Desc>
+      <Selections.0.Display>Sưu Tác</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX2">
+      <DisplayName>Độc Long Bí Bảo</DisplayName>
+      <Desc>Từ 《 Nhặt của rơi ghi chép: Hạ sách 》 Bên trong biết được một hạng không người nào biết Thái Cổ bí văn: Đoàn tụ đảo chính là Thái Cổ Tổ Long sau khi phi thăng lột xác biến thành, Độc Long Đàm chính là Tổ Long Tử Phủ biến thành. Nếu như nghe đồn là thật, trong đầm nói không chừng sẽ có cái gì vật quý hiếm, đáng giá tìm tòi.</Desc>
+      <Selections.0.Display>Sưu Tác</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX3">
+      <DisplayName>Y Tiên Nội Phủ</DisplayName>
+      <Desc>[NAME] Nhớ tới trước đó từ 《 Ngự phong tử du ký: Quyển một 》 Bên trong thu hoạch được tin tức, nói luyện đan phong Y Tiên động phủ di tích phía dưới còn có một phương thần bí nội phủ, không biết thực hư. Thế là quyết định thăm dò một phen.</Desc>
+      <Selections.0.Display>Tham Tác</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX4">
+      <DisplayName>Hỏa Huyệt Tham Bảo</DisplayName>
+      <Desc>[NAME] Nhớ tới trước đó từ 《 Mây tráp bí lục: Đại mạc thiên 》 Bên trong thu hoạch được tin tức, nói đại mạc chính là bởi vì Thái Cổ thời đại, một viên sao băng rơi xuống mặt đất mà tạo ra. Ngày xưa sao băng rơi xuống chi địa, hậu thế xưng là lửa huyệt. Như nghe đồn là thật, lửa huyệt chỗ sâu nên có một ít trân quý vật liệu mới là, đáng giá thăm dò một phen.</Desc>
+      <Selections.0.Display>Tham Tác</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX5">
+      <DisplayName>Thiên Trì Tàng Bảo</DisplayName>
+      <Desc>Y theo 《 Nhặt của rơi ghi chép: Bên trên sách 》 Lời nói, năm sen núi thiên trì phía dưới có một tòa ngày xưa Thần Nông đế bế quan tu hành động phủ.[NAME] Quyết định đi thăm dò một phen.</Desc>
+      <Selections.0.Display>Tham Tác</Selections.0.Display>
+      <Selections.0.Tip>Cơ duyên cùng ngộ tính</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_Baozang_EX6">
+      <DisplayName>Thiên Ma Di Hài</DisplayName>
+      <Desc>Y theo 《 Ngự phong tử du ký: Quyển hai 》 Lời nói, Hắc Sơn phía dưới Chitoge trong rừng đã từng phong ấn có một đầu thiên ma. Chỉ cần dựa theo bí pháp liền có thể câu thông thiên ma, thu hoạch một môn ma đạo thần thông.</Desc>
+      <Selections.0.Display>Câu thông thiên ma</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppearEX">
+      <DisplayName>Thái Nhất Di Tích</DisplayName>
+      <Desc>[NAME] Quan sát hồi lâu, phát hiện xác thực không có tung tích của địch nhân, lúc này mới thận trọng chui vào Thái Nhất Môn.</Desc>
+      <Selections.0.Display>Tàng Kinh Các</Selections.0.Display>
+      <Selections.1.Display>Bốn phía tìm kiếm</Selections.1.Display>
+      <Selections.2.Display>Thần bí khách tới</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_DongFuAppearEX_FIX">
+      <DisplayName>Trọng Hồi Thái Nhất Kịch Tình Hồi Phóng Cập Thuyết Minh</DisplayName>
+      <Desc>    Bởi vì lần này đổi mới mới tăng kịch bản hệ thống, nơi đây đúng sai qua kịch bản tiến hành chiếu lại nói rõ.\n    Tại diệt môn chi dạ phát sinh sau mấy tháng, ngươi tại trở lại Thái Nhất xem xét lúc thu được Thái Nhất Môn ngũ phong truyền thừa. Ngay tại lúc tiến một bước điều tra lúc, một đạo thần bí thân ảnh từ trên trời giáng xuống. Xem xét phía dưới, vậy mà tựa như là Tê Hà động thiên trưởng lão trăng thanh sầu! Nàng lúc này xuất hiện ở chỗ này tuyệt không phải bình thường, nên biết thứ gì.\n    Mặt khác, bởi vì kịch bản hệ thống không thể tránh khỏi liên quan đến thời hạn tính, vượt qua 700 Trời già ngăn đem bỏ lỡ manh mối trọng yếu, bởi vậy không cách nào thu hoạch được hoàn chỉnh kịch bản thể nghiệm. Đối với cái này cảm thấy thật có lỗi.</Desc>
+      <Selections.0.Display>Biết</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_NanPing1">
+      <DisplayName>Thạch Hạp Tái Hiện</DisplayName>
+      <Desc>[NAME] Đi vào nam bình phong thôn, hướng thôn nhân tìm hiểu thợ săn trương Nhị Oa nơi ở.</Desc>
+      <Selections.0.Display>Yêu cầu hộp đá</Selections.0.Display>
+      <Selections.0.Tip>Mị Lực</Selections.0.Tip>
+    </Text>
+    <Text Name="Secrets_XianJianLing1">
+      <DisplayName>Tiên Kiếm Lệnh</DisplayName>
+      <Desc>[NAME] Vì tiên Kiếm Lệnh sự tình đi vào Thục Sơn.</Desc>
+      <Selections.0.Display>Hỏi thăm chi tiết</Selections.0.Display>
+      <Selections.1.Display>Hồi báo Thục Sơn</Selections.1.Display>
+      <Selections.2.Display>Giấu diếm tình hình thực tế</Selections.2.Display>
+      <Selections.3.Display>Đuổi bắt thất bại</Selections.3.Display>
+      <Selections.4.Display>Cáo từ rời đi</Selections.4.Display>
+    </Text>
+    <Text Name="Secrets_XianJianLing2">
+      <DisplayName>Ma Giáo Hành Tung</DisplayName>
+      <Desc>[NAME] Một đường truy tung, thuận lợi tại biên cảnh đuổi tới tên kia thiên hồn dạy đệ tử. Ngàn dặm đào vong, người này sớm đã dầu hết đèn tắt không có sức chống cự. Chỉ là hướng [NAME] Khẩn cầu, nguyện lấy thiên hồn dạy bí pháp đổi lấy một con đường sống.</Desc>
+      <Selections.0.Display>Thả hắn rời đi</Selections.0.Display>
+      <Selections.1.Display>Diệt cỏ tận gốc</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui">
+      <DisplayName>Côn Lôn Pháp Hội</DisplayName>
+      <Desc>[NAME] Đuổi tới Côn Luân Sơn, phát hiện pháp hội đã mở ra. Chỉ gặp quần tiên tụ tập, muôn hình vạn trạng. Pháp hội chỉ có Kim Đan kỳ trở lên tu vi mới có tư cách tham dự, cùng chia năm trận, người chiến thắng nhưng chọn lựa Ngọc Hư Cung bên trong Tiên gia truyền thừa một đạo.[NAME] Trong lòng do dự, muốn tham gia cái nào một trận đâu?</Desc>
+      <Selections.0.Display>Chủ Phong Luận Đạo</Selections.0.Display>
+      <Selections.1.Display>Long Huyệt Luyện Bảo</Selections.1.Display>
+      <Selections.2.Display>Dao Trì Đan Hội</Selections.2.Display>
+      <Selections.3.Display>Xích Lâu Đấu Kiếm</Selections.3.Display>
+      <Selections.4.Display>U Khư Đấu Pháp</Selections.4.Display>
+      <Selections.5.Display>Ly Khai</Selections.5.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui1">
+      <DisplayName>Chủ Phong Luận Đạo</DisplayName>
+      <Desc>[NAME] Đi vào Côn Luân chủ phong, nơi đây chính là Côn Luân pháp hội sân nhà, đông đảo cao nhân sẽ tại này lên đài luận đạo. Y theo hàng năm lệ cũ, luận đạo người thắng trận đem thu hoạch 《 Ngọc Thanh tiên pháp 》 Thật quyển truyền thừa.</Desc>
+      <Selections.0.Display>Tham dự luận đạo</Selections.0.Display>
+      <Selections.0.Tip>Ngộ tính / Cơ duyên / Cảnh giới</Selections.0.Tip>
+      <Selections.1.Display>Tham dự luận đạo</Selections.1.Display>
+      <Selections.1.Tip>Ngộ tính / Cơ duyên / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Quan sát học tập</Selections.2.Display>
+      <Selections.2.Tip>Ngộ tính / Cơ duyên</Selections.2.Tip>
+      <Selections.3.Display>Trở về cửa vào</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui2">
+      <DisplayName>Long Huyệt Luyện Bảo</DisplayName>
+      <Desc>[NAME] Đi vào long huyệt, đông đảo cao nhân sẽ tại này cùng thi triển tuyệt kỹ, luyện bảo đấu kỹ. Y theo hàng năm lệ cũ, người thắng trận đem thu hoạch 《 Mình dần chín xông Đa Bảo chân giải 》 Thật quyển truyền thừa.</Desc>
+      <Selections.0.Display>Tham dự luyện bảo</Selections.0.Display>
+      <Selections.0.Tip>Luyện khí / Cơ duyên / Cảnh giới</Selections.0.Tip>
+      <Selections.1.Display>Tham dự luyện bảo</Selections.1.Display>
+      <Selections.1.Tip>Luyện khí / Cơ duyên / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Quan sát học tập</Selections.2.Display>
+      <Selections.2.Tip>Ngộ tính / Cơ duyên</Selections.2.Tip>
+      <Selections.3.Display>Rời đi luận đạo chỗ</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui3">
+      <DisplayName>Dao Trì Đan Hội</DisplayName>
+      <Desc>[NAME] Đi vào Dao Trì, đông đảo cao nhân sẽ tại này cùng thi triển kỳ ảo, hái thuốc luyện đan. Y theo hàng năm lệ cũ, người thắng trận đem thu hoạch 《 Cửu chuyển Kim Đan trực chỉ 》 Thật quyển truyền thừa.</Desc>
+      <Selections.0.Display>Tham dự đan hội</Selections.0.Display>
+      <Selections.0.Tip>Luyện đan / Cơ duyên / Cảnh giới</Selections.0.Tip>
+      <Selections.1.Display>Tham dự đan hội</Selections.1.Display>
+      <Selections.1.Tip>Luyện đan / Cơ duyên / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Quan sát học tập</Selections.2.Display>
+      <Selections.2.Tip>Ngộ tính / Cơ duyên</Selections.2.Tip>
+      <Selections.3.Display>Trở về cửa vào</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui4">
+      <DisplayName>Xích Lâu Đấu Kiếm</DisplayName>
+      <Desc>[NAME] Đi vào đỏ lâu chi đỉnh, đông đảo cao nhân sẽ tại này cùng thi triển kiếm thuật giết chết tranh phong. Y theo hàng năm lệ cũ, người thắng trận đem thu hoạch 《 Thất Sát Kiếm quyết 》 Thật quyển truyền thừa.</Desc>
+      <Selections.0.Display>Tham dự đấu kiếm</Selections.0.Display>
+      <Selections.0.Tip>Ngự khí / Cơ duyên / Cảnh giới</Selections.0.Tip>
+      <Selections.1.Display>Tham dự đấu kiếm</Selections.1.Display>
+      <Selections.1.Tip>Ngự khí / Cơ duyên / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Quan sát học tập</Selections.2.Display>
+      <Selections.2.Tip>Ngộ tính / Cơ duyên</Selections.2.Tip>
+      <Selections.3.Display>Trở về cửa vào</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_KunLunFaHui5">
+      <DisplayName>U Khư Đấu Pháp</DisplayName>
+      <Desc>[NAME] Đi vào u khư phía dưới, đông đảo cao nhân sẽ tại này cùng thi triển bí pháp tranh hùng. Y theo hàng năm lệ cũ, người thắng trận đem thu hoạch 《 Thái thượng vong tình đạo 》 Thật quyển truyền thừa.</Desc>
+      <Selections.0.Display>Tham dự đấu pháp</Selections.0.Display>
+      <Selections.0.Tip>Thuật pháp / Cơ duyên / Cảnh giới</Selections.0.Tip>
+      <Selections.1.Display>Tham dự đấu pháp</Selections.1.Display>
+      <Selections.1.Tip>Thuật pháp / Cơ duyên / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Quan sát học tập</Selections.2.Display>
+      <Selections.2.Tip>Ngộ tính / Cơ duyên</Selections.2.Tip>
+      <Selections.3.Display>Trở về cửa vào</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_GuangShouMenTu">
+      <DisplayName>Tiên Duyên Đại Hội</DisplayName>
+      <Desc>Tu hành giới mỗi năm một lần tiên duyên sẽ mở ra, các đại phái tề tụ [PLACE], tuyển nhận có tư chất đệ tử. Trong lúc nhất thời thiên hạ có chí cầu tiên vấn đạo chi anh tài hội tụ ở này.[NAME] Phụng môn phái chi mệnh đến lần tuyển nhận tiên duyên.</Desc>
+      <Selections.0.Display>Chiêu thu đệ tử</Selections.0.Display>
+      <Selections.0.Tip>Môn phái danh vọng / Tu vi / Mị lực / Xử thế</Selections.0.Tip>
+      <Selections.1.Display>Rời đi Tiên Duyên đại hội</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_XieDiLing">
+      <DisplayName>Tà Đế Lăng</DisplayName>
+      <Desc>Tà Đế Lăng ngủ mở ra. Nơi đây đã có rất nhiều người tu hành hội tụ ở này.</Desc>
+      <Selections.0.Display>Đi vào tầm bảo</Selections.0.Display>
+      <Selections.0.Tip>Cơ Duyên</Selections.0.Tip>
+      <Selections.1.Display>Rời đi tà Đế Lăng</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_YuJingTan">
+      <DisplayName>Kim Hạp Khai Khải</DisplayName>
+      <Desc>[NAME] Đuổi tới ngọc tinh đầm lúc, ngọc tinh trong đàm nước như đun sôi, kim quang bốn phía. Chưa hơn phân nửa nhật, chỉ nghe một tiếng vang vọng, đầm nước như Ngọc Long tứ tán, trong đó tuôn ra vô số lưu quang tứ tán bay vụt đi xa. Trong đó có mấy đạo quang mang dị thường dễ thấy.</Desc>
+      <Selections.0.Display>Truy đuổi một phương phù văn vờn quanh sách hộp</Selections.0.Display>
+      <Selections.0.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.0.Tip>
+      <Selections.1.Display>Truy đuổi năm chuôi xoắn ốc quấn giao phi kiếm</Selections.1.Display>
+      <Selections.1.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.1.Tip>
+      <Selections.2.Display>Truy đuổi một cái đen trắng luân chuyển vòng tròn</Selections.2.Display>
+      <Selections.2.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.2.Tip>
+      <Selections.3.Display>Truy đuổi sáu khỏa tử quang lưu chuyển đan dược</Selections.3.Display>
+      <Selections.3.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.3.Tip>
+      <Selections.4.Display>Truy đuổi một đóa oan hồn bốn phía mây đen</Selections.4.Display>
+      <Selections.4.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.4.Tip>
+      <Selections.5.Display>Rời đi nơi đây</Selections.5.Display>
+    </Text>
+    <Text Name="Secrets_YuJingTan1">
+      <DisplayName>Kim Hạp Khai Khải</DisplayName>
+      <Desc>[NAME] Đuổi tới ngọc tinh đầm lúc, ngọc tinh trong đàm nước như đun sôi, kim quang bốn phía. Chưa hơn phân nửa nhật, chỉ nghe một tiếng vang vọng, đầm nước như Ngọc Long tứ tán, trong đó tuôn ra vô số lưu quang tứ tán bay vụt đi xa. Trong đó có mấy đạo quang mang dị thường dễ thấy.</Desc>
+      <Selections.0.Display>Truy đuổi một cái khắc họa bát quái hộp ngọc</Selections.0.Display>
+      <Selections.0.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.0.Tip>
+      <Selections.1.Display>Truy đuổi một bình Nguyên Thần khí tức nồng đậm đan dược</Selections.1.Display>
+      <Selections.1.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.1.Tip>
+      <Selections.2.Display>Truy đuổi mấy quyển tà khí trùng thiên bí tịch</Selections.2.Display>
+      <Selections.2.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.2.Tip>
+      <Selections.3.Display>Rời đi nơi đây</Selections.3.Display>
+    </Text>
+    <Text Name="Secrets_YuJingTan2">
+      <DisplayName>Kim Hạp Khai Khải</DisplayName>
+      <Desc>[NAME] Đuổi tới ngọc tinh đầm lúc, ngọc tinh trong đàm nước như đun sôi, kim quang bốn phía. Chưa hơn phân nửa nhật, chỉ nghe một tiếng vang vọng, đầm nước như Ngọc Long tứ tán, trong đó tuôn ra vô số lưu quang tứ tán bay vụt đi xa. Trong đó có mấy đạo quang mang dị thường dễ thấy.</Desc>
+      <Selections.0.Display>Truy đuổi một bản thần quang quanh quẩn sách</Selections.0.Display>
+      <Selections.0.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.0.Tip>
+      <Selections.1.Display>Truy đuổi ba khối hung thần bức người kim loại</Selections.1.Display>
+      <Selections.1.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.1.Tip>
+      <Selections.2.Display>Truy đuổi một bó khí tức cổ phác quyển trục</Selections.2.Display>
+      <Selections.2.Tip>Tốc độ phi hành \ Cơ duyên \ Nguyên Thần kỳ</Selections.2.Tip>
+      <Selections.3.Display>Truy đuổi một trương kì lạ pháp ấn vờn quanh tàn quyển</Selections.3.Display>
+      <Selections.3.Tip>Tốc độ phi hành</Selections.3.Tip>
+      <Selections.4.Display>Rời đi nơi đây</Selections.4.Display>
+    </Text>
+    <Text Name="Secrets_WuHeYouZhiXiang">
+      <DisplayName>Dị Giới Kỳ Văn</DisplayName>
+      <Desc>[NAME] Đi vào dị giới khe hở, ý đồ nghiệm chứng trong truyền thuyết thông hướng hung hiểm chi địa thần bí thông đạo.</Desc>
+      <Selections.0.Display>Xâm nhập thăm dò</Selections.0.Display>
+      <Selections.0.Tip>Đạo hạnh</Selections.0.Tip>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_YingTianTai">
+      <DisplayName>Dị Giới Lai Khách</DisplayName>
+      <Desc>[NAME] Đi vào dị giới khe hở, ý đồ tìm kiếm trong truyền thuyết dị giới khách tới.</Desc>
+      <Selections.0.Display>Thăm viếng</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_YiJieChuanWen">
+      <DisplayName>Dị Giới Truyện Văn</DisplayName>
+      <Desc>Gần đây xem hải thành có truyền ngôn chảy ra, phương bắc dưới biển sâu xuất hiện một đám mây sương mù lượn lờ hải vực, có tiến không ra, dị thường hung hiểm.[NAME] Vì tìm tòi hư thực, đi vào xem hải thành tìm hiểu tin tức.</Desc>
+      <Selections.0.Display>Tìm hiểu tin tức</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_YiJieKaiQi1">
+      <DisplayName>Dị Giới Tái Hiện</DisplayName>
+      <Desc>[NAME] Đi vào tin tức chỗ địa điểm, quả nhiên phát hiện trên mặt biển một mảnh vỡ vụn không gian dây dưa xoay tròn. Nhưng khiến người ngạc nhiên chính là, trong truyền thuyết cuồng bạo dị giới khe hở lần này nhìn qua lại hết sức bình thản, thậm chí có thể mơ hồ cảm thấy khe hở đằng sau truyền đến từng mảnh từng mảnh vui mừng khí tức, tựa hồ hết sức an toàn dáng vẻ.</Desc>
+      <Selections.0.Display>Nếm thử dò xét</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_YiJieKaiQi11">
+      <DisplayName>Dị Giới Kiến Văn</DisplayName>
+      <Desc>Trải qua ban sơ kinh ngạc sau, [NAME] Phát hiện mình chỉ là Nguyên Thần ly thể du lịch, mặc dù bởi vì lưỡng giới cách xa nhau, gần như không thể vận dụng pháp lực, nhưng tùy thời có thể trở về nhục thân.[NAME] Liền yên lòng, quyết định xem xét một chút thế giới kỳ dị này.</Desc>
+      <Selections.0.Display>Xem xét bốn phía</Selections.0.Display>
+      <Selections.1.Display>Ra ngoài du lịch</Selections.1.Display>
+      <Selections.2.Display>Rất có thu hoạch</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_YiJieKaiQi21">
+      <DisplayName>Dị Giới Kiến Văn</DisplayName>
+      <Desc>Trải qua ban sơ kinh ngạc sau, [NAME] Phát hiện mình chỉ là Nguyên Thần ly thể du lịch, mặc dù bởi vì lưỡng giới cách xa nhau, gần như không thể vận dụng pháp lực, nhưng tùy thời có thể trở về nhục thân.[NAME] Liền yên lòng, quyết định xem xét một chút thế giới kỳ dị này.</Desc>
+      <Selections.0.Display>Xem xét bốn phía</Selections.0.Display>
+      <Selections.1.Display>Điều tra tường tình</Selections.1.Display>
+      <Selections.2.Display>Tìm đọc lịch sử</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_DuGuiXingZong">
+      <DisplayName>Đổ Quỷ Hành Tung</DisplayName>
+      <Desc>[NAME] Đến chỗ này tìm kiếm, một phen nghe ngóng hạ, quả nhiên tại một cái sòng bạc bên trong tìm tới Diệp Huyền tung tích.</Desc>
+      <Selections.0.Display>Mời</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DuGuiXingZong1">
+      <DisplayName>Đổ Mệnh Chi Cục</DisplayName>
+      <Desc>Diệp Huyền đáp ứng [NAME] Mời. Đánh cược quy tắc rất đơn giản, năm cái tính trù, từ vừa đến năm, song phương thay phiên các quất hai chi. Sau đó căn cứ tự thân tính trù lớn nhỏ suy đoán cùng đối phương tính trù tương đối chi chênh lệch. Cùng chân thực giá trị tiếp cận người vì thắng.[NAME] Thắng thì thu hoạch một kiện bảo vật, bại thì nỗ lực năm mươi năm thọ nguyên.</Desc>
+      <Selections.0.Display>Cược</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DuGuiXingZong2">
+      <DisplayName>Đổ Mệnh Chi Cục</DisplayName>
+      <Desc>Diệp Huyền đáp ứng [NAME] Mời. Đánh cược quy tắc rất đơn giản, năm cái tính trù, từ vừa đến năm, song phương thay phiên các quất hai chi. Sau đó căn cứ tự thân tính trù lớn nhỏ suy đoán cùng đối phương tính trù tương đối chi chênh lệch. Cùng chân thực giá trị tiếp cận người vì thắng.[NAME] Thắng thì thu hoạch một kiện bảo vật, bại thì nỗ lực năm mươi năm thọ nguyên.</Desc>
+      <Selections.0.Display>Số không</Selections.0.Display>
+      <Selections.1.Display>Một</Selections.1.Display>
+      <Selections.2.Display>Hai</Selections.2.Display>
+      <Selections.3.Display>Ba</Selections.3.Display>
+      <Selections.4.Display>Bốn</Selections.4.Display>
+      <Selections.5.Display>Năm</Selections.5.Display>
+      <Selections.6.Display>Sáu</Selections.6.Display>
+    </Text>
+    <Text Name="Secrets_TianJi">
+      <DisplayName>Cổ Thiên Cực Phù</DisplayName>
+      <Desc>[NAME] Kinh ngạc phát hiện, nơi đây cửa hang kì lạ hoa văn thế mà cùng 《 Quần tiên ghi chép 》 Bên trong ghi chép thiên cực lão tổ sở dụng người thân phận đánh dấu mười phần ăn khớp, chỉ là có không ít thiếu thốn chỗ. Chẳng lẽ nơi đây vậy mà cùng cuối cùng tung tích không rõ thiên cực lão tổ có quan hệ?</Desc>
+      <Selections.0.Display>Nếm thử phá giải</Selections.0.Display>
+      <Selections.1.Display>Ly Khai</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_TianJi1">
+      <DisplayName>Long Mạch Mật Động</DisplayName>
+      <Desc>Mê vụ tán đi, hiện ra ở [NAME] Trước mắt chính là một cái hố bích che kín to lớn ký hiệu kỳ dị hang đá, trong động ương ngồi xếp bằng một người, râu bạc trắng tóc trắng, khuôn mặt sắc bén, phảng phất đao tước búa khắc. Trước mặt người này có một tòa thiên nhiên là tạo ra bệ đá, trên bệ đá ngưng kết có một viên ngọc thạch kết tinh, không biết là lai lịch ra sao.[NAME] Tiến lên xem xét, phát hiện người này sớm đã sinh cơ tiêu tán, lại là một bộ tiên nhân lột xác! Lột xác trong tay nắm giữ một quyển sách, thượng thư 《 Sơn hà quyết 》 Ba chữ.</Desc>
+      <Selections.0.Display>Điều tra vách đá</Selections.0.Display>
+      <Selections.0.Tip>Cảnh giới / Nhã nghệ / Ngộ tính</Selections.0.Tip>
+      <Selections.1.Display>Điều tra lột xác</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_TianJi2">
+      <DisplayName>Thiên Cực Lão Tổ</DisplayName>
+      <Desc>Lần này tiên duyên có thể nói thu hoạch to lớn, bất quá thiên cực lão tổ lột xác nên xử lý như thế nào đâu?</Desc>
+      <Selections.0.Display>Mình lấy đi</Selections.0.Display>
+      <Selections.1.Display>Trả lại cực Thiên Cung</Selections.1.Display>
+      <Selections.2.Display>Lưu ở nơi đây</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_TianJi3">
+      <DisplayName>Di Thuế Quy Tông</DisplayName>
+      <Desc>[NAME] Đem thiên cực lão tổ tiên nhân lột xác trả lại cực Thiên Cung, khai phái tổ sư lột xác quy vị, toàn bộ cực Thiên Cung toàn phái đón lấy.</Desc>
+      <Selections.0.Display>Trả lại lột xác</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_SuoYingTuJuan">
+      <DisplayName>Vạn Tượng Súc Ảnh Chi Quyển</DisplayName>
+      <Desc>[NAME] Đi vào đỉnh bằng núi, phát hiện nơi đây sớm đã người đông nghìn nghịt, mọi người đều vì Tiên Thiên Linh Bảo mà đến.</Desc>
+      <Selections.0.Display>Linh Bảo vào tay</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_BanBenKaiQi3">
+      <DisplayName>Đại Năng Xuất Thế</DisplayName>
+      <Desc>Từ linh khí triều dâng càn quét tu hành giới đã qua mấy ngày, tu hành giới các đại môn phái cũng từ môn phái trong điển tịch dần dần xác định, lần này dị biến nên là ba ngàn năm một lần luân hồi linh khí triều tịch lại lần nữa tiến đến. Thụ này ngàn năm linh triều ảnh hưởng, một chút bởi vì các loại nguyên nhân ngủ say thượng cổ người tu hành cũng lần lượt thức tỉnh.\n Thời đại thượng cổ, tu hành giới còn tiếc rằng nay trật tự, chỉ là thừa hành nhược nhục cường thực lý niệm. Những này thừa hành thượng cổ chi đạo người tu hành lấy cường hoành tu vi, tại ngắn ngủi mấy ngày, đã ở tu hành giới nhấc lên gợn sóng......</Desc>
+      <Selections.0.Display>Đại Năng Xuất Thế</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_BossLong">
+      <DisplayName>Giao Long Tung Tích</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], quả nhiên phát hiện nơi đây dưới mặt đất có giao long khí tức.</Desc>
+      <Selections.0.Display>Dẫn dụ giao long</Selections.0.Display>
+      <Selections.0.Tip>Lịch Luyện Phi Hành Tốc Độ</Selections.0.Tip>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_BossFeng">
+      <DisplayName>Hung Phượng Tung Tích</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], quả nhiên phát hiện nơi đây có hung phượng khí tức.</Desc>
+      <Selections.0.Display>Dẫn dụ hung phượng</Selections.0.Display>
+      <Selections.0.Tip>Lịch Luyện Phi Hành Tốc Độ</Selections.0.Tip>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_BossZhuLong">
+      <DisplayName>Âm Dương Chi Tức</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], quả nhiên phát hiện nơi đây có đạo âm dương hỗn loạn khí tức.</Desc>
+      <Selections.0.Display>Dẫn đạo âm dương chi tức</Selections.0.Display>
+      <Selections.0.Tip>Lịch Luyện Phi Hành Tốc Độ</Selections.0.Tip>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_danengtest">
+      <DisplayName>Đại Năng Xuất Thế</DisplayName>
+      <Desc>Theo ngàn năm linh triều mở ra, các nơi nhao nhao có thượng cổ người tu hành xuất thế tin tức truyền ra. Thu thập các phương tin tức, đã có mấy đại năng xuất thế.</Desc>
+      <Selections.0.Display>Đại Năng Xuất Thế</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_DaNengChuShi">
+      <DisplayName>Cổ Tu Tung Tích</DisplayName>
+      <Desc>[NAME] Đi vào [PLACE], ý đồ nghe ngóng cổ tu tin tức.</Desc>
+      <Selections.0.Display>Thăm viếng cổ tu</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_DaNengChuShi1">
+      <DisplayName>Cổ Tu Tung Tích</DisplayName>
+      <Desc>[NAME] Một phen nghe ngóng, tìm được tên này cổ đại người tu hành.</Desc>
+      <Selections.0.Display>Quan Sát</Selections.0.Display>
+      <Selections.1.Display>Thương lượng</Selections.1.Display>
+      <Selections.1.Tip>Mị lực / Cảnh giới</Selections.1.Tip>
+      <Selections.2.Display>Thần Bí Động Huyệt</Selections.2.Display>
+      <Selections.3.Display>Khiêu khích</Selections.3.Display>
+      <Selections.3.Tip>Lịch Luyện Phi Hành Tốc Độ</Selections.3.Tip>
+      <Selections.4.Display>Ly Khai</Selections.4.Display>
+    </Text>
+    <Text Name="Story_Building_SwordTower">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại tháp ngồi xuống hạ, nếm thử sử dụng thần thức cùng tháp giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_HenZhiBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_LongZhiBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_TongLing">
+      <DisplayName>Cố Nhân Nghi Tung</DisplayName>
+      <Desc>[NAME] Đi vào đồng lăng núi, buông ra thần thức một phen tìm kiếm, rốt cục tại một cái trong khe núi phát hiện tên kia quái nhân chính ngồi xổm ở một cái phế khoáng trong hố uống lưu lại nước bẩn, quả nhiên là Thất sư huynh bản nhân!</Desc>
+      <Selections.0.Display>Tiến đến nhận nhau</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Building_ShouZhiBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_ShouZhiBeiQian">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Vuốt ve thi thể hài cốt, nếm thử sử dụng thần thức cùng lưu lại âm hồn giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_WinterSummer">
+      <DisplayName>Thải Trích</DisplayName>
+      <Desc>[NAME] Nhẹ nhàng hái đông trùng hạ thảo.</Desc>
+      <Selections.0.Display>Thải Trích</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_JiZhiBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_HuanZhiBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_LingZhi_Jin">
+      <DisplayName>Tế Sát</DisplayName>
+      <Desc>[NAME] Tọa hạ, nếm thử sử dụng thần thức cẩn thận quan sát.</Desc>
+      <Selections.0.Display>Tế Sát</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_LingZhi_Mu">
+      <DisplayName>Tế Sát</DisplayName>
+      <Desc>[NAME] Tọa hạ, nếm thử sử dụng thần thức cẩn thận quan sát.</Desc>
+      <Selections.0.Display>Tế Sát</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_LingZhi_Shui">
+      <DisplayName>Tế Sát</DisplayName>
+      <Desc>[NAME] Tọa hạ, nếm thử sử dụng thần thức cẩn thận quan sát.</Desc>
+      <Selections.0.Display>Tế Sát</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_LingZhi_Huo">
+      <DisplayName>Tế Sát</DisplayName>
+      <Desc>[NAME] Tọa hạ, nếm thử sử dụng thần thức cẩn thận quan sát.</Desc>
+      <Selections.0.Display>Tế Sát</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_LingZhi_Tu">
+      <DisplayName>Tế Sát</DisplayName>
+      <Desc>[NAME] Tọa hạ, nếm thử sử dụng thần thức cẩn thận quan sát.</Desc>
+      <Selections.0.Display>Tế Sát</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Plant_ShiXiong">
+      <DisplayName>Sưu Tác</DisplayName>
+      <Desc>Chỉ sợ đây chính là Thất sư huynh, hắn nhìn rất thống khổ, hai tay vặn vẹo ôm bụng, tựa hồ thời điểm chết phần bụng kịch liệt đau nhức.[NAME] Làm cái vái chào, dùng sức lật ra tay của hắn, bắt đầu lục soát thi thể.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_ZhongBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_XingBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_LingBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_MuBei">
+      <DisplayName>Tiếp Xúc</DisplayName>
+      <Desc>[NAME] Tại bia trước tọa hạ, nếm thử sử dụng thần thức cùng bia giao lưu.</Desc>
+      <Selections.0.Display>Tiếp Xúc</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_TaiYi">
+      <DisplayName>Bái Môn</DisplayName>
+      <Desc>[NAME] Tại Thái Nhất trước sơn môn quỳ xuống, nhìn qua nơi xa Thái Nhất Môn, bao nhiêu chuyện xưa nổi lên trong lòng.</Desc>
+    </Text>
+    <Text Name="Story_Building_NoLight">
+      <DisplayName>Tra Khán</DisplayName>
+      <Desc>[NAME] Cảm thấy rất kỳ quái, cái này đèn vì cái gì không sáng? Vừa ngồi xổm người xuống xem xét, lại phát hiện cảnh sắc chung quanh hoàn toàn không đúng.</Desc>
+    </Text>
+    <Text Name="Story_Building_FireLantern">
+      <DisplayName>Tra Khán</DisplayName>
+      <Desc>[NAME] Cảm thấy rất kỳ quái, cái này đèn lồng vì sao là hỏa tinh thỏi làm? Cẩn thận nhìn chăm chú phát giác có chút hoảng hốt, chung quanh giống như đã không phải là thợ mỏ túc xá.</Desc>
+    </Text>
+    <Text Name="Story_Building_GolemLantern">
+      <DisplayName>Tra Khán</DisplayName>
+      <Desc>[NAME] Cảm thấy rất kỳ quái, nơi này trước kia có cột trụ trời cột đèn sao? Đi vào xem xét đèn đột nhiên lóe lên, chung quanh giống như không có nóng như vậy.</Desc>
+    </Text>
+    <Text Name="Story_Building_OddLantern">
+      <DisplayName>Tra Khán</DisplayName>
+      <Desc>[NAME] Cảm thấy rất kỳ quái, cái này đèn lồng vị trí rất kỳ quái? Nếm thử đem nó chuyển đến chính xác vị trí, đột nhiên giống như nghe thấy đèn đường đang gọi, mình giống như bị truyền tống đi.</Desc>
+    </Text>
+    <Text Name="Story_Item_OpenAuction">
+      <DisplayName>Tra Khán</DisplayName>
+      <Desc>[NAME] Mở ra thư mời, trên đó viết: \n Các vị Tiên gia các ngươi tốt. Bản nhân may mắn thu được thế giới các nơi các loại bảo vật, thành mời các vị đến đây mua. Quy tắc rất đơn giản, ra linh thạch người nhiều nhất liền có thể thu hoạch được vật phẩm đấy, đương nhiên điều kiện tiên quyết là ngươi phải có nhiều như vậy linh thạch.\n Kí tên: Diệp Huyền.</Desc>
+    </Text>
+    <Text Name="Story_Building_TaiYiTower">
+      <DisplayName>Tế Điện</DisplayName>
+      <Desc>[NAME] Tại tháp hạ lẳng lặng tế điện sư môn, lại đột nhiên cảm nhận được tháp hạ tựa hồ có đồ vật gì đang cùng mình trên thân Thái Nhất chi pháp ứng hòa, cái này một tia hô ứng phi thường yếu ớt, cơ hồ khó mà phát giác.</Desc>
+      <Selections.0.Display>Điều tra</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+    <Text Name="Story_UnlockTiXiu">
+      <DisplayName>Long Nhai Thạch Khắc</DisplayName>
+      <Desc>[NAME] Chạy đến nơi đây, phát hiện đại mạc chỗ sâu đứng vững lên một tòa thông thiên triệt địa núi đá, núi này toàn thân xích hồng, một bên như đao gọt búa bổ hiểm trở, trên đó vô số tạp nhạp văn tự du tẩu biến hóa, chính là trong truyền thuyết thượng cổ yêu tộc thánh địa rồng vách đá khắc.</Desc>
+      <Selections.0.Display>Lĩnh hội khắc đá</Selections.0.Display>
+      <Selections.1.Display>Từ bỏ</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

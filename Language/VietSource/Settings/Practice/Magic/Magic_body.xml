@@ -1,0 +1,28 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Body_ModifierTest">
+      <Desc>Biểu thị thêm Modifier Thần thông, lần nữa phóng thích sẽ gỡ ra</Desc>
+    </Text>
+    <Text Name="Magic_Body_JingXi">
+      <DisplayName>Kình Tức Thổ Nạp Pháp</DisplayName>
+      <Desc>Tại mục tiêu địa điểm phát động kịch liệt thổ nạp, hiệu suất là bình thường gấp trăm lần. Thi triển phương pháp này sau ngực phổi phụ tải quá lớn, trong mười ngày thổ nạp hiệu suất trên diện rộng hạ xuống.</Desc>
+      <TargetDesc>Lựa chọn một cái tiến hành thổ nạp địa điểm</TargetDesc>
+    </Text>
+    <Text Name="Magic_Body_TuJin">
+      <DisplayName>Thôn Tận Chi Khẩu</DisplayName>
+      <Desc>Mở ra nuốt tận miệng, mở ra này bí trải nghiệm gia tốc thân thể cơ năng vận chuyển, cũng cưỡng ép hút vào giữa thiên địa chất dinh dưỡng bổ ích tự thân. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_Body_ChiYi1">
+      <DisplayName>Thử Sinh Thúc Hốt</DisplayName>
+      <Desc>Lấy khiển trách dị chi thể sinh ra thật khí vận chuyển quanh thân, trên diện rộng đề cao sinh mệnh tiêu hao tốc độ, trên diện rộng đề cao tôi thể tốc độ. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_Body_ChiYi2">
+      <DisplayName>Thử Sinh Hư Vọng</DisplayName>
+      <Desc>Lấy khiển trách dị chi thể sinh ra thật khí vận chuyển quanh thân, trên diện rộng đề cao sinh mệnh tiêu hao tốc độ, trên diện rộng đề cao tôi thể hiệu suất. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_Body_Banyunqixue">
+      <DisplayName>Bàn Vận Khí Huyết</DisplayName>
+      <Desc>Tiêu hao 50 Cái sinh cơ tinh hoa, vận chuyển quanh thân khí huyết, khôi phục tự thân thương thế, tiếp tục 100 Giây.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,117 @@
+﻿ID	Desc
+	描述
+1	Gian phòng người sở hữu đều là phàm nhân
+2	Gian phòng người sở hữu đều là luyện khí
+3	Gian phòng người sở hữu đều là Kết Đan
+4	Gian phòng người sở hữu đều là Kim Đan
+5	Gian phòng người sở hữu đều là Nguyên Thần
+6	Gian phòng người sở hữu đều là tại thế Chân Tiên
+7	Gian phòng người sở hữu đều là nội môn đệ tử
+8	Gian phòng người sở hữu đều là ngoại môn đệ tử
+9	Gian phòng người sở hữu đều là khách tới thăm
+10	Gian phòng người sở hữu đều là 30 Tuổi trở lên
+11	Gian phòng người sở hữu đều là 90 Tuổi trở lên
+12	Gian phòng người sở hữu đều là 270 Tuổi trở lên
+13	Gian phòng người sở hữu đều là 810 Tuổi trở lên
+14	Gian phòng người sở hữu đều là 2430 Tuổi trở lên
+15	Gian phòng người sở hữu đều là 30 Tuổi trở xuống
+16	Gian phòng người sở hữu đều là 90 Tuổi trở xuống
+17	Gian phòng người sở hữu đều là 270 Tuổi trở xuống
+18	Gian phòng người sở hữu đều là 810 Tuổi trở xuống
+19	Gian phòng người sở hữu đều là 2430 Tuổi trở xuống
+20	Gian phòng người sở hữu tổng nhỏ tuổi tại 100 Tuổi
+21	Gian phòng người sở hữu tổng nhỏ tuổi tại 200 Tuổi
+22	Gian phòng người sở hữu tổng nhỏ tuổi tại 500 Tuổi
+23	Gian phòng người sở hữu tổng nhỏ tuổi tại 1000 Tuổi
+24	Gian phòng người sở hữu tổng tuổi tác lớn tại 500 Tuổi
+25	Gian phòng người sở hữu tổng tuổi tác lớn tại 1000 Tuổi
+26	Gian phòng người sở hữu tổng tuổi tác lớn tại 2000 Tuổi
+27	Gian phòng người sở hữu tổng tuổi tác lớn tại 4000 Tuổi
+28	Gian phòng người sở hữu đều là nam tử
+29	Gian phòng người sở hữu đều là nữ tử
+30	Gian phòng người sở hữu nam nữ đều có
+31	Gian phòng thuộc về 1 Người
+32	Gian phòng thuộc về 2 Người
+33	Gian phòng thuộc về 3 Người
+34	Gian phòng thuộc về người không nhỏ hơn 3 Người
+35	Gian phòng thuộc về người không nhỏ hơn 5 Người
+36	Gian phòng thuộc về người không cao hơn 3 Người
+37	Gian phòng thuộc về người không cao hơn 5 Người
+38	Gian phòng bên trong chí ít có 1 Cái giường
+39	Gian phòng bên trong chí ít có 2 Cái giường
+40	Gian phòng bên trong chí ít có 3 Cái giường
+41	Gian phòng bên trong có tối đa nhất 1 Cái giường
+42	Gian phòng bên trong có tối đa nhất 2 Cái giường
+43	Gian phòng bên trong có tối đa nhất 3 Cái giường
+44	Gian phòng bên trong chí ít có 1 Cái giường đôi
+45	Gian phòng bên trong chí ít có 1 Cái chiếu sáng công trình
+46	Gian phòng bên trong chí ít có 2 Cái chiếu sáng công trình
+47	Gian phòng bên trong chí ít có 3 Cái chiếu sáng công trình
+48	Gian phòng bên trong có tối đa nhất 1 Cái chiếu sáng công trình
+49	Gian phòng bên trong có tối đa nhất 2 Cái chiếu sáng công trình
+50	Gian phòng bên trong có tối đa nhất 3 Cái chiếu sáng công trình
+51	Gian phòng bên trong chí ít có 1 Cái vạc nước
+52	Gian phòng bên trong chí ít có 1 Phiến bình phong
+53	Gian phòng bên trong chí ít có 1 Tòa pho tượng
+54	Gian phòng bên trong chí ít có 1 Tôn đỉnh
+55	Gian phòng bên trong chí ít có 1 Tòa lư hương
+56	Gian phòng bên trong chí ít có 1 Cái bồn hoa
+57	Gian phòng bên trong chí ít có 1 Mặt cờ xí
+58	Gian phòng bên trong chí ít có 1 Cái giá sách
+59	Gian phòng bên trong chí ít có 1 Ngôi mộ
+60	Gian phòng bên trong chí ít có 2 Cái vạc nước
+61	Gian phòng bên trong chí ít có 2 Phiến bình phong
+62	Gian phòng bên trong chí ít có 2 Tòa pho tượng
+63	Gian phòng bên trong chí ít có 2 Tôn đỉnh
+64	Gian phòng bên trong chí ít có 2 Tòa lư hương
+65	Gian phòng bên trong chí ít có 2 Cái bồn hoa
+66	Gian phòng bên trong chí ít có 2 Mặt cờ xí
+67	Gian phòng bên trong chí ít có 2 Cái giá sách
+68	Gian phòng bên trong không thể có thuỷ vực
+69	Gian phòng bên trong chí ít có 1 Phiến thuỷ vực
+70	Gian phòng bên trong chí ít có 1 Phiến Linh địa
+71	Gian phòng bên trong không thể có lục địa
+72	Gian phòng bên trong chí ít có 1 Cái kiến trúc đối trấn vật Ngũ Hành tương sinh
+73	Gian phòng bên trong chí ít có 2 Cái kiến trúc đối trấn vật Ngũ Hành tương sinh
+74	Gian phòng bên trong chí ít có 3 Cái kiến trúc đối trấn vật Ngũ Hành tương sinh
+75	Gian phòng bên trong không có kiến trúc đối trấn vật Ngũ Hành tương khắc
+76	Gian phòng bên trong có tối đa nhất 1 Cái kiến trúc đối trấn vật Ngũ Hành tương khắc
+77	Gian phòng bên trong có tối đa nhất 2 Cái kiến trúc đối trấn vật Ngũ Hành tương khắc
+78	Gian phòng bên trong có tối đa nhất 3 Cái kiến trúc đối trấn vật Ngũ Hành tương khắc
+79	Gian phòng bên trong chí ít có 1 Cái kiến trúc cùng trấn vật Ngũ Hành giống nhau
+80	Gian phòng bên trong chí ít có 2 Cái kiến trúc cùng trấn vật Ngũ Hành giống nhau
+81	Gian phòng bên trong chí ít có 3 Cái kiến trúc cùng trấn vật Ngũ Hành giống nhau
+82	Trấn vật linh khí giá trị không thua kém 1000
+83	Trấn vật linh khí giá trị không thua kém 5000
+84	Trấn vật linh khí giá trị không thua kém 10000
+85	Trấn vật linh khí giá trị không thua kém 30000
+86	Trấn vật linh khí giá trị không cao tại 1000
+87	Trấn vật linh khí giá trị không cao tại 5000
+88	Trấn vật linh khí giá trị không cao tại 10000
+89	Trấn vật linh khí giá trị không cao tại 30000
+90	Trấn vật sở tại địa khối linh khí nồng đậm
+91	Gian phòng bên trong tất cả kiến trúc phong thuỷ đều vì hung thần ( Nhỏ hung / Hung / Đại hung )
+92	Gian phòng bên trong tất cả kiến trúc phong thuỷ đều vì cát tường ( Tiểu cát / Cát / Đại cát )
+93	Gian phòng bên trong không có đại cát kiến trúc
+94	Gian phòng bên trong đại cát kiến trúc có lại chỉ có một cái
+95	Gian phòng bên trong đại cát kiến trúc có tối đa nhất 1 Cái
+96	Gian phòng bên trong đại cát kiến trúc có tối đa nhất 2 Cái
+97	Gian phòng bên trong đại hung kiến trúc chí ít có 1 Cái
+98	Gian phòng bên trong đại hung kiến trúc chí ít có 2 Cái
+99	Gian phòng bên trong chỉ có 1 Cái phong thuỷ trấn vật
+100	Gian phòng bên trong chỉ có 1 Cái phong thuỷ trấn vật
+101	Gian phòng bên trong chỉ có 1 Cái phong thuỷ trấn vật
+102	Gian phòng bên trong chỉ có 1 Cái phong thuỷ trấn vật
+103	Gian phòng bên trong chỉ có 1 Cái phong thuỷ trấn vật
+10001	Trấn vật linh khí giá trị không thua kém 100000
+10002	Gian phòng bên trong đại hung kiến trúc chí ít có 5 Cái
+10003	Gian phòng bên trong có lại chỉ có 1 Cái phong thuỷ trấn vật
+10004	Gian phòng bên trong có lại chỉ có 8 Cái chiếu sáng công trình
+10005	Gian phòng bên trong chí ít có 3 Cái bếp nấu
+10006	Gian phòng bên trong có lại chỉ có 7 Cái chiếu sáng công trình
+10007	Gian phòng bên trong có lại chỉ có 5 Cái phần mộ
+10008	Gian phòng bên trong có lại chỉ có 2 Cái lư hương
+10009	Gian phòng bên trong có lại chỉ có 2 Mặt cờ xí
+10010	Gian phòng bên trong có lại chỉ có 1 Cái giường
+10011	Gian phòng bên trong không thể có bồ đoàn pháp tòa
+20000	Gian phòng bên trong chỉ có một cái thông linh trấn vật

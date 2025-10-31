@@ -1,0 +1,119 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Hungry1">
+      <DisplayName>Ngạ Phong Liễu</DisplayName>
+      <Desc>Xin nhờ, tùy tiện để cho ta ăn chút cái gì đều được.</Desc>
+      <StoryDesc>Nguyên nhân chính là quá độ đói mà thấp giọng rên rỉ</StoryDesc>
+    </Text>
+    <Text Name="Hungry2">
+      <DisplayName>Phi Thường Ngạ</DisplayName>
+      <Desc>Thật đói thật đói thật đói, ta muốn ăn đồ vật.</Desc>
+      <StoryDesc>Nguyên nhân chính là mười phần đói mà xoa bụng</StoryDesc>
+    </Text>
+    <Text Name="Hungry3">
+      <DisplayName>Cơ Ngạ</DisplayName>
+      <Desc>Đói bụng, có phải là nên tìm ít đồ ăn?</Desc>
+      <StoryDesc>Nguyên nhân chính là đói mà hữu khí vô lực cúi đầu</StoryDesc>
+    </Text>
+    <Text Name="Hungry4">
+      <DisplayName>Phúc Trướng</DisplayName>
+      <Desc>Ăn nhiều lắm, cảm giác thật là khó chịu.</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn quá nhiều mà mặt lộ vẻ thống khổ vịn eo</StoryDesc>
+    </Text>
+    <Text Name="Thirsty1">
+      <DisplayName>Cực Độ Khẩu Khát</DisplayName>
+      <Desc>Quá khát, cảm giác linh hồn đều muốn xuất khiếu.</Desc>
+      <StoryDesc>Chính đè lại đã bởi vì quá độ khát nước mà môi khô khốc</StoryDesc>
+    </Text>
+    <Text Name="Thirsty2">
+      <DisplayName>Phi Thường Khát</DisplayName>
+      <Desc>Ta cần nước, xin nhờ.</Desc>
+      <StoryDesc>Nguyên nhân chính là mười phần khát nước mà phát ra thanh âm khàn khàn</StoryDesc>
+    </Text>
+    <Text Name="Thirsty3">
+      <DisplayName>Khẩu Khát</DisplayName>
+      <Desc>Miệng đắng lưỡi khô, có chút nước uống liền tốt.</Desc>
+      <StoryDesc>Nguyên nhân chính là khát nước mà phí sức nuốt</StoryDesc>
+    </Text>
+    <Text Name="Fatigue1">
+      <DisplayName>Tinh Bì Lực Kiệt</DisplayName>
+      <Desc>Quá mệt mỏi, ta cảm thấy ta một giây sau liền sẽ ngủ.</Desc>
+      <StoryDesc>Nguyên nhân chính là sức cùng lực kiệt mà buồn ngủ</StoryDesc>
+    </Text>
+    <Text Name="Fatigue2">
+      <DisplayName>Phi Thường Bì Lao</DisplayName>
+      <Desc>Ta cảm thấy ta lại không đi ngủ nghỉ ngơi liền muốn té bất tỉnh.</Desc>
+      <StoryDesc>Nguyên nhân chính là phi thường mệt nhọc mà vuốt vuốt không căng ra con mắt</StoryDesc>
+    </Text>
+    <Text Name="Fatigue3">
+      <DisplayName>Bì Lao</DisplayName>
+      <Desc>Hơi mệt, muốn ngủ một hồi.</Desc>
+      <StoryDesc>Nguyên nhân chính là mệt nhọc mà ngáp một cái</StoryDesc>
+    </Text>
+    <Text Name="Entertainment1">
+      <DisplayName>Cực Độ Vô Liêu</DisplayName>
+      <Desc>Thời gian này trôi qua quá nhàm chán, tìm không thấy còn sống ý nghĩa.</Desc>
+      <StoryDesc>Nguyên nhân chính là cực độ nhàm chán mà bực bội</StoryDesc>
+    </Text>
+    <Text Name="Entertainment2">
+      <DisplayName>Khô Táo</DisplayName>
+      <Desc>Rất muốn làm điểm chuyện thú vị, cái này buồn tẻ sinh hoạt lúc nào đến cùng a.</Desc>
+      <StoryDesc>Nguyên nhân chính là buồn tẻ sinh hoạt mà lắc lắc tay</StoryDesc>
+    </Text>
+    <Text Name="Entertainment3">
+      <DisplayName>Vô Liêu</DisplayName>
+      <Desc>Gần nhất thật sự là có chút nhàm chán, muốn hay không tìm một chút việc vui?</Desc>
+      <StoryDesc>Nguyên nhân chính là nhàm chán mà không nhịn được lắc đầu</StoryDesc>
+    </Text>
+    <Text Name="Entertainment4">
+      <DisplayName>Bình Đạm</DisplayName>
+      <Desc>Không có chút rung động nào sinh hoạt, cũng cũng không tệ lắm?</Desc>
+      <StoryDesc>Nguyên nhân chính là cuộc sống bình thản mà một mặt bình tĩnh</StoryDesc>
+    </Text>
+    <Text Name="Entertainment5">
+      <DisplayName>Hữu Thú</DisplayName>
+      <Desc>Trong sinh hoạt tràn đầy niềm vui thú, dạng này thời gian thật rất vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là thú vị sinh hoạt mà nguyên khí mười phần</StoryDesc>
+    </Text>
+    <Text Name="Entertainment6">
+      <DisplayName>Đa Tư Đa Thải</DisplayName>
+      <Desc>Muôn màu muôn vẻ sinh hoạt, để cho người ta chờ mong mỗi một ngày.</Desc>
+      <StoryDesc>Nguyên nhân chính là muôn màu muôn vẻ sinh hoạt mà cao hứng bừng bừng</StoryDesc>
+    </Text>
+    <Text Name="JoinSchool">
+      <DisplayName>Sơ Nhập Sơn Môn</DisplayName>
+      <Desc>Ta bị nhận lấy, ta cũng phải trở thành tiên nhân rồi!</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa bị thu lưu mà hưng phấn</StoryDesc>
+    </Text>
+    <Text Name="NoTool">
+      <DisplayName>Nhu Yếu Công Cụ</DisplayName>
+      <Desc>Dùng tay thế mà cũng có thể [TXT]? Nhưng đây cũng quá đau.</Desc>
+      <StoryDesc>Chính là bởi vì không có phù hợp công cụ mà tràn ngập lời oán giận</StoryDesc>
+    </Text>
+    <Text Name="BeKick">
+      <DisplayName>Bị Khu Trục</DisplayName>
+      <Desc>Ta đã làm sai điều gì, tại sao muốn đối với ta như vậy?</Desc>
+      <StoryDesc>Nguyên nhân chính là bị trục xuất môn phái mà nổi giận đùng đùng</StoryDesc>
+    </Text>
+    <Text Name="Iamdying">
+      <DisplayName>Thọ Nguyên Tương Tận</DisplayName>
+      <Desc>Ta phải chết</Desc>
+      <StoryDesc>Nguyên nhân chính là thọ nguyên sắp hết mà lo nghĩ không chịu nổi</StoryDesc>
+    </Text>
+    <Text Name="WalkerBeHelp">
+      <DisplayName>Bị Bang Trợ</DisplayName>
+      <Desc>Thế giới này vẫn là nhiều người tốt a</Desc>
+      <StoryDesc>Nguyên nhân chính là được trợ giúp mà thần sắc cảm kích</StoryDesc>
+    </Text>
+    <Text Name="WalkerBeKick">
+      <DisplayName>Bị Khu Trục</DisplayName>
+      <Desc>Nơi này người thật sự là không thể nói lý</Desc>
+      <StoryDesc>Nguyên nhân chính là bị hạ lệnh trục khách mà nổi giận đùng đùng</StoryDesc>
+    </Text>
+    <Text Name="BeSale">
+      <DisplayName>Bị Tặng Tống</DisplayName>
+      <Desc>Ta đã làm sai điều gì, tại sao muốn đối với ta như vậy?</Desc>
+      <StoryDesc>Nguyên nhân chính là bị đưa tặng mà cảm thấy uể oải</StoryDesc>
+    </Text>
+  </List>
+</Texts>

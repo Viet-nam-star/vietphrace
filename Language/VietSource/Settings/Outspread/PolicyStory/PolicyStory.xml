@@ -1,0 +1,164 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="PolicyStory_TreeEXP">
+      <DisplayName>Thu Tập Thiên Đạo</DisplayName>
+      <Desc>Thiên đạo thu thập đã đủ, nhưng ngưng kết thành đan.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give1">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, đem đồ ăn phân cho người qua đường.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give2">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Gặp ven đường có rất nhiều tên ăn mày tại ăn xin.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give3">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trông thấy một cây cầu đá đã sụp đổ, mọi người không còn đi ngang qua nơi này.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give4">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trông thấy hai cái thôn dân ngay tại vì một con chó mà tranh chấp không ngớt.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give5">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trông thấy hai vị công tử ca lại vì tranh đoạt một nữ nhân mà ra tay đánh nhau.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give6">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trông thấy hai tên đại hán ngay tại ra tay đánh nhau, hỏi người bên ngoài nói là một phương trồng cây, bị một phương khác hái được ăn.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give7">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Đang chuẩn bị đi bố thí, đột nhiên có một thân mang hoa lệ nữ tử khóc đi tới người đại diện nơi ở, nói nàng hài tử ném đi.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give8">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Đang chuẩn bị đi bố thí, đột nhiên có một nam tử vọt tới trong điện, cầu người đại diện mau cứu nàng sắp chết bệnh thê tử.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give9">
+      <DisplayName>Đặc Thù Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Đi tới hơi vắng vẻ địa phương, bắt đầu bố thí. Lúc này có một đám đạo tặc đi ngang qua.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give10">
+      <DisplayName>Đặc Thù Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Làm việc thời điểm đi ngang qua {0} Thế lực, phát hiện bọn hắn đang tiến hành bố thí.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give11">
+      <DisplayName>Đặc Thù Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Làm việc thời điểm đi ngang qua {0} Thế lực, phát hiện bọn hắn đang tiến hành truyền đạo.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give12">
+      <DisplayName>Đặc Thù Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Làm việc thời điểm đi ngang qua {0} Thế lực, phát hiện bọn hắn đang tiến hành ăn giới.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give13">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Đi ngang qua một tòa tổn hại mộc phòng ở, chủ nhân thân có tàn tật, không cách nào tu bổ.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give14">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trông thấy một thân mang dị tộc phục sức người tại giả thần giả quỷ.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give15">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Đi ngang qua hai nhà cửa đối diện tửu quán, hai gia hỏa kế ngay tại bởi vì sinh ý mà tranh chấp.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give16">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Gặp một đám chạy nạn đến đây nạn dân.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give17">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Tại ven đường nhìn thấy một vị thân hoạn bệnh nặng người sắp chết, hắn khao khát người đại diện để hắn giải thoát.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Give18">
+      <DisplayName>Bố Thi Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Dẫn đầu chúng đệ tử đi ra đầu phố, bắt đầu bố thí. Trong đám người không cẩn thận đụng phải một vị lão đại gia, hắn thế mà tại chỗ liền tê liệt ngã xuống trên mặt đất, hô to: Ôi! Chân của ta đoạn mất! Chính là người này!.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Product1">
+      <DisplayName>Lao Tác Sự Kiện</DisplayName>
+      <Desc>Cái này Thiên Thiên khí không tệ, người đại diện [NAME] Quyết định đi giám sát lao động.</Desc>
+    </Text>
+    <Text Name="PolicyStory_TreasureHunt">
+      <DisplayName>Tầm Trân Sự Kiện</DisplayName>
+      <Desc>Người đại diện [NAME] Bấm ngón tay tính toán, hắn quyết định mang đệ tử đi tìm kiếm trân bảo.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Sermon1">
+      <DisplayName>Truyện Đạo</DisplayName>
+      <Desc>Ngày này, người đại diện [NAME] Đứng tại cổng trên đường cái, chuẩn bị tiến hành một lần truyền đạo.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Sermon2">
+      <DisplayName>Truyện Đạo</DisplayName>
+      <Desc>Ngày này, người đại diện [NAME] Ngay tại giảng kinh truyền đạo. Đột nhiên có người đi lên phía trước, lớn tiếng nói: Nói bậy nói bạ!</Desc>
+    </Text>
+    <Text Name="PolicyStory_Sermon3">
+      <DisplayName>Truyện Đạo</DisplayName>
+      <Desc>Ngày này, người đại diện [NAME] Ngay tại giảng kinh truyền đạo. Đột nhiên có người thư sinh đi lên phía trước, nói người đại diện giảng không đối, tóm lại chính là có vấn đề.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Sermon4">
+      <DisplayName>Truyện Đạo</DisplayName>
+      <Desc>Nay Thiên Thiên khí sáng sủa, người đại diện [NAME] Ngay tại giảng kinh truyền đạo. Trong đám người có cái bác gái một mực tại vỗ tay bảo hay, khiến người phiền chán, nhưng là nàng cũng không phải là tín đồ.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Secret1">
+      <DisplayName>Mật Mưu</DisplayName>
+      <Desc>Nay Thiên Thiên khí sáng sủa, người đại diện [NAME] Đi đến mật các, chuẩn bị tiến hành một lần mưu đồ bí mật.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Secret2">
+      <DisplayName>Mật Mưu</DisplayName>
+      <Desc>Người đại diện [NAME] Phát hiện {0} Đang tiến hành bố thí, quyết định tiến hành quấy nhiễu.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Secret3">
+      <DisplayName>Mật Mưu</DisplayName>
+      <Desc>Người đại diện [NAME] Phát hiện {0} Đang tiến hành truyền đạo, nhướng mày, nảy ra ý hay.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Secret4">
+      <DisplayName>Mật Mưu</DisplayName>
+      <Desc>Người đại diện [NAME] Phát hiện {0} Đang tiến hành ăn giới. Người đại diện quyết định đi làm nhiễu bọn hắn.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Disp1">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Nay Thiên Thiên khí sáng sủa, người đại diện [NAME] Tại Giới Luật viện, chuẩn bị tiến hành một lần thụ giới.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Disp2">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Người đại diện [NAME] Gặp thế nhân hàng đêm sênh ca, làm không biết mệt, quyết định cử hành thụ giới nghi thức.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Disp3">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Người đại diện [NAME] Gặp thế gian cửa son rượu thịt thối, đường có xương chết cóng, quyết định cử hành thụ giới nghi thức.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Disp4">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Người đại diện [NAME] Gặp thế gian lục lâm hoành hành, toàn thành lệ khí, quyết định cử hành thụ giới nghi thức.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Disp5">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Người đại diện [NAME] Gặp thế gian gian trộm hoành hành, ngầm sinh loạn tượng, quyết định cử hành thụ giới nghi thức.</Desc>
+    </Text>
+    <Text Name="PolicyStory_OtherDisp1">
+      <DisplayName>Thụ Giới</DisplayName>
+      <Desc>Ngày này, người đại diện [NAME] Trông thấy [SCHOOL{0}] Ngay tại thụ giới.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Drought">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Người đại diện [NAME] Quyết định xử lý một chút nạn hạn hán.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Flood">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Người đại diện [NAME] Quyết định xử lý một chút hồng tai.</Desc>
+    </Text>
+    <Text Name="PolicyStory_Siberia">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Người đại diện [NAME] Quyết định xử lý một chút luồng không khí lạnh.</Desc>
+    </Text>
+    <Text Name="PolicyStory_EarthQuake">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Người đại diện [NAME] Quyết định xử lý một chút địa chấn.</Desc>
+    </Text>
+    <Text Name="PolicyStory_God1">
+      <DisplayName>Triển Hiện Thần Tích</DisplayName>
+      <Desc>Người đại diện [NAME] Quyết định để thần tu đệ tử hiện ra một chút thần tích.</Desc>
+    </Text>
+  </List>
+</Texts>

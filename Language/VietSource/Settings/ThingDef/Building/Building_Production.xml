@@ -1,0 +1,68 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="WorkPlace" sParam="Building">
+      <ThingName>Thủ Công Điểm</ThingName>
+      <Desc>Không cần cái gì chế tác vật liệu, chỉ là trên mặt đất vẽ ra một cái khu vực, có thể tiến hành đơn giản một chút công cụ chế tác.</Desc>
+    </Text>
+    <Text Name="MaterialWorkPlace" sParam="Building">
+      <ThingName>Tài Liêu Gia Công Điểm</ThingName>
+      <Desc>Không cần cái gì chế tác vật liệu, chỉ là trên mặt đất vẽ ra một cái khu vực, có thể đối một chút vật liệu tiến hành đơn giản gia công.</Desc>
+    </Text>
+    <Text Name="Bonfire" sParam="Building">
+      <ThingName>Câu Hỏa</ThingName>
+      <Desc>Đem đầu gỗ chất đống hình thành đơn giản hỏa nguyên, có thể vì chung quanh mang đến ánh sáng cùng nhiệt. Lợi dụng nó có thể tiến hành đơn giản một chút nấu nướng.</Desc>
+    </Text>
+    <Text Name="Kitchen" sParam="Building">
+      <ThingName>Lô Táo</ThingName>
+      <Desc>Dùng để nấu nướng đồ ăn bàn làm việc.</Desc>
+    </Text>
+    <Text Name="StoneMaker" sParam="Building">
+      <ThingName>Thạch Tượng Đài</ThingName>
+      <Desc>Dùng để đem thô ráp hòn đá rèn luyện cắt chém vì gạch đá bàn làm việc.</Desc>
+    </Text>
+    <Text Name="WeaponMaker" sParam="Building">
+      <ThingName>Đoán Thiết Đài</ThingName>
+      <Desc>Dùng để đem thỏi kim loại rèn đúc vì các loại kim loại khí cụ bàn làm việc.</Desc>
+    </Text>
+    <Text Name="Furnace" sParam="Building">
+      <ThingName>Dung Lô</ThingName>
+      <Desc>Dùng để đem mỏ kim loại vật dung luyện vì thỏi kim loại bàn làm việc.</Desc>
+    </Text>
+    <Text Name="TextileTable" sParam="Building">
+      <ThingName>Phưởng Chức Cơ</ThingName>
+      <Desc>Dùng để đem sợi dệt thành vải vóc nguyên liệu thô bàn làm việc.</Desc>
+    </Text>
+    <Text Name="TailorTable" sParam="Building">
+      <ThingName>Phùng Nhân Trác</ThingName>
+      <Desc>Dùng để chế quần áo bàn làm việc.</Desc>
+    </Text>
+    <Text Name="WoodShed" sParam="Building">
+      <ThingName>Khảm Sài Xử</ThingName>
+      <Desc>Đem gỗ thô gia công vì vật liệu gỗ, có thể cực lớn đề cao vật liệu gỗ lợi dụng hiệu suất.</Desc>
+    </Text>
+    <Text Name="MillStone" sParam="Building">
+      <ThingName>Ma Phường</ThingName>
+      <Desc>Đem lương thực gia công vì phấn trạng, khiến cho tốt hơn chứa đựng, cũng có thể đề cao đồ ăn lợi dụng hiệu suất.</Desc>
+    </Text>
+    <Text Name="HandWorkTable" sParam="Building">
+      <ThingName>Thủ Công Trác</ThingName>
+      <Desc>Tiến hành đơn giản thủ công vật dụng chế tạo bàn làm việc.</Desc>
+    </Text>
+    <Text Name="Well" sParam="Building">
+      <ThingName>Thủy Tỉnh</ThingName>
+      <Desc>Có thể từ đó múc nước. Giếng nước bên trong nước so sánh dã ngoại nước càng vệ sinh, bởi vậy không dễ sinh bệnh.</Desc>
+    </Text>
+    <Text Name="MedicineTable" sParam="Building">
+      <ThingName>Chế Dược Trác</ThingName>
+      <Desc>Tiến hành dược vật chế tạo bàn làm việc.</Desc>
+    </Text>
+    <Text Name="Building_YiTui" sParam="Building">
+      <ThingName>Tiên Nhân Di Thuế</ThingName>
+      <Desc>Tiên nhân sau khi phi thăng lưu lại lột xác.</Desc>
+    </Text>
+    <Text Name="Building_YiTui1" sParam="Building">
+      <ThingName>Thần Linh Di Thuế</ThingName>
+      <Desc>Thần linh sau khi phi thăng lưu lại lột xác.</Desc>
+    </Text>
+  </List>
+</Texts>

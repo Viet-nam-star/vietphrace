@@ -1,0 +1,95 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Place_Level1Base">
+      <Desc>1 Cấp địa điểm mô bản</Desc>
+    </Text>
+    <Text Name="Place_DanXia">
+      <DisplayName>Đan Hà Sơn</DisplayName>
+      <Desc>Thiên hạ danh sơn, đạo môn thập đại động thiên chi ba, đan hà động thiên sơn môn chỗ. Thế núi hùng hồn trang chính, kỳ vĩ tráng lệ, lấy mặt trời lặn lúc tuyệt bích đan hà kỳ cảnh văn danh thiên hạ. Đan Hà Sơn thừa thãi lão sâm, nghe đồn trong núi có một diệu dụng gọi là ngũ long ao, đan hà động thiên thiên địa linh căn ngũ sắc Kim Liên liền trồng nơi này. </Desc>
+    </Text>
+    <Text Name="Place_KunLun">
+      <DisplayName>Côn Lôn Sơn</DisplayName>
+      <Desc>Tuyên cổ vô song Thánh Cảnh, thiên hạ đệ nhất tiên sơn, chính là Thần Châu long mạch chi nguyên, cũng là đạo môn thập đại động thiên đứng đầu: Côn Luân cung Ngọc Hư động thiên chỗ. Côn Luân Sơn đặc sản khoáng thạch, càng có cột trụ trời sản xuất. Trong núi có một huyệt động nối thẳng long mạch, nghe nói Côn Luân cung liền ở đây long mạch trong động quật, bồi dưỡng thiên địa linh căn giả hoàng tinh.</Desc>
+    </Text>
+    <Text Name="Place_TianJi">
+      <DisplayName>Thiên Cực Phong</DisplayName>
+      <Desc>Thiên cực Phong Sơn cao vạn trượng, cô phong một tòa, xuyên thẳng vân tiêu. Thần bí tị thế tông phái cực Thiên Cung tọa lạc tại thiên cực phong chi đỉnh. Cực Thiên Cung làm việc vừa chính vừa tà, môn hạ đệ tử đều là tuấn nam mỹ nữ, hành tẩu giang hồ thường thường dẫn tới tu tiên giả tranh nhau truy đuổi. Thiên cực phong thừa thãi thanh tâm cỏ, đỉnh núi có nhất tuyệt, gọi là Phi Vân khe, nghe nói cực Thiên Cung có được thiên địa linh căn Lang Gia quả, liền trồng ở nơi này trên vách đá.</Desc>
+    </Text>
+    <Text Name="Place_JiuHua">
+      <DisplayName>Cửu Hoa Sơn</DisplayName>
+      <Desc>Cửu Hoa Sơn Cửu Phong trùng điệp thấp thoáng, thế núi tĩnh mịch, chính là đạo môn thập đại động thiên Tử Tiêu Tông sở tại, truyền thuyết cổ đại có tiên nhân tại Cửu Hoa Sơn Ngự Long phượng lên trời. Trong núi sinh sản nhiều chất lượng tốt vật liệu đá, thậm chí có người từng trong núi khai thác đến ngàn lăng chi thần ngọc, dẫn vì thú đàm.</Desc>
+    </Text>
+    <Text Name="Place_LongHu">
+      <DisplayName>Long Hổ Sơn</DisplayName>
+      <Desc>Chỗ Trung Nguyên Đạo giáo danh sơn, từ xưa văn nhân tốt khách nối liền không dứt, càng có chính phái danh môn Huyền Nhất đạo ở chỗ này. Nghe đồn Long Hổ sơn bên trong nơi bí ẩn có một mảnh thần mộc rừng, trong đó linh mộc thần tài chỗ nào cũng có, Long Hổ sơn đem thiên địa linh căn mộc Khô Đằng trồng nơi này.</Desc>
+    </Text>
+    <Text Name="Place_Shu">
+      <DisplayName>Thục Sơn</DisplayName>
+      <Desc>Thiên hạ đệ nhất kỳ sơn, thế núi hiểm trở kỳ quỷ, vượn nhu độ khó, đạo môn thập đại động thiên một trong Thanh Liên động thiên tựu tọa lạc tại Thục Sơn chỗ sâu sương khói bên ngoài. Thục Sơn từ xưa sâu gian, nhiều sinh long xà dị thú, thừa thãi lương mỏ danh tuyền, lấy chi đúc kiếm thường vì tuyệt phẩm. Nghe đồn Thanh Liên Kiếm Tông tiên nhân đã từng đạt được ngũ đại thần dược một trong chu quả tiên chủng, đem trồng tại Thục Sơn linh mạch ngưng bích sườn núi phía trên.</Desc>
+    </Text>
+    <Text Name="Place_WuLian">
+      <DisplayName>Ngũ Liên Sơn</DisplayName>
+      <Desc>Chỗ tây bộ biên thuỳ, núi có ngũ phong, thế núi đứng xa nhìn như hoa sen đón gió, cố xưng năm sen núi, đạo môn thập đại động thiên một trong Tê Hà động thiên liền lập phái nơi này. Năm sen núi lấy thiên trì thánh tuyền văn danh thiên hạ, trong núi có nhiều linh tuyền chi thảo, Tê Hà phái mượn địa lợi chi tiện, luyện đan thuật tại tu hành giới rất là nổi danh.</Desc>
+    </Text>
+    <Text Name="Place_BaiMan">
+      <DisplayName>Bách Man Sơn</DisplayName>
+      <Desc>Phương tây Ma giáo chi đạo trận, chính là một tòa cao lớn núi đá, trên núi sinh linh hiếm thấy, bày khắp một loại gọi máu bụi gai kịch độc thực vật, ngoài mười dặm có thể nghe mùi tanh hôi nồng nặc. Bách Man Sơn nhiều sinh độc trùng xà hạt, thích hợp nhất phương tây Ma giáo bách độc chân kinh tu hành.</Desc>
+    </Text>
+    <Text Name="Place_XianKong">
+      <DisplayName>Hãm Không Sơn</DisplayName>
+      <Desc>Thần Châu biên cảnh một tòa kỳ sơn, trong núi có hoàn toàn không có ngọn nguồn lỗ lớn, nối thẳng vỏ quả đất, bị cho rằng là thông hướng Đại Địa Chi Mẫu ôm ấp đường tắt, bởi vậy bị một cái thờ phụng Địa Mẫu tên là bảy thiên ổ tà giáo chiếm vì tổng đàn. Hãm không núi thế núi thấp phẳng, bởi vì không đáy bên trong cái hang lớn tiết lộ vỏ quả đất nguyên từ chi khí hấp dẫn, thường thường có lưu tinh vẫn lạc nơi này.</Desc>
+    </Text>
+    <Text Name="Place_Hei">
+      <DisplayName>Hắc Sơn</DisplayName>
+      <Desc>Phương bắc Ma giáo Thất Sát Ma Cung chỗ, Thất Sát Ma Cung danh xưng thiên hạ đệ nhất ma quật, trấn phái pháp quyết Thất Sát Kiếm quyết sát phạt chi lực thiên hạ tuyệt luân. Hắc Sơn có tam trụ đỉnh phong, Tam Sơn gắn bó thành tam tài chi thế, bị Thất Sát đại pháp dựa thế luyện thành một tòa đại trận, quỷ thần khó phạm. Bao năm qua đến, chính tà hai phái tại Hắc Sơn dãy núi phát sinh mấy lần đại chiến, đến nay vẫn có thể thấy được tản mát tại Thất Sát đại trận bên trong tàn xương di hài.</Desc>
+    </Text>
+    <Text Name="Place_HeHuan">
+      <DisplayName>Hợp Hoan Đảo</DisplayName>
+      <Desc>Phương đông Ma giáo đại bản doanh, chính là trên biển Đông một tòa tiên cảnh thánh địa, linh khí dư dả. Đoàn tụ dạy khổ tâm kinh doanh trăm năm, quay chung quanh hòn đảo năm mươi dặm thành lập lục dục hoa đào trận, thường có phàm nhân ngư dân ngộ nhập trong trận, liền sẽ bị ma pháp mê hoặc, biến thành luyện công đỉnh lô. Đoàn tụ đảo đệ tử phần lớn thanh xuân thường trú, có người suy đoán đoàn tụ ở trên đảo phải có một ngụm Địa Mẫu linh dịch chi con suối.</Desc>
+    </Text>
+    <Text Name="Place_Desert">
+      <DisplayName>Đại Mạc</DisplayName>
+      <Desc>Vạn dặm vô ngần đại sa mạc, vô tận dưới cát vàng có giấu vô số bí văn di tích, truyền thuyết thần bí vạn Yêu Điện ngay tại tây hoang đại mạc chỗ sâu.</Desc>
+    </Text>
+    <Text Name="Place_SouthForest">
+      <DisplayName>Nam Hoang</DisplayName>
+      <Desc>Thần Châu nam bộ Man Hoang, quanh năm độc chướng tràn ngập, rắn, côn trùng, chuột, kiến hoành hành. Truyền thuyết Nam Hoang có nhất tuyệt, xưng là trùng cốc, trong đó sâu bọ độc chướng tràn ngập, mười phần hung hiểm, nhưng nóng ướt chi hoàn cảnh đặc biệt thích hợp thần dược mộc Khô Đằng sinh trưởng. Có khác nghe đồn, ngàn năm trước phương nam Ma giáo Giáo tổ Tà Đế lăng tẩm liền giấu ở Nam Hoang chỗ sâu.</Desc>
+    </Text>
+    <Text Name="Place_Snowfield">
+      <DisplayName>Đại Tuyết Nguyên</DisplayName>
+      <Desc>Bắc cảnh mênh mông vô bờ tuyết lớn nguyên, băng thiên tuyết địa bên trong đều là mảng lớn dấu chân hi hữu đến dãy núi rừng tùng, sinh sản nhiều lão sâm mỹ ngọc, nhưng là khai thác gian nan. Nghe nói cánh đồng tuyết chỗ sâu có một vĩnh viễn không đông kết linh tuyền ngọc tinh đầm, trong đó có thiên địa linh căn ngũ sắc Kim Liên sinh trưởng.</Desc>
+    </Text>
+    <Text Name="Place_FertileField">
+      <DisplayName>Giang Ngạn Ốc Dã</DisplayName>
+      <Desc>Lớn Giang Duyên bờ phì nhiêu bình nguyên, nhân khẩu dày đặc, lương thực sản lượng phong phú. Ốc dã đông có một núi tên lư núi, thế núi kỳ tuyệt, nghe đồn trên vách đá có thiên địa linh căn Lang Gia quả sinh trưởng, không biết thực hư.</Desc>
+    </Text>
+    <Text Name="Place_CentralPlains">
+      <DisplayName>Trung Nguyên</DisplayName>
+      <Desc>Trung bộ cao nguyên, nhân khẩu dày đặc, thừa thãi các loại cây nông nghiệp, danh sơn thánh địa đông đảo, trong đó có một núi nói luyện đan phong, chính là Y Tiên ngày xưa bồi dưỡng thiên địa linh căn giả hoàng tinh chi địa.</Desc>
+    </Text>
+    <Text Name="Place_SouthMount">
+      <DisplayName>Lĩnh Nam</DisplayName>
+      <Desc>Lĩnh Nam ở vào nam bộ, người ở thưa thớt, có rất nhiều không bị khai phát tài nguyên. Nguyên Thái Nhất Môn ở vào nơi này, đại bộ phận bách tính cũng đều thờ phụng bọn hắn.</Desc>
+    </Text>
+    <Text Name="Place_HeYinCity">
+      <DisplayName>Hà Âm Thành</DisplayName>
+      <Desc>Xây dựng ở lớn Giang Duyên bờ to lớn thành trì, nhờ vào sản vật phong phú, cư dân không lo ăn mặc, cho nên phát triển ra nồng đậm văn hóa không khí. Cũng bởi vậy, nơi đây cư dân thường thường tư duy linh động, không bám vào một khuôn mẫu.</Desc>
+    </Text>
+    <Text Name="Place_HuCity">
+      <DisplayName>Quan Hải Thành</DisplayName>
+      <Desc>Thành lập tại Đông Hải bên bờ thành trì, giao thông phát đạt, thương nghiệp um tùm, nhân khẩu phi thường đông đúc. Xem hải thành người phần lớn từ thương, những kinh nghiệm này để bọn hắn tinh thông nhìn mặt mà nói chuyện, thần thức hơn người.</Desc>
+    </Text>
+    <Text Name="Place_PanSheCity">
+      <DisplayName>Bàn Xà Trại</DisplayName>
+      <Desc>Nam Hoang rừng cây môn hộ, cũng là Nam Hoang đại thành đệ nhất. Bàn xà trại phong tục kính sợ Hậu Thổ thương thiên, cư dân thường thường cũng càng cỗ phúc duyên.</Desc>
+    </Text>
+    <Text Name="Place_ShanCity">
+      <DisplayName>Phong Thành</DisplayName>
+      <Desc>Trung nam bộ thành lớn, nó đất chỗ yếu đạo, xây dựa lưng vào núi, dựa vào vận chuyển hàng hóa mà phồn vinh. Phong thành người đối xử mọi người cởi mở, rất dễ dàng đạt được người khác hảo cảm, có đặc biệt mị lực.</Desc>
+    </Text>
+    <Text Name="Place_DaLiangCity">
+      <DisplayName>Đại Lương Thành</DisplayName>
+      <Desc>Tây bộ biên thuỳ thành lớn, xây dựng ở Trung Nguyên cùng đại sa mạc giao tiếp sa mạc phía trên. Nơi đây thừa thãi khoáng vật, vật liệu đá, từ xưa dân phong bưu hãn, cư dân thường thường thân thể tráng kiện.</Desc>
+    </Text>
+  </List>
+</Texts>

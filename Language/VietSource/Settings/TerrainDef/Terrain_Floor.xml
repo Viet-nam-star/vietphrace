@@ -1,0 +1,17 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="FloorBase">
+      <DisplayName>Địa Bản</DisplayName>
+      <StoryDesc>Môn phái bên trong</StoryDesc>
+    </Text>
+    <Text Name="WoodFloor1">
+      <DisplayName>Mộc Địa Bản</DisplayName>
+    </Text>
+    <Text Name="WoodFloor2">
+      <DisplayName>Mộc Địa Bản</DisplayName>
+    </Text>
+    <Text Name="Carpet1">
+      <StoryDesc>Thảm đỏ bên trên, hoa lệ thảm đỏ bên trên, mềm mại thảm đỏ bên trên</StoryDesc>
+    </Text>
+  </List>
+</Texts>

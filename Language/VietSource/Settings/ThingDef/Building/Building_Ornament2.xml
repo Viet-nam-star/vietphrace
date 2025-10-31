@@ -1,0 +1,518 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Building_ZhengFaPlantBase" sParam="Building">
+      <ThingName>Chinh Phạt Thực Vật Cơ Sở Mô Bản</ThingName>
+      <StoryBnts.0.Name>Thải Dạng</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử thu thập nên cảnh vật hàng mẫu</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ZhengFaBuildBase" sParam="Building">
+      <ThingName>Chinh Phạt Kiến Trúc Cơ Sở Mô Bản</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="MiracleBase" sParam="Building">
+      <Desc>Môn phái kỳ quan</Desc>
+      <StoryBnts.0.Name>Đoạt Thủ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Cướp đoạt cái này kỳ quan</StoryBnts.0.Desc>
+      <StoryBnts.1.Name>Tham Ngộ</StoryBnts.1.Name>
+      <StoryBnts.1.Desc>Lĩnh hội ẩn chứa trong đó thiên đạo pháp tắc</StoryBnts.1.Desc>
+    </Text>
+    <Text Name="Building_BaBaoGongDe" sParam="Building">
+      <ThingName>Bát Bảo Công Đức Trì</ThingName>
+      <Desc>Đan hà động thiên trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vũ trụ chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_BaBaoGongDe_Our" sParam="Building">
+      <ThingName>Bát Bảo Công Đức Trì</ThingName>
+      <Desc>Đan hà động thiên trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vũ trụ chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo" sParam="Building">
+      <ThingName>Vạn Đạo Tôn Pháp Tọa</ThingName>
+      <Desc>Côn Luân cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có Thiên Địa Khai Tịch chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo_Our" sParam="Building">
+      <ThingName>Vạn Đạo Tôn Pháp Tọa</ThingName>
+      <Desc>Côn Luân cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có Thiên Địa Khai Tịch chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu" sParam="Building">
+      <ThingName>Thất Tình Thanh Đồng Kiến Mộc</ThingName>
+      <Desc>Cực Thiên Cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có đạo âm dương huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu_Our" sParam="Building">
+      <ThingName>Thất Tình Thanh Đồng Kiến Mộc</ThingName>
+      <Desc>Cực Thiên Cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có đạo âm dương huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan" sParam="Building">
+      <ThingName>Chu Thiên Tinh Đấu Bàn</ThingName>
+      <Desc>Tử Tiêu tông trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thời không diễn sinh chi đạo cùng nhật nguyệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan_Our" sParam="Building">
+      <ThingName>Chu Thiên Tinh Đấu Bàn</ThingName>
+      <Desc>Tử Tiêu tông trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thời không diễn sinh chi đạo cùng nhật nguyệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa" sParam="Building">
+      <ThingName>Ngũ Long Huyền Dương Tháp</ThingName>
+      <Desc>Huyền Nhất đạo trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có từ đầu đến cuối chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa_Our" sParam="Building">
+      <ThingName>Ngũ Long Huyền Dương Tháp</ThingName>
+      <Desc>Huyền Nhất đạo trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có từ đầu đến cuối chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_ShuShanJianChi" sParam="Building">
+      <ThingName>Kiếm Trì</ThingName>
+      <Desc>Thanh Liên Kiếm Tông trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có sinh diệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_ShuShanJianChi_Our" sParam="Building">
+      <ThingName>Kiếm Trì</ThingName>
+      <Desc>Thanh Liên Kiếm Tông trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có sinh diệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_LingYuFeng" sParam="Building">
+      <ThingName>Linh Ngọc Phong</ThingName>
+      <Desc>Tê Hà động thiên trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vạn linh sinh sôi chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_LingYuFeng_Our" sParam="Building">
+      <ThingName>Linh Ngọc Phong</ThingName>
+      <Desc>Tê Hà động thiên trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vạn linh sinh sôi chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan" sParam="Building">
+      <ThingName>Vạn Cốt Tà Pháp Đàn</ThingName>
+      <Desc>Bách Man Sơn trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thời không tận suy chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan_Our" sParam="Building">
+      <ThingName>Vạn Cốt Tà Pháp Đàn</ThingName>
+      <Desc>Bách Man Sơn trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thời không tận suy chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng" sParam="Building">
+      <ThingName>Huyền Từ Thiên Khanh</ThingName>
+      <Desc>Bảy thiên ổ trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thiên địa quy tịch chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng_Our" sParam="Building">
+      <ThingName>Huyền Từ Thiên Khanh</ThingName>
+      <Desc>Bảy thiên ổ trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có thiên địa quy tịch chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_QiShaShenBei" sParam="Building">
+      <ThingName>Thất Sát Thần Bi</ThingName>
+      <Desc>Thất Sát Ma Cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vạn vật vẫn diệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_QiShaShenBei_Our" sParam="Building">
+      <ThingName>Thất Sát Thần Bi</ThingName>
+      <Desc>Thất Sát Ma Cung trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có vạn vật vẫn diệt chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan" sParam="Building">
+      <ThingName>Huyền Âm Thánh Tuyền</ThingName>
+      <Desc>Hợp Hoan phái trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có tạo hóa chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan_Our" sParam="Building">
+      <ThingName>Huyền Âm Thánh Tuyền</ThingName>
+      <Desc>Hợp Hoan phái trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có tạo hóa chi đạo huyền bí.</Desc>
+    </Text>
+    <Text Name="Building_YaoZuYiHai" sParam="Building">
+      <ThingName>Yêu Tổ Di Hài</ThingName>
+      <Desc>Vạn Yêu Điện trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có Yêu Tổ ký ức.</Desc>
+    </Text>
+    <Text Name="Building_YaoZuYiHai_Our" sParam="Building">
+      <ThingName>Yêu Tổ Di Hài</ThingName>
+      <Desc>Vạn Yêu Điện trấn phái kỳ quan, truyền thuyết ẩn chứa trong đó có Yêu Tổ ký ức.</Desc>
+    </Text>
+    <Text Name="Building_QiShi1" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi1" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_QiShi2" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi2" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_QiShi3" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi3" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_QiShi4" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi4" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_QiShi5" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi5" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_QiShi6" sParam="Building">
+      <ThingName>Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi6" sParam="Building">
+      <ThingName>Thủy Trung Kỳ Thạch</ThingName>
+    </Text>
+    <Text Name="Building_LingShu1" sParam="Building">
+      <ThingName>Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_LingShu2" sParam="Building">
+      <ThingName>Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_LingShu3" sParam="Building">
+      <ThingName>Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_LingShu4" sParam="Building">
+      <ThingName>Thủy Sinh Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_LingShu5" sParam="Building">
+      <ThingName>Thủy Sinh Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_LingShu6" sParam="Building">
+      <ThingName>Thủy Sinh Linh Thụ</ThingName>
+    </Text>
+    <Text Name="Building_ZiXiaoJuShu" sParam="Building">
+      <ThingName>Tử Tiêu Cự Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu1" sParam="Building">
+      <ThingName>Sát Thần Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu2" sParam="Building">
+      <ThingName>Sát Thần Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu3" sParam="Building">
+      <ThingName>Sát Thần Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu4" sParam="Building">
+      <ThingName>Sát Thần Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu1" sParam="Building">
+      <ThingName>Thủy Trung Hoa Thụ</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu2" sParam="Building">
+      <ThingName>Thủy Trung Hoa Thụ</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu3" sParam="Building">
+      <ThingName>Thủy Trung Hoa Thụ</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu1" sParam="Building">
+      <ThingName>Đào Thụ</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu2" sParam="Building">
+      <ThingName>Đào Thụ</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu3" sParam="Building">
+      <ThingName>Đào Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu1" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu2" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu3" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu4" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu5" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_YuShu6" sParam="Building">
+      <ThingName>Ngọc Thụ</ThingName>
+    </Text>
+    <Text Name="Building_CongRong1" sParam="Building">
+      <ThingName>Thung Dung</ThingName>
+    </Text>
+    <Text Name="Building_CongRong2" sParam="Building">
+      <ThingName>Thung Dung</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai1" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Hài</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai2" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Hài</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai3" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Hài</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai4" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Hài</ThingName>
+    </Text>
+    <Text Name="Building_LuoTuoCao" sParam="Building">
+      <ThingName>Lạc Đà Thứ</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu1" sParam="Building">
+      <ThingName>Thỉ Xa Cúc</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu2" sParam="Building">
+      <ThingName>Thỉ Xa Cúc</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu3" sParam="Building">
+      <ThingName>Thỉ Xa Cúc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu1" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu2" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu3" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu4" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu5" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_GuMu6" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Mộc</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi1" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Tích</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi2" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Tích</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi3" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Tích</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi4" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Tích</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi5" sParam="Building">
+      <ThingName>Thượng Cổ Tàn Tích</ThingName>
+    </Text>
+    <Text Name="Building_LingDiShuiChi" sParam="Building">
+      <ThingName>Linh Địa Thủy Trì</ThingName>
+    </Text>
+    <Text Name="Building_LianFaTan" sParam="Building">
+      <ThingName>Luyện Pháp Đàn</ThingName>
+    </Text>
+    <Text Name="Building_TaiXuanBingZhu" sParam="Building">
+      <ThingName>Thái Huyền Băng Trụ</ThingName>
+    </Text>
+    <Text Name="Build_KunLunFang" sParam="Building">
+      <ThingName>Côn Lôn Phường</ThingName>
+      <Desc>Môn phái tiêu chí đại môn, khí phái mà trang nghiêm.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_QingTongLong" sParam="Building">
+      <ThingName>Thanh Đồng Long Tượng</ThingName>
+    </Text>
+    <Text Name="Building_QingTongShouXiangLu" sParam="Building">
+      <ThingName>Thanh Đồng Man Thú Hương Lô</ThingName>
+    </Text>
+    <Text Name="Building_QingTongFanQi" sParam="Building">
+      <ThingName>Thanh Đồng Tế Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_YanDiTai" sParam="Building">
+      <ThingName>Diễn Địa Đài</ThingName>
+    </Text>
+    <Text Name="Building_JuXingXiangLu" sParam="Building">
+      <ThingName>Cự Hình Hương Lô</ThingName>
+    </Text>
+    <Text Name="Building_TengLongZhu" sParam="Building">
+      <ThingName>Đằng Long Trụ</ThingName>
+    </Text>
+    <Text Name="Building_HuangLongDengTai" sParam="Building">
+      <ThingName>Hoàng Long Đăng Đài</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_LianHuaDengTai" sParam="Building">
+      <ThingName>Liên Tâm Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_YuHeQingLian1" sParam="Building">
+      <ThingName>Kiếm Tâm Ngọc Liên</ThingName>
+    </Text>
+    <Text Name="Building_YuHeQingLian2" sParam="Building">
+      <ThingName>Kiếm Tâm Ngọc Liên</ThingName>
+    </Text>
+    <Text Name="Building_YuHeQingLian3" sParam="Building">
+      <ThingName>Kiếm Tâm Ngọc Liên</ThingName>
+    </Text>
+    <Text Name="Building_JianYiFuDiao" sParam="Building">
+      <ThingName>Kiếm Ý Phù Điêu</ThingName>
+    </Text>
+    <Text Name="Building_XiaoDanLu1" sParam="Building">
+      <ThingName>Tiểu Đan Lô</ThingName>
+    </Text>
+    <Text Name="Building_XiaoDanLu2" sParam="Building">
+      <ThingName>Tiểu Đan Lô</ThingName>
+    </Text>
+    <Text Name="Building_HuoDing" sParam="Building">
+      <ThingName>Hỏa Đỉnh</ThingName>
+    </Text>
+    <Text Name="Building_ShuiLianTai" sParam="Building">
+      <ThingName>Thiên Thủy Liên Đài</ThingName>
+    </Text>
+    <Text Name="Building_XieXiDeng" sParam="Building">
+      <ThingName>Tà Cốt U Quang</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_KuLouDeng" sParam="Building">
+      <ThingName>U Minh Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Build_BaiManFang" sParam="Building">
+      <ThingName>Bách Man Phường</ThingName>
+      <Desc>Môn phái tiêu chí đại môn, khí phái mà trang nghiêm.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_DiMuJiDeng" sParam="Building">
+      <ThingName>Địa Mẫu Tế Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_DiMuJiQi" sParam="Building">
+      <ThingName>Địa Mẫu Tế Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_DiMuMiXue" sParam="Building">
+      <ThingName>Địa Mẫu Bí Huyệt</ThingName>
+    </Text>
+    <Text Name="Building_QiShaJianZhu" sParam="Building">
+      <ThingName>Thất Sát Kiếm Trụ</ThingName>
+    </Text>
+    <Text Name="Building_XieLongDiaoXiang" sParam="Building">
+      <ThingName>Tà Long Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_XiongKuiDeng" sParam="Building">
+      <ThingName>Hung Khôi Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ShaZhang1" sParam="Building">
+      <ThingName>Sa Trướng</ThingName>
+    </Text>
+    <Text Name="Building_ShaZhang2" sParam="Building">
+      <ThingName>Sa Trướng</ThingName>
+    </Text>
+    <Text Name="Building_QingShaDeng" sParam="Building">
+      <ThingName>Khinh Sa Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_BingFengDiaoSu" sParam="Building">
+      <ThingName>Băng Phượng Điêu Tố</ThingName>
+    </Text>
+    <Text Name="Building_DiMuKuiShou" sParam="Building">
+      <ThingName>Địa Mẫu Khôi Thủ</ThingName>
+    </Text>
+    <Text Name="Building_MoMenJiQi" sParam="Building">
+      <ThingName>Ma Môn Tế Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_MoMenJiQi1" sParam="Building">
+      <ThingName>Ma Môn Tế Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_MoZhuaDiaoSu" sParam="Building">
+      <ThingName>Ma Trảo Điêu Tố</ThingName>
+    </Text>
+    <Text Name="Building_MoWenHuaPing" sParam="Building">
+      <ThingName>Ma Thủ Bình</ThingName>
+    </Text>
+    <Text Name="Building_KuLouHuaPing" sParam="Building">
+      <ThingName>Tà Linh Chi</ThingName>
+    </Text>
+    <Text Name="Building_XiePingFeng" sParam="Building">
+      <ThingName>Tà Ảnh Bình Phong</ThingName>
+    </Text>
+    <Text Name="Building_YaoHuoPen" sParam="Building">
+      <ThingName>Dị Thủ Thú Hình Lô</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChangMingDeng" sParam="Building">
+      <ThingName>Trường Minh Thú Thần Đăng</ThingName>
+      <Desc>Chiếu sáng công trình, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_JuXingShouGu" sParam="Building">
+      <ThingName>Cự Thú Cốt Điêu</ThingName>
+    </Text>
+    <Text Name="Building_LongXingYuanPan" sParam="Building">
+      <ThingName>Bàn Long Tọa</ThingName>
+    </Text>
+    <Text Name="Building_YaoZuDiaoXiang" sParam="Building">
+      <ThingName>Hung Man Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_YaoShouDing" sParam="Building">
+      <ThingName>Yêu Vương Đỉnh</ThingName>
+    </Text>
+    <Text Name="Build_WanYaoMen" sParam="Building">
+      <ThingName>Vạn Yêu Phường</ThingName>
+      <Desc>Môn phái tiêu chí đại môn, khí phái mà trang nghiêm.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_TianSheQi" sParam="Building">
+      <ThingName>Thiên Xà Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_YaoZuXingJia" sParam="Building">
+      <ThingName>Yêu Hình Giá</ThingName>
+    </Text>
+    <Text Name="Building_RPG_YingTianTai" sParam="Building">
+      <ThingName>Ứng Thiên Đài</ThingName>
+      <Desc>Từ dị giới khe hở thần bí khách tới trong miệng thám thính đến kì lạ kiến trúc, có thể trong lòng tướng bên trong câu thông thế giới khác, mười phần huyền diệu.</Desc>
+      <StoryBnts.0.Name>Tiến Nhập</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tiến vào ứng sân thượng dẫn dắt không gian.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_RPG_YingTianTai_Rpg" sParam="Building">
+      <ThingName>Ứng Thiên Đài</ThingName>
+      <Desc>Từ dị giới khe hở thần bí khách tới trong miệng thám thính đến kì lạ kiến trúc, có thể trong lòng tướng bên trong câu thông thế giới khác, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_1" sParam="Building">
+      <ThingName>Đăng Lâu Phường</ThingName>
+      <Desc>Treo đầy đèn lồng môn phường, sẽ tại ban đêm thắp sáng, hết sức xinh đẹp.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_2" sParam="Building">
+      <ThingName>Hoa Đăng: Khánh Dư</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy mỗi năm có thừa chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_3" sParam="Building">
+      <ThingName>Hoa Đăng: Chúc Hà</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy đoàn viên tốt đẹp chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_4" sParam="Building">
+      <ThingName>Hoa Đăng: Bảo Liên</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy đồng tâm cùng nguyện chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_5" sParam="Building">
+      <ThingName>Hoa Đăng: Báo Noãn</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy vạn vật tô sinh chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_6" sParam="Building">
+      <ThingName>Hoa Đăng: Sư Vũ</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy chư tà lui tránh chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_7" sParam="Building">
+      <ThingName>Đăng Lung - Hàm Bao</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_8" sParam="Building">
+      <ThingName>Đăng Lung - Ngạo Tuyết</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_9" sParam="Building">
+      <ThingName>Hoa Đăng: Thượng Trọng Tiêu</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy năm mới từng bước cao thăng chúc phúc.</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_10" sParam="Building">
+      <ThingName>Hoa Đăng: Dược Long Môn</ThingName>
+      <Desc>Tràn ngập xuân ý chiếu sáng kiến trúc, ở nhờ lấy năm mới thoát thai hoán cốt chúc phúc.</Desc>
+    </Text>
+  </List>
+</Texts>

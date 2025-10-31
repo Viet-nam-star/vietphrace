@@ -1,0 +1,20 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Place_WuDang_Taizipo">
+      <DisplayName>Phục Chân Quan</DisplayName>
+      <Desc>Lại tên Thái tử sườn núi, nơi này từng là Chân Vũ đại đế phàm nhân chi thân tu đạo địa phương.</Desc>
+    </Text>
+    <Text Name="Place_WuDang_ZiXiaoGong">
+      <DisplayName>Tử Tiêu Cung</DisplayName>
+      <Desc>Tử Tiêu Cung tọa lạc tại núi Võ Đang chủ phong — Thiên Trụ Phong Đông Bắc triển cờ dưới đỉnh, bối sơn diện thủy, có rất nhiều tu sĩ sinh hoạt tu luyện, chính là Phong Thủy Tuyệt tốt bảo địa.</Desc>
+    </Text>
+    <Text Name="Place_WuDang_NanYanGong">
+      <DisplayName>Nam Nham Cung</DisplayName>
+      <Desc>Xây dựng ở núi Võ Đang nam nham phía trên, một bên liền biển mây vực sâu, địa thế hiểm tuyệt, phong cảnh tú mỹ. Trong đó có trứ danh long đầu hương, mười phần linh nghiệm.</Desc>
+    </Text>
+    <Text Name="Place_WuDang_JinDing">
+      <DisplayName>Kim Đỉnh</DisplayName>
+      <Desc>Đứng ở Thiên Trụ Phong chi đỉnh, chính là Huyền Thiên Chân Vũ đại đế đạo trường, cũng là núi Võ Đang căn bản đạo thống chỗ.</Desc>
+    </Text>
+  </List>
+</Texts>

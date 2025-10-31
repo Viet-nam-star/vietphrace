@@ -1,0 +1,65 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="God_Xiuwei">
+      <DisplayName>Thiên Tâm Quan</DisplayName>
+      <Desc>Tĩnh tọa cũng đem tự thân tích lũy tín ngưỡng chuyển hóa thành tu vi.</Desc>
+    </Text>
+    <Text Name="God_Xiuwei1">
+      <DisplayName>Thần Tâm Quan</DisplayName>
+      <Desc>Tĩnh tọa cũng cực kỳ nhanh chóng đem tự thân tích lũy tín ngưỡng chuyển hóa thành tu vi, nhưng chuyển hóa tỉ suất khá thấp.</Desc>
+    </Text>
+    <Text Name="God_Xiuwei2">
+      <DisplayName>Quy Nhất Quan</DisplayName>
+      <Desc>Tĩnh tọa cũng nhanh chóng đem tự thân tích lũy tín ngưỡng chuyển hóa thành tu vi, nhưng chuyển hóa tỉ suất hơi thấp.</Desc>
+    </Text>
+    <Text Name="God_XinZhai">
+      <DisplayName>Tâm Trai</DisplayName>
+      <Desc>Tiến vào tâm trong phòng, dần dần giảm xuống tâm tình đối tự thân cảm xúc ảnh hưởng, cũng tại hoàn thành sau tiếp tục một đoạn thời gian. Tốn hao bao lâu thời gian tâm trai, tâm trai sau khi thành công liền sẽ tiếp tục bao lâu.</Desc>
+    </Text>
+    <Text Name="God_ResurrectionA">
+      <DisplayName>Hoàn Hồn Thuật</DisplayName>
+      <Desc>Đem một di lưu, tử vong nhân vật phục sinh. Tự thân thu hoạch được 10 Điểm thần tính.</Desc>
+      <TargetDesc>Mời lựa chọn đã tử vong hoặc di lưu nhân vật</TargetDesc>
+    </Text>
+    <Text Name="God_ResurrectionB">
+      <DisplayName>Âm Dương Nghịch Chuyển</DisplayName>
+      <Desc>Đem tràng cảnh bên trong tất cả bên ta di lưu, tử vong nhân vật toàn bộ phục sinh. Tự thân thu hoạch được 100 Điểm thần tính.</Desc>
+    </Text>
+    <Text Name="God_DefuseZhinian">
+      <DisplayName>Địch Tâm</DisplayName>
+      <Desc>Vì nhân vật hóa giải một cái chấp niệm. Cũng thu hoạch được một cái chấp niệm kết tinh.</Desc>
+      <TargetDesc>Mời lựa chọn đã hiển hiện chấp niệm nhân vật</TargetDesc>
+    </Text>
+    <Text Name="God_GodLike">
+      <DisplayName>Thần Hóa</DisplayName>
+      <Desc>Thi pháp làm tự thân thần tính lâm thời đề cao đến cực hạn. Nhưng mỗi lần sử dụng sẽ vĩnh cửu đề cao 1 Điểm thần tính.</Desc>
+    </Text>
+    <Text Name="God_BeliveMe">
+      <DisplayName>Khuyến Hóa</DisplayName>
+      <Desc>Khuyến thiện phe bạn hoặc là trung lập nội môn nhân vật, nếm thử đem chuyển hóa thành hạch tâm tín đồ.</Desc>
+      <TargetDesc>Mời lựa chọn cần khuyến thiện nhân vật</TargetDesc>
+    </Text>
+    <Text Name="God_Jingxin">
+      <DisplayName>Tĩnh Tâm</DisplayName>
+      <Desc>Đối một cái không phải thần tu nhân vật phóng thích, khiến cho cảm xúc phóng đại hệ số giảm xuống 25%, tiếp tục 7 Trời.</Desc>
+      <TargetDesc>Mời lựa chọn một cái không phải thần tu nhân vật phóng thích</TargetDesc>
+    </Text>
+    <Text Name="God_ProductUp1">
+      <DisplayName>Cảm Triệu Thuật</DisplayName>
+      <Desc>Tại 10 Trời bên trong đề cao mình thần linh phụ thân chỗ khu vực cơ sở vật tư sản xuất 100%.</Desc>
+    </Text>
+    <Text Name="God_ProductUp2">
+      <DisplayName>Ứng Nguyện Thuật</DisplayName>
+      <Desc>Tại 4 Trời bên trong đề cao mình thần linh phụ thân chỗ khu vực cơ sở vật tư sản xuất 200%.</Desc>
+    </Text>
+    <Text Name="God_ProductUp3">
+      <DisplayName>Duy Tôn Pháp</DisplayName>
+      <Desc>Tại 1 Trời bên trong đề cao mình thần linh phụ thân chỗ khu vực cơ sở vật tư sản xuất 500%.</Desc>
+    </Text>
+    <Text Name="God_TongLing_Plant">
+      <DisplayName>Thần Ân Tứ Mệnh</DisplayName>
+      <Desc>Hoa thụ có mệnh, cỏ cây vô tình. Muốn cho thực vật thông linh, cần lấy thần đạo người tu hành lấy tự thân 1 Chọn người tính làm dẫn, tiêu hao 9 Mai chấp niệm kết tinh cùng 1 Mai nguyên linh chi phách nếm thử tỉnh lại linh, thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Thực vật tại thông linh bên trong lúc không thể bị lần nữa thông linh. Thi thuật giả thần tính càng cao, thực vật bị thông linh số lần càng nhiều, càng dễ dàng thông linh thành công.</Desc>
+      <TargetDesc>Mời lựa chọn một cái thực vật</TargetDesc>
+    </Text>
+  </List>
+</Texts>

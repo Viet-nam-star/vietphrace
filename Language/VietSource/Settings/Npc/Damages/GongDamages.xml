@@ -1,0 +1,172 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Tower_FuBai">
+      <DisplayName>Suy Diệt Chi Bại Vong</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Bhit1">
+      <DisplayName>Sát Thương</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Bhit2">
+      <DisplayName>Khinh Thương</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Bhit3">
+      <DisplayName>Tiểu Thương Khẩu</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Jin_ThunderDamage">
+      <DisplayName>Lôi Cức</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Jin_SwordLight2">
+      <DisplayName>Kiếm Khí Nhập Thể ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Mu_Failure">
+      <DisplayName>Suy Kiệt</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Mu_Corrosion">
+      <DisplayName>Hủ Bại</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Shui_Frostbite">
+      <DisplayName>Đống Sang</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Shui_ColdPoison">
+      <DisplayName>Hàn Độc</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Huo_VisceralBurn">
+      <DisplayName>Nội Phần</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Huo_BurnOfPain">
+      <DisplayName>Chước Thống</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Tu_Weathering">
+      <DisplayName>Phong Hóa</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_Tu_Petrifaction2">
+      <DisplayName>Cương Hóa ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="FivePoison">
+      <DisplayName>Ngũ Độc Chi Tức</DisplayName>
+    </Text>
+    <Text Name="SwordBallDamage">
+      <DisplayName>Kiếm Khí Liệt Thể</DisplayName>
+    </Text>
+    <Text Name="XueGuLianXing">
+      <DisplayName>Luyện Tâm Chú</DisplayName>
+    </Text>
+    <Text Name="Dan_Soul3_Damage">
+      <DisplayName>Thần Trí Hữu Tổn</DisplayName>
+    </Text>
+    <Text Name="ZaoHuaYuLu_YuanShenJiMie">
+      <DisplayName>Nguyên Thần Tịch Diệt</DisplayName>
+    </Text>
+    <Text Name="SoulOutOfBrain">
+      <DisplayName>Hồn Phách Bất Hợp</DisplayName>
+    </Text>
+    <Text Name="LostSoul">
+      <DisplayName>Tỏa Bế</DisplayName>
+    </Text>
+    <Text Name="Damage_GongXinYin_Damage">
+      <DisplayName>Thần Hồn Trọng Sang</DisplayName>
+    </Text>
+    <Text Name="Damage_TianDaoBenYuan1">
+      <DisplayName>Thần Hồn Thụ Tổn</DisplayName>
+    </Text>
+    <Text Name="Damage_Kidnap_MiHun">
+      <DisplayName>Mê Hồn Thuật</DisplayName>
+    </Text>
+    <Text Name="Damage_TianDaoBenYuan2">
+      <DisplayName>Thần Thức Yên Diệt</DisplayName>
+    </Text>
+    <Text Name="Damage_ZhenFaZhenDang">
+      <DisplayName>Trận Pháp Chấn Đãng</DisplayName>
+    </Text>
+    <Text Name="DiffEnergyInvade">
+      <DisplayName>Dị Chủng Chân Khí</DisplayName>
+    </Text>
+    <Text Name="MeridianRupture">
+      <DisplayName>Đoạn Liệt</DisplayName>
+    </Text>
+    <Text Name="MeridianIncomplete">
+      <DisplayName>Tàn Khuyết</DisplayName>
+    </Text>
+    <Text Name="ElixirFieldShock">
+      <DisplayName>Đan Điền Chấn Đãng</DisplayName>
+    </Text>
+    <Text Name="Damage_Boss_LingBoom">
+      <DisplayName>Chân Khí Bạo Tẩu</DisplayName>
+    </Text>
+    <Text Name="Damage_Sys_SuppressGodCall">
+      <DisplayName>Áp Chế Thiên Kiếp</DisplayName>
+    </Text>
+    <Text Name="JieNanHuangu">
+      <DisplayName>Hoán Cốt Chi Khổ</DisplayName>
+    </Text>
+    <Text Name="LingSpillsInjury_Sp">
+      <DisplayName>Kinh Mạch Trọng Thương</DisplayName>
+    </Text>
+    <Text Name="LingSpillsInjury">
+      <DisplayName>Chân Khí Dật Thương</DisplayName>
+    </Text>
+    <Text Name="SevereInjury">
+      <DisplayName>Nguyên Khí Đại Thương</DisplayName>
+    </Text>
+    <Text Name="Jin_ThunderDamage">
+      <DisplayName>Lôi Cức</DisplayName>
+    </Text>
+    <Text Name="Jin_BoneNail">
+      <DisplayName>Cốt Thứ</DisplayName>
+    </Text>
+    <Text Name="Jin_SwordLight1">
+      <DisplayName>Kiếm Khí Nhập Thể ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Jin_SwordLight2">
+      <DisplayName>Kiếm Khí Nhập Thể ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Mu_VitalityDevour1">
+      <DisplayName>Thực Mệnh Chi Tức ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Mu_VitalityDevour2">
+      <DisplayName>Thực Mệnh Chi Tức ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Mu_Failure">
+      <DisplayName>Suy Kiệt</DisplayName>
+    </Text>
+    <Text Name="Mu_Corrosion">
+      <DisplayName>Hủ Bại</DisplayName>
+    </Text>
+    <Text Name="Mu_Parasitic">
+      <DisplayName>Ký Sinh</DisplayName>
+    </Text>
+    <Text Name="Shui_Frostbite">
+      <DisplayName>Đống Sang</DisplayName>
+    </Text>
+    <Text Name="Shui_ColdBlood">
+      <DisplayName>Hàn Mạch</DisplayName>
+    </Text>
+    <Text Name="Shui_ColdPoison">
+      <DisplayName>Hàn Độc</DisplayName>
+    </Text>
+    <Text Name="Huo_VisceralBurn">
+      <DisplayName>Nội Phần</DisplayName>
+    </Text>
+    <Text Name="Huo_BurnOfPain">
+      <DisplayName>Chước Thống</DisplayName>
+    </Text>
+    <Text Name="Huo_MarrowDry">
+      <DisplayName>Khô Tủy Chi Chứng</DisplayName>
+    </Text>
+    <Text Name="Huo_HeartBurn">
+      <DisplayName>Phần Tâm</DisplayName>
+    </Text>
+    <Text Name="Tu_Weathering">
+      <DisplayName>Phong Hóa</DisplayName>
+    </Text>
+    <Text Name="Tu_Petrifaction1">
+      <DisplayName>Cương Hóa ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Tu_Petrifaction2">
+      <DisplayName>Cương Hóa ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Tu_BrainClose">
+      <DisplayName>Tỏa Thần Chứng</DisplayName>
+    </Text>
+  </List>
+</Texts>

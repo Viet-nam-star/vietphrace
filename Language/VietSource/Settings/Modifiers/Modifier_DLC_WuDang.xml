@@ -1,0 +1,36 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_Magic_XuanWuHeart">
+      <DisplayName>Tĩnh Tâm Nạp Khí</DisplayName>
+      <Desc>Trong vòng ba ngày không cần ăn uống nước, cũng sẽ không mệt nhọc, nhưng di động biến chậm chạp.</Desc>
+    </Text>
+    <Text Name="Modifier_XuanWuShield">
+      <DisplayName>Huyền Giáp Tí Thể</DisplayName>
+      <Desc>Trong thời gian ngắn trên diện rộng đề cao Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Modifier_XuanWuBreak">
+      <DisplayName>Chân Vũ Phá Thể</DisplayName>
+      <Desc>Trong thời gian ngắn diện rộng hạ thấp Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Modifier_JinFish">
+      <DisplayName>Kim Ngao Tinh Hoa</DisplayName>
+      <Desc>Trong thời gian ngắn tăng lên Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou1">
+      <DisplayName>Tâm Cảnh Trừng Triệt</DisplayName>
+      <Desc>Tại mỗi năm một lần long đầu hương tế bái bên trên thành kính cầu phúc, tâm cảnh hơi đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou2">
+      <DisplayName>Canh Thượng Nhất Tằng</DisplayName>
+      <Desc>Tại mỗi năm một lần long đầu hương tế bái bên trên thành kính cầu phúc, đột phá bình cảnh xác suất tăng lên không ít.</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou3">
+      <DisplayName>Phùng Hung Hóa Cát</DisplayName>
+      <Desc>Tại mỗi năm một lần long đầu hương tế bái bên trên thành kính cầu phúc, phòng ngự đạt được hơi tăng lên.</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou5">
+      <DisplayName>Tham Lam Chiết Ma</DisplayName>
+      <Desc>Tại mỗi năm một lần long đầu hương tế bái bên trên tham lam cầu phúc, mặc dù đạt được rất nhiều chúc phúc nhưng thân thể cũng gặp một loại nào đó trong minh minh thần phạt, năm chiều thấp xuống rất nhiều.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,16 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Point_Discipline">
+      <DisplayName>Không Địa</DisplayName>
+    </Text>
+    <Text Name="Point_Secret">
+      <DisplayName>Không Địa</DisplayName>
+    </Text>
+    <Text Name="Point_Sermon">
+      <DisplayName>Không Địa</DisplayName>
+    </Text>
+    <Text Name="Point_Recuit">
+      <DisplayName>Không Địa</DisplayName>
+    </Text>
+  </List>
+</Texts>

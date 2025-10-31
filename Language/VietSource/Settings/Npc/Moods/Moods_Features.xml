@@ -1,0 +1,24 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Optimistic">
+      <DisplayName>Nhạc Quan</DisplayName>
+      <Desc>Sự tình mà, đều ở hướng tốt phương hướng phát triển, không phải sao?</Desc>
+      <StoryDesc>Chính hoàn toàn như trước đây mặt mũi tràn đầy lạc quan</StoryDesc>
+    </Text>
+    <Text Name="Pessimism">
+      <DisplayName>Bi Quan</DisplayName>
+      <Desc>Thế giới này xong đời, chúng ta tại sao muốn kéo dài hơi tàn còn sống.</Desc>
+      <StoryDesc>Chính hoàn toàn như trước đây mặt mũi tràn đầy bi quan</StoryDesc>
+    </Text>
+    <Text Name="Depressed">
+      <DisplayName>Tiêu Trầm</DisplayName>
+      <Desc>Không có ý nghĩa, thật không có ý nghĩa......</Desc>
+      <StoryDesc>Chính hoàn toàn như trước đây một mặt tinh thần sa sút</StoryDesc>
+    </Text>
+    <Text Name="Regret">
+      <DisplayName>Hối Hận</DisplayName>
+      <Desc>Ta thật hối hận...... Lúc ấy không nên làm như vậy. Liền để cho ta quãng đời còn lại đắm chìm trong trong thống khổ, vì thế chuộc tội đi</Desc>
+      <StoryDesc>Chính hoàn toàn như trước đây đắm chìm trong hối hận bên trong</StoryDesc>
+    </Text>
+  </List>
+</Texts>

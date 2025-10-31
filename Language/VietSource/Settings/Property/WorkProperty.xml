@@ -1,0 +1,186 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="TestProperty1">
+      <DisplayName>Trắc Thí Số Cư</DisplayName>
+    </Text>
+    <Text Name="GlobalEfficiency">
+      <DisplayName>Toàn Cục Công Tác Tốc Độ</DisplayName>
+      <Desc>Người tu hành công việc cơ bản tốc độ, ảnh hưởng tất cả công việc.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="SmithingInjuredChance">
+      <DisplayName>Đoán Tạo Thụ Thương Kỷ Suất</DisplayName>
+      <Desc>Tiến hành rèn đúc công việc lúc thụ thương tỉ lệ.</Desc>
+    </Text>
+    <Text Name="MiningInjuredChance">
+      <DisplayName>Thải Quật Thụ Thương Kỷ Suất</DisplayName>
+      <Desc>Tiến hành khai thác công việc lúc thụ thương tỉ lệ.</Desc>
+    </Text>
+    <Text Name="ConstructInjuredChance">
+      <DisplayName>Kiến Tạo Thụ Thương Kỷ Suất</DisplayName>
+      <Desc>Tiến hành kiến trúc công việc lúc thụ thương tỉ lệ.</Desc>
+    </Text>
+    <Text Name="DrugProductSpeed">
+      <DisplayName>Chế Dược Tốc Độ</DisplayName>
+      <Desc>Tiến hành dược vật chế tác lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="TreatSpeed">
+      <DisplayName>Trị Liệu Tốc Độ</DisplayName>
+      <Desc>Tiến hành trị liệu công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="TreatSuccessChance">
+      <DisplayName>Trị Liệu Thành Công Suất</DisplayName>
+      <Desc>Trị liệu thành công xác suất, nếu như thất bại sẽ có khả năng dẫn đến thương thế chuyển biến xấu.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="TreatmentExpectQuality">
+      <DisplayName>Trị Liệu Dự Kỳ Hiệu Quả</DisplayName>
+      <DisplayValue>{0}%/ Giây</DisplayValue>
+      <Desc>Mong muốn trị liệu sau thương thế tốc độ khôi phục, sẽ căn cứ bác sĩ trạng thái tại trong phạm vi nhất định ngẫu nhiên.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="TreatmentRealQualityPercentMin">
+      <DisplayName>Trị Liệu Hiệu Quả Min</DisplayName>
+      <Desc>Tiến hành trị liệu lúc, hiệu quả trị liệu ngẫu nhiên nhỏ nhất giá trị.</Desc>
+    </Text>
+    <Text Name="TreatmentRealQualityPercentMax">
+      <DisplayName>Trị Liệu Hiệu Quả Max</DisplayName>
+      <Desc>Tiến hành trị liệu lúc, hiệu quả trị liệu ngẫu nhiên cực đại nhất.</Desc>
+    </Text>
+    <Text Name="CookingSpeed">
+      <DisplayName>Phanh Nhẫm Tốc Độ</DisplayName>
+      <Desc>Tiến hành nấu nướng công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ButcherSpeed">
+      <DisplayName>Đồ Tể Tốc Độ</DisplayName>
+      <Desc>Tiến hành đồ tể công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ButcherYieldEfficiency">
+      <DisplayName>Đồ Tể Sản Lượng</DisplayName>
+      <Desc>Tiến hành đồ tể lúc, da lông loại thịt sản lượng tỉ suất.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="CookingSuccessChance">
+      <DisplayName>Phanh Nhẫm Thành Công Suất</DisplayName>
+      <Desc>Nấu cơm lúc xác suất thành công, thất bại sẽ sản xuất làm hư đồ ăn.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="StoneWorkSpeed">
+      <DisplayName>Thạch Liêu Gia Công Tốc Độ</DisplayName>
+      <Desc>Rèn luyện cắt chém vật liệu đá lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ConstructionSpeed">
+      <DisplayName>Kiến Trúc Tốc Độ</DisplayName>
+      <Desc>Tiến hành kiến trúc công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ConstructSuccessChance">
+      <DisplayName>Kiến Trúc Thành Công Suất</DisplayName>
+      <Desc>Kiến trúc lúc tỷ lệ thành công, nếu như thất bại thì sẽ dẫn đến thụ thương.</Desc>
+    </Text>
+    <Text Name="PlantWorkSpeed">
+      <DisplayName>Chủng Thực Tốc Độ</DisplayName>
+      <Desc>Tiến hành trồng công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="PlantHarvestSpeed">
+      <DisplayName>Thu Hoạch Tốc Độ</DisplayName>
+      <Desc>Tiến hành thu hoạch công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="PlantHarvestYieldEfficiency">
+      <DisplayName>Thu Hoạch Sản Lượng</DisplayName>
+      <Desc>Thu hoạch cây nông nghiệp lúc, cây nông nghiệp sản lượng tỉ suất.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="MiningSpeed">
+      <DisplayName>Thải Quật Tốc Độ</DisplayName>
+      <Desc>Tiến hành khai thác công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="MiningYieldEfficiency">
+      <DisplayName>Thải Quật Sản Lượng</DisplayName>
+      <Desc>Khai thác khoáng vật lúc sản lượng tỉ suất.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="MadeQualityAddValue">
+      <DisplayName>Chế Tác Phẩm Chất Gia Trị</DisplayName>
+      <Desc>Tiến hành chế tác nhiệm vụ lúc, thành phẩm hoàn thành lúc phẩm chất gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ArtRateValue">
+      <DisplayName>Nghệ Thuật Sản Vật Phẩm Giai Dự Kỳ Trị</DisplayName>
+      <Desc>Tiến hành chế tác nhiệm vụ lúc, thành phẩm hoàn thành lúc phẩm chất gia trị.</Desc>
+    </Text>
+    <Text Name="SmithingSpeed">
+      <DisplayName>Đoán Tạo Tốc Độ</DisplayName>
+      <Desc>Tiến hành rèn đúc công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="HandworkSpeed">
+      <DisplayName>Thủ Công Tốc Độ</DisplayName>
+      <Desc>Tiến hành thủ công chế tác lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="TailoringSpeed">
+      <DisplayName>Phùng Nhân Tốc Độ</DisplayName>
+      <Desc>Tiến hành may công việc lúc công việc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ManufactureExpectQuality">
+      <DisplayName>Sản Vật Dự Kỳ Phẩm Chất</DisplayName>
+      <Desc>Tiến hành chế tác lúc, sản phẩm phẩm chất mong muốn giá trị, thành phẩm trị số sẽ tại mong muốn giá trị trên dưới phạm vi bên trong lưu động.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ManufactureRealQualityPercentMin">
+      <DisplayName>Chế Tác Phẩm Chất Min</DisplayName>
+      <Desc>Tiến hành chế tác lúc, phẩm chất ngẫu nhiên phạm vi nhỏ nhất giá trị.</Desc>
+    </Text>
+    <Text Name="ManufactureRealQualityPercentMax">
+      <DisplayName>Chế Tác Phẩm Chất Max</DisplayName>
+      <Desc>Tiến hành chế tác lúc, phẩm chất ngẫu nhiên phạm vi cực đại nhất.</Desc>
+    </Text>
+    <Text Name="SmithingQualityAddValue">
+      <DisplayName>Đoán Tạo Phẩm Chất Gia Trị</DisplayName>
+      <Desc>Tiến hành rèn đúc lúc, thành phẩm phẩm chất gia trị.</Desc>
+    </Text>
+    <Text Name="HandworkQualityAddValue">
+      <DisplayName>Thủ Công Phẩm Chất Gia Trị</DisplayName>
+      <Desc>Tiến hành chế tạo thủ công lúc, thành phẩm phẩm chất gia trị.</Desc>
+    </Text>
+    <Text Name="TailoringQualityAddValue">
+      <DisplayName>Phùng Chế Phẩm Chất Gia Trị</DisplayName>
+      <Desc>Tiến hành quần áo chế tác lúc, thành phẩm phẩm chất gia trị.</Desc>
+    </Text>
+    <Text Name="CuttingSpeed">
+      <DisplayName>Cát Trừ Tốc Độ</DisplayName>
+      <Desc>Tiến hành đốn củi, nhổ cỏ chờ hành vi lúc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DisasterFightingSpeed">
+      <DisplayName>Cứu Tai Tốc Độ</DisplayName>
+      <Desc>Tiến hành cứu tế hành vi lúc tốc độ.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DisasterFightingSuccessChance">
+      <DisplayName>Cứu Tai Thành Công Suất</DisplayName>
+      <Desc>Tiến hành cứu tế lúc xác suất thành công, nếu như thất bại thì có khả năng thụ đối ứng tổn thương.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="CleanSpeed">
+      <DisplayName>Thanh Khiết Tốc Độ</DisplayName>
+      <Desc>Tiến hành sạch sẽ hành vi lúc tốc độ, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="SocialInclination">
+      <DisplayName>Xã Giao Khuynh Hướng</DisplayName>
+      <Desc>Tiến hành xã giao hành vi khuynh hướng, thụ tâm tình ảnh hưởng.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+  </List>
+</Texts>

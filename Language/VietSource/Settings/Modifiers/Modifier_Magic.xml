@@ -1,0 +1,46 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_SnatchBody">
+      <DisplayName>Âm Thần Đoạt Xá</DisplayName>
+    </Text>
+    <Text Name="Gong_LifeBurning">
+      <DisplayName>Nhiên Thiêu Sinh Mệnh</DisplayName>
+      <Desc>Thời gian ngắn đề cao năng lực, kết thúc lúc lại đối thân thể sinh ra tổn thương.</Desc>
+    </Text>
+    <Text Name="Gong_DevilBlood">
+      <DisplayName>Ma Hóa</DisplayName>
+      <Desc>Câu thông thiên ma, đem thân thể hoàn toàn ma hóa, tố chất thân thể trên phạm vi lớn lên cao, tốc độ tu luyện trên phạm vi lớn lên cao, nhưng từ đây thiên nhân chung vứt bỏ.</Desc>
+    </Text>
+    <Text Name="Gong_DevilBlood_LianHun">
+      <DisplayName>Luyện Hồn</DisplayName>
+      <Desc>Bị tra tấn, linh hồn chịu đựng thống khổ to lớn.</Desc>
+    </Text>
+    <Text Name="Gong_HunTin_Self">
+      <DisplayName>Phân Hồn</DisplayName>
+      <Desc>Bởi vì phân ra một bộ phận Nguyên Thần thi triển hồn thể ký sinh, nhân vật thần trí bị hao tổn. Ngộ tính, tốc độ tu luyện, lĩnh hội thu hoạch tốc độ hơi giảm xuống.</Desc>
+    </Text>
+    <Text Name="Gong_TaHua_Self">
+      <DisplayName>Tha Hóa Cộng Tình</DisplayName>
+      <Desc>Thi triển hắn hóa đại pháp, từ chúng sinh tâm niệm bên trong thu hoạch lĩnh hội cùng tu vi. Nhưng thụ ảnh hưởng này, sẽ giảm xuống tâm tình cùng tâm cảnh cơ sở giá trị.</Desc>
+    </Text>
+    <Text Name="Gong_TaHua_Self1">
+      <DisplayName>Tha Hóa Cộng Tình</DisplayName>
+      <Desc>Thi triển hắn hóa đại pháp, từ chúng sinh tâm niệm bên trong thu hoạch lĩnh hội cùng tu vi. Nhưng thụ ảnh hưởng này, sẽ giảm xuống tâm tình cùng tâm cảnh cơ sở giá trị.</Desc>
+    </Text>
+    <Text Name="Gong_TianMoWu">
+      <DisplayName>Thiên Ma Mê Thần</DisplayName>
+    </Text>
+    <Text Name="Gong_SoulKeYin">
+      <DisplayName>Thần Hồn Khắc Ấn</DisplayName>
+    </Text>
+    <Text Name="Modifier_GongXinYin_Damage">
+      <DisplayName>Tâm Ấn Quyết Phản Phệ</DisplayName>
+    </Text>
+    <Text Name="WuYinKeShenRestore">
+      <DisplayName>Ngũ Ấn Khắc Thần Khôi Phục</DisplayName>
+    </Text>
+    <Text Name="TianMoWuRestore">
+      <DisplayName>Thiên Ma Vũ Khôi Phục</DisplayName>
+    </Text>
+  </List>
+</Texts>

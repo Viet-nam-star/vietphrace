@@ -1,0 +1,32 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="MetalBase" sParam="Item">
+      <Item.FabaoSuffix>Kim,Ấn,Bi,Giác,Khuê,Khuyết,Trấn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_IronRock" sParam="Item">
+      <ThingName>Thiết Khoáng Thạch</ThingName>
+      <Desc>Thường thấy nhất khoáng thạch kim loại. Có được tương đối cao độ cứng, lại dễ dàng gia công.</Desc>
+      <Item.BeMaterial.NamePrefix>Thiết</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_CopperRock" sParam="Item">
+      <ThingName>Hỏa Đồng Khoáng Thạch</ThingName>
+      <Desc>Giàu có hỏa khí mỏ kim loại, tới gần sẽ có nóng rực cảm giác.</Desc>
+      <Item.BeMaterial.NamePrefix>Hỏa Đồng</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SilverRock" sParam="Item">
+      <ThingName>Hàn Ngọc Khoáng Thạch</ThingName>
+      <Desc>Ẩn chứa có hàn khí mỏ kim loại, tính chất cùng loại mỏ bạc, tới gần sẽ cảm thấy hàn khí bức người, hết sức xinh đẹp.</Desc>
+      <Item.BeMaterial.NamePrefix>Hàn Ngọc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_DarksteelRock" sParam="Item">
+      <ThingName>Huyền Thiết Khoáng Thạch</ThingName>
+      <Desc>Hiếm thấy kim loại, màu sắc đen nhánh, cực kỳ nặng nề lại cứng rắn, là khó được thần binh vật liệu.</Desc>
+      <Item.BeMaterial.NamePrefix>Huyền Thiết</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_StarEssence" sParam="Item">
+      <ThingName>Tinh Tủy</ThingName>
+      <Desc>Sao băng tinh hoa, có được đặc thù vật tính, là tu hành giới khó được trân bảo.</Desc>
+      <Item.BeMaterial.NamePrefix>Tinh Tủy</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,60 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Animal2HumanThinkFull">
+      <DisplayName>Mãn Tư Tự</DisplayName>
+      <Desc>Suy nghĩ đã đủ</Desc>
+    </Text>
+    <Text Name="Animal2HumanFeelLing">
+      <DisplayName>Mộng Đổng Đích Linh Trí</DisplayName>
+      <Desc>Đối linh trí có loại ngây thơ cảm giác.</Desc>
+    </Text>
+    <Text Name="AnimalToHuman">
+      <DisplayName>Bán Hóa Hình</DisplayName>
+      <Desc>Ngay tại nửa biến hóa.</Desc>
+    </Text>
+    <Text Name="LingShou_fanshi">
+      <DisplayName>Linh Sủng Phản Phệ</DisplayName>
+      <Desc>Sau một khoảng thời gian đem phản phệ pháp bảo, pháp bảo linh khí cắt giảm một nửa, Hỏa thuộc tính pháp bảo hiệu quả gấp bội, Thổ thuộc tính pháp bảo hiệu quả giảm phân nửa.</Desc>
+    </Text>
+    <Text Name="ToHumanThunderComing">
+      <DisplayName>Hóa Hình Thiên Kiếp</DisplayName>
+      <Desc>Hóa Hình Thiên Kiếp đang nổi lên</Desc>
+    </Text>
+    <Text Name="Modifier_LingChong_Heal">
+      <DisplayName>Bồi Bạn</DisplayName>
+      <Desc>Tại linh sủng đồng hành, thương thế khôi phục nhanh hơn.</Desc>
+    </Text>
+    <Text Name="Modifier_LingChong_Stay">
+      <DisplayName>Bồi Bạn</DisplayName>
+      <Desc>Lúc tu luyện có linh sủng làm bạn, tâm cảnh càng thêm bình ổn.</Desc>
+    </Text>
+    <Text Name="Modifier_GlitterEyes">
+      <DisplayName>Hỏa Nhãn Kim Tình</DisplayName>
+      <Desc>Có được Huyền Phượng Hỏa Nhãn Kim Tinh chi lực, nhưng tại đấu giá trông được phá một chút vật phẩm chân diện mục.</Desc>
+    </Text>
+    <Text Name="Modifier_Shelter">
+      <DisplayName>Tí Thể</DisplayName>
+      <Desc>Trong thời gian ngắn trên diện rộng đề cao Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealPower">
+      <DisplayName>Nguyên Thân Chân Lực ( Lực )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao ngự khí uy lực, bí thể uy lực.</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealRecover">
+      <DisplayName>Nguyên Thân Chân Lực ( Uẩn )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao thân thể sức khôi phục, pháp bảo linh khí hồi phục tốc độ, bí thể thật khí tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealWisdom">
+      <DisplayName>Nguyên Thân Chân Lực ( Trí )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao uy lực pháp thuật, bí thể công kích tỉ lệ chính xác, phòng ngự xác suất thành công, Linh Khí Hộ Thuẫn xuyên thấu suất, pháp bảo trấn áp xác suất.</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealShield">
+      <DisplayName>Nguyên Thân Chân Lực ( Hộ )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao ngự khí uy lực, bí thể uy lực, Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi.</Desc>
+    </Text>
+    <Text Name="Modifier_YG_NormalPower">
+      <DisplayName>Yêu Thân</DisplayName>
+      <Desc>Ở vào yêu thân trạng thái phía dưới, năng lực chiến đấu đạt được tăng cường, tôi thể cũng sẽ càng nhanh. Nhưng ở dã tính bản năng điều khiển, người tu hành ngộ tính, tốc độ học tập, tâm cảnh cùng đại thụ ảnh hưởng.</Desc>
+    </Text>
+  </List>
+</Texts>

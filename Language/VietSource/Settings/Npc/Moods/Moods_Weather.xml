@@ -1,0 +1,149 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Weather_Sunny">
+      <DisplayName>Tình Thiên</DisplayName>
+      <Desc>Nay Thiên Thiên khí rất tốt.</Desc>
+      <StoryDesc>Nguyên nhân chính là sáng sủa thời tiết mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="Weather_Overcast">
+      <DisplayName>Âm Thiên</DisplayName>
+      <Desc>Nay Thiên Thiên sắc âm u.</Desc>
+      <StoryDesc>Nguyên nhân chính là âm trầm thời tiết mà một mặt ngột ngạt</StoryDesc>
+    </Text>
+    <Text Name="Weather_LightRain">
+      <DisplayName>Tiểu Vũ</DisplayName>
+      <Desc>Hạ một cơn mưa nhỏ!</Desc>
+      <StoryDesc>Nguyên nhân chính là mưa nhỏ róc rách mà sắc mặt yên tĩnh</StoryDesc>
+    </Text>
+    <Text Name="Weather_HeavyRain">
+      <DisplayName>Đại Vũ</DisplayName>
+      <Desc>Trời mưa to.</Desc>
+      <StoryDesc>Nguyên nhân chính là mưa to bầu đỗ mà sắc mặt bực bội</StoryDesc>
+    </Text>
+    <Text Name="Weather_LightSnow">
+      <DisplayName>Tiểu Tuyết</DisplayName>
+      <Desc>Hạ một điểm nhỏ tuyết!</Desc>
+      <StoryDesc>Nguyên nhân chính là tiểu Tuyết tung bay mà cảm thấy vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="Weather_HeavySnow">
+      <DisplayName>Đại Tuyết</DisplayName>
+      <Desc>Rơi tuyết lớn.</Desc>
+      <StoryDesc>Nguyên nhân chính là tuyết lớn đầy trời mà cảm thấy vui sướng</StoryDesc>
+    </Text>
+    <Text Name="Weather_DenseFog">
+      <DisplayName>Đại Vụ</DisplayName>
+      <Desc>Hiếm thấy sương mù, đưa tay không thấy được năm ngón.</Desc>
+      <StoryDesc>Chính là bởi vì sương mù tràn ngập mà hơi có vẻ bực bội</StoryDesc>
+    </Text>
+    <Text Name="Weather_SpringAir">
+      <DisplayName>Xuân Thiên Đích Khí Tức</DisplayName>
+      <Desc>Mùa xuân tới, tràn ngập chờ mong.</Desc>
+      <StoryDesc>Nguyên nhân chính là nghĩ đến một năm mới bắt đầu mà tràn ngập nhiệt tình</StoryDesc>
+    </Text>
+    <Text Name="Weather_Melancholy">
+      <DisplayName>Sầu Tự Di Mạn</DisplayName>
+      <Desc>Không biết vì cái gì, gần nhất tất cả mọi người rất ưu sầu, để cho ta cũng sinh lòng hậm hực.</Desc>
+      <StoryDesc>Nguyên nhân chính là tràn ngập vẻ u sầu mà sầu mi khổ kiểm</StoryDesc>
+    </Text>
+    <Text Name="Weather_HarvestAir">
+      <DisplayName>Phong Thu Đích Khí Tức</DisplayName>
+      <Desc>Bội thu mùa, rất vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là chờ mong bội thu mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="Weather_Impetuous">
+      <DisplayName>Phù Táo Chi Phong</DisplayName>
+      <Desc>Gần nhất tâm tư rất táo bạo, rất khó ổn định lại tâm thần.</Desc>
+      <StoryDesc>Nguyên nhân chính là táo bạo tập tục mà mặt mũi tràn đầy không kiên nhẫn</StoryDesc>
+    </Text>
+    <Text Name="Weather_Hail">
+      <DisplayName>Băng Bạc</DisplayName>
+      <Desc>Hạ mưa đá.</Desc>
+      <StoryDesc>Nguyên nhân chính là hạ mưa đá mà mặt rầu rĩ</StoryDesc>
+    </Text>
+    <Text Name="Weather_MouldRains">
+      <DisplayName>Mai Vũ</DisplayName>
+      <Desc>Mưa dầm quý tới.</Desc>
+      <StoryDesc>Nguyên nhân chính là tiếp tục mưa dầm mà tràn ngập bực bội</StoryDesc>
+    </Text>
+    <Text Name="Weather_Drought">
+      <DisplayName>Cán Hạn</DisplayName>
+      <Desc>Khô hạn quý tiến đến.</Desc>
+      <StoryDesc>Nguyên nhân chính là tiếp tục khô hạn mà đầy mặt thần sắc lo lắng</StoryDesc>
+    </Text>
+    <Text Name="Weather_Rainstorm">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <Desc>Hạ mưa to.</Desc>
+      <StoryDesc>Nguyên nhân chính là mưa to như chú mà cảm thấy lo lắng</StoryDesc>
+    </Text>
+    <Text Name="Weather_Fohn">
+      <DisplayName>Phần Phong</DisplayName>
+      <Desc>Một trận gió phơn phá đến.</Desc>
+      <StoryDesc>Nguyên nhân chính là gió phơn đột kích mà vuốt vuốt khô ráo gương mặt</StoryDesc>
+    </Text>
+    <Text Name="Weather_DustStorm">
+      <DisplayName>Trần Bạo</DisplayName>
+      <Desc>Một trận bão cát phát sinh.</Desc>
+      <StoryDesc>Nguyên nhân chính là bão cát tứ ngược mà nhổ ngụm hạt cát</StoryDesc>
+    </Text>
+    <Text Name="Weather_LingRarefiedWave">
+      <DisplayName>Linh Khí Khô Triều</DisplayName>
+      <Desc>Một lần linh khí khô triều đến.</Desc>
+      <StoryDesc>Nguyên nhân chính là linh khí khô triều mà cảm thấy bất an</StoryDesc>
+    </Text>
+    <Text Name="Weather_LingUpWave">
+      <DisplayName>Linh Khí Bạo Phát</DisplayName>
+      <Desc>Một lần linh khí bộc phát đến.</Desc>
+      <StoryDesc>Nguyên nhân chính là linh khí bộc phát mà cảm thấy vui sướng</StoryDesc>
+    </Text>
+    <Text Name="Weather_HeatWave">
+      <DisplayName>Khốc Thử</DisplayName>
+      <Desc>Nóng bức đánh tới, quá nóng......</Desc>
+      <StoryDesc>Nguyên nhân chính là nóng bức đột kích mà cảm thấy nôn nóng</StoryDesc>
+    </Text>
+    <Text Name="Weather_ColdWave">
+      <DisplayName>Lẫm Đông</DisplayName>
+      <Desc>Lẫm đông đã tới, quá lạnh......</Desc>
+      <StoryDesc>Nguyên nhân chính là lẫm đông sắp tới mà cảm thấy bất an</StoryDesc>
+    </Text>
+    <Text Name="Weather_HeatWaveInWinter">
+      <DisplayName>Noãn Lưu</DisplayName>
+      <Desc>Trong trời đông giá rét, một dòng nước ấm đến, rất thư thái......</Desc>
+      <StoryDesc>Ngay tại dòng nước ấm bên trong duỗi lưng một cái</StoryDesc>
+    </Text>
+    <Text Name="Weather_ColdWaveInSummer">
+      <DisplayName>Lương Phong</DisplayName>
+      <Desc>Giữa hè lúc, một cỗ gió lạnh thổi qua, rất thư thái......</Desc>
+      <StoryDesc>Ngay tại gió mát phát xuống ra một tiếng thoải mái dễ chịu thở dài</StoryDesc>
+    </Text>
+    <Text Name="Weather_PermanentNight">
+      <DisplayName>Vĩnh Dạ</DisplayName>
+      <Desc>Vĩnh Dạ giáng lâm.</Desc>
+      <StoryDesc>Nguyên nhân chính là Vĩnh Dạ giáng lâm mà cảm thấy sợ hãi</StoryDesc>
+    </Text>
+    <Text Name="Weather_Miasma">
+      <DisplayName>Chướng Khí</DisplayName>
+      <Desc>Một cỗ chướng khí tại phụ cận lan tràn.</Desc>
+      <StoryDesc>Nguyên nhân chính là chướng khí lan tràn mà bịt lại miệng mũi</StoryDesc>
+    </Text>
+    <Text Name="Weather_LightningStorm">
+      <DisplayName>Lôi Bạo</DisplayName>
+      <Desc>Một trận lôi bạo ngay tại tứ ngược.</Desc>
+      <StoryDesc>Nguyên nhân chính là lôi bạo tứ ngược mà khẩn trương vạn phần</StoryDesc>
+    </Text>
+    <Text Name="Weather_LuShu_SunnyDay">
+      <DisplayName>Kỳ Diệu Đích Ca Thanh</DisplayName>
+      <Desc>Nghe được Linh thú Lộc Thục tiếng kêu, giống như người đang hát dễ nghe ca khúc, thật rất êm tai ~</Desc>
+      <StoryDesc>Đang chìm say mê Linh thú Lộc Thục tiếng kêu bên trong mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="Weather_SpringFestival">
+      <DisplayName>Xuân Tiết Khánh Điển</DisplayName>
+      <Desc>Ngày lễ bầu không khí, khiến người ta say mê.</Desc>
+      <StoryDesc>Đang chìm ngâm ở ngày lễ trong vui sướng</StoryDesc>
+    </Text>
+    <Text Name="Weather_ZuShiBiHu">
+      <DisplayName>Tổ Sư Tí Hộ</DisplayName>
+      <Desc>Tổ sư hạ xuống che chở, môn phái bên trong tiên khí tràn ngập.</Desc>
+      <StoryDesc>Đang chìm ngâm ở tiên giới hạ xuống khí tức bên trong</StoryDesc>
+    </Text>
+  </List>
+</Texts>

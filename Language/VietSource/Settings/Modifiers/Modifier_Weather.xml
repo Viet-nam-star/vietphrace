@@ -1,0 +1,106 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Weather_SunnyDay">
+      <DisplayName>Tình Thiên</DisplayName>
+    </Text>
+    <Text Name="Weather_Overcast">
+      <DisplayName>Âm Thiên</DisplayName>
+    </Text>
+    <Text Name="Weather_LightRain">
+      <DisplayName>Tiểu Vũ</DisplayName>
+    </Text>
+    <Text Name="Weather_HeavyRain">
+      <DisplayName>Đại Vũ</DisplayName>
+    </Text>
+    <Text Name="Weather_LightSnow">
+      <DisplayName>Tiểu Tuyết</DisplayName>
+    </Text>
+    <Text Name="Weather_HeavySnow">
+      <DisplayName>Đại Tuyết</DisplayName>
+    </Text>
+    <Text Name="Weather_DenseFog">
+      <DisplayName>Đại Vụ</DisplayName>
+    </Text>
+    <Text Name="Weather_SpringAir">
+      <DisplayName>Xuân Thiên Khí Tức</DisplayName>
+    </Text>
+    <Text Name="Weather_Melancholy">
+      <DisplayName>Sầu Tự Di Mạn</DisplayName>
+    </Text>
+    <Text Name="Weather_HarvestAir">
+      <DisplayName>Phong Thu Khí Tức</DisplayName>
+    </Text>
+    <Text Name="Weather_Impetuous">
+      <DisplayName>Phù Táo Chi Phong</DisplayName>
+    </Text>
+    <Text Name="Weather_Hail">
+      <DisplayName>Băng Bạc</DisplayName>
+    </Text>
+    <Text Name="Weather_MouldRains">
+      <DisplayName>Mai Vũ</DisplayName>
+    </Text>
+    <Text Name="Weather_Drought">
+      <DisplayName>Cán Hạn</DisplayName>
+    </Text>
+    <Text Name="Weather_Rainstorm">
+      <DisplayName>Bạo Vũ</DisplayName>
+    </Text>
+    <Text Name="Weather_Fohn">
+      <DisplayName>Phần Phong</DisplayName>
+    </Text>
+    <Text Name="Weather_DustStorm">
+      <DisplayName>Trần Bạo</DisplayName>
+    </Text>
+    <Text Name="Weather_LingRarefiedWave">
+      <DisplayName>Linh Khí Khô Triều</DisplayName>
+    </Text>
+    <Text Name="Weather_LingUpWave">
+      <DisplayName>Linh Khí Bạo Phát</DisplayName>
+    </Text>
+    <Text Name="Weather_HeatWave">
+      <DisplayName>Nhiệt Lãng</DisplayName>
+    </Text>
+    <Text Name="Weather_ColdWave">
+      <DisplayName>Hàn Lưu</DisplayName>
+    </Text>
+    <Text Name="Weather_HeatWaveInWinter">
+      <DisplayName>Nhiệt Lãng</DisplayName>
+    </Text>
+    <Text Name="Weather_ColdWaveInSummer">
+      <DisplayName>Hàn Lưu</DisplayName>
+    </Text>
+    <Text Name="Weather_PermanentNight">
+      <DisplayName>Vĩnh Dạ</DisplayName>
+    </Text>
+    <Text Name="Weather_Miasma">
+      <DisplayName>Chướng Khí</DisplayName>
+    </Text>
+    <Text Name="Weather_LightningStorm">
+      <DisplayName>Lôi Bạo</DisplayName>
+    </Text>
+    <Text Name="Weather_LuShu_SunnyDay">
+      <DisplayName>Tình Thiên</DisplayName>
+    </Text>
+    <Text Name="Weather_Fei_HeavyRain">
+      <DisplayName>Đại Vũ</DisplayName>
+    </Text>
+    <Text Name="Weather_SpringFestival">
+      <DisplayName>Xuân Tiết</DisplayName>
+    </Text>
+    <Text Name="Weather_ZuShiBiHu">
+      <DisplayName>Tổ Sư Tí Hộ</DisplayName>
+    </Text>
+    <Text Name="Modifier_Weather_Magic_ZhenShuiJieJie">
+      <DisplayName>Cửu Âm Chân Thủy Giới</DisplayName>
+      <Desc>Tại Cửu Âm chân thủy giới bên trong, tự nhiên sức khôi phục, linh khí tốc độ khôi phục trên diện rộng đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Weather_Magic_BeiDouJianJie">
+      <DisplayName>Bắc Đấu Kiếm Giới</DisplayName>
+      <Desc>Tại Bắc Đẩu kiếm giới bên trong, pháp bảo uy lực lớn bức đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Weather_Magic_ZhenHuoJieJie">
+      <DisplayName>Cửu Dương Thần Hỏa Giới</DisplayName>
+      <Desc>Tại Cửu Dương thần hỏa giới bên trong, thuật pháp uy lực lớn bức đề cao.</Desc>
+    </Text>
+  </List>
+</Texts>

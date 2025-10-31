@@ -1,0 +1,118 @@
+ID	IsHide	LastName	FristName	Desc	Race	SpecialYG	Sex	Age	BodyType	Hair	Beard	ClothesStuff	BodyColor	BackStory1	BackStory2	BackStory3	Feature1	Feature2	Feature3	Experience1	Experience2	Experience3	Experience4	Relation1	Relation2	Relation3
+ID	是否隐藏1 不参与随机但参与创建2 不参与随机也不参与创建	姓	名	轮回者来源	种族	是否为特殊妖族	性别(1男2女)	年龄	身体类型(1正常2壮3胖)	头发ID	胡须ID	衣服主材料	肤色(正常0白1黑2黄3)	背景故事1	背景故事2	背景故事3	附加特性1	附加特性2	附加特性3	经历1	经历2	经历3	经历4	关系1(ID|NAME)	关系2(ID|NAME)	关系3(ID|NAME)
+-1	2			Thân phận di thất mê chi luân hồi người, không có ai biết bất kỳ tin tức gì.( Mô tổ mất đi )			1																			
+1	1	Tử	PhiNgư				1	45	1	10	5		3	200045	200046	200027	LunHui_1	LunHui_2		Experiences6	Experiences11	Experiences13				
+2	0	Chu	CôngTử				1	22	1	9			3	200043	200044	200028	LunHui_4									
+3	0	Từ	VôQuỷ	Cẩn dùng cái này luân hồi giả kỷ niệm 2017 Năm mùa xuân.			1	27	1	8			3	200023	200035		LunHui_5									
+4	0	Dương	Đại	Cẩn dùng cái này luân hồi giả kỷ niệm 2017 Năm mùa xuân.			1	32	2	3			3	200023	200034		LunHui_2	HighMan								
+5	0	Đậu	Đậu				1	27	1	2			3	23	200026											
+6	0	Lỗ	Lỗ				1	26	1	7			3	200025	610											
+7	0	Hắc	Hoàng	Cẩn dùng cái này luân hồi giả kỷ niệm 2017 Năm mùa xuân.			1	45	2	8	2		2	200023	200024		LunHui_2									
+8	0	Tam	Tam				2	18	1	5			1	200036	200037		Enthusiasm	Sensitive	Strong							
+9	0	NhấtTi	BấtCẩu				2	18	2	2			1	200038	200039	200030										
+10	0	Diệp	KhuynhTâm				2	18	1	1			3	200040	200041											
+11	0	Trương	TứHải				1	34	2	8	2		1	200049	200050	200031										
+12	0	HàmNgư	Khải				1	23	1	1			1	200047	200048	200029										
+13	2	Phong	ChiHải				1									200032										
+14	0	Dạ	Miêu				1	29	1	8			1	200051	200052	200033	LunHui_14									
+15	0	Bất	HóaCốt				1	23	1					200053	200054											
+16	0	ThươngThủy	CậtQua				1	99	1	9	3		1	200055	200056											
+17	0	Kim	Ngư				2	18	1	5			1	200061	200062											
+18	0	Kiếm	NhậpTam				1	27	1	10			0	200063	200064					Experiences11						
+19	0	Hạn	Hào				1	27	1	3			3	200065	200066	200067				LunHui_Experiences3						
+20	0	Tuyết	Dực				1	27	1	4			3	200068	200069	200070										
+1000	0	BínhMệnh	NgoạnTamLang	Độc lập trò chơi người chế tác, độc lập trò chơi lớn phim nhà sản xuất			1	40	1					200003	200004											
+1001	0	TiểuLâm	Chính Tuyết	Tiểu Lâm chính tuyết hệ liệt trò chơi nhân vật chính			1	27	1					200001	200002		FacialScar	Optimistic	Careful							
+1002	0	Vương	DiệuNhất	Độc lập trò chơi 《 Mỹ hảo thế giới 》 Người chế tác			2	18	1					200005	200006		Pessimism	Warrior		LunHui_Experiences2						
+1003	0	Vương	LãoCúc	Bản gốc trò chơi video người chế tác			1	28	1	1	-1		0	200117	200118		BanLove	LunHui_36	LunHui_37	LunHui_Experiences4				1004|Spouse		
+1004	0	Miễn	Miễn	Thời thượng, tay sổ sách chủ blog			2	27	1	3			1	200119	200120		BanLove			Experiences29				1003|Spouse		
+1005	0	Cái	TưĐặc	《 Percy á thời gian 》 Nhân vật			1	23	1					200007	200008		LunHui_Kong_1	Artist	LunHui_Kong_2							
+1006	0	A	NhĩLạc	《 Percy á thời gian 》 Nhân vật			1	28	1					200009	200010		LunHui_Kong_3									
+1007	0	Ngải	MễLệ	《 Percy á thời gian 》 Nhân vật			2	20	1					200011	200012		Optimistic									
+1008	0	Ngân	Hà	Trò chơi truyền thông 3DM Chủ biên			1	24	1					200013	200014		HealthOverdraft1	Optimistic	LunHui_Kong_4							
+1009	0	A	Cửu	Độc lập trò chơi vòng nổi danh tuyên truyền giảng giải người			2	19	1					200015	200016		Optimistic	Strong	Affinity							
+1010	0	Nhạc	Dương	《Change》 Chủ yếu nhân vật			2	22	1			Item_PurpleCloth		200017	200018		Strong	Affinity								
+1011	0	NamCung	Yến	《 Hiệp ẩn đi ghi chép: Khốn cảnh nghi ngờ 》 Chủ yếu nhân vật			2	18	1					200019	200020		LunHui_38									
+1012	0	Tả	TiểuKiếm	《 Sống nhờ góc quái chuyện lạ kiện sổ ghi chép 》 Chủ yếu nhân vật			1	25	1					200021	200022		LunHui_Kong_3	LunHui_Kong_10	LunHui_17							
+1013	0	Tiểu	HàMễ	《 Kim Dung quần hiệp truyện 》, 《 Hà lạc quần hiệp truyện 》 Nhân vật chính			1	18	1	4			3	200057	200058					LunHui_Experiences1						
+1014	0	Từ	XươngLong	《 Kim Dung quần hiệp truyện 》, 《 Hà lạc quần hiệp truyện 》 Chờ trò chơi người chế tác			1	50	1	9	1		3	200059	200060											
+1015	0	Lý	ThừaLong	《 Hán gia giang hồ 》 Bên trong ra sân nhân vật			1	28	2	3	1			200071	200072		LunHui_20									
+1016	0	Đồng	ThạchTrung	《 Hán gia giang hồ 》 Bên trong ra sân nhân vật			1	26	2	1				200073	200074		LunHui_21									
+1017	0	Thường	VũPhong	《 Hán gia giang hồ 》 Bên trong ra sân nhân vật			1	24	1	7				200075	200076		LunHui_22									
+1018	0	ThầnUy	QuỷMinh	B Đứng nổi danh quỷ súc UP Chủ			1	30	2	1				200077	200078		HighMan	LunHui_Kong_5								
+1019	0	Ngải	Địch	《Eddy Tử 》 Nhân vật nữ chính			2	17	1	2		Item_PurpleCloth		200079	200080		LowMan	LunHui_24								
+1020	0	ChuDu	LâmSam	《 Thuyền du lịch 》 Developer			1	40	1	8				200081	200082		LunHui_Kong_6									
+1021	0	Nguyên	Bằng	《 Huyễn ảnh mèo 》 Người chế tác			1	16	1	7				200083	200084											
+1022	0	NamQua	TiênSinh	Bí đỏ tiên sinh đại mạo hiểm			1	16	1	6				200085	200086		LowMan	HealthOverdraft1								
+1023	0	Mê	Chi Thanh	Nổi danh Weibo chủ blog, B Đứng UP Chủ			1	30	1	8				200089	200090		LunHui_Kong_7	LunHui_25		LunHui_Experiences5						
+1024	0	Bạc	Thải Sinh	《 Ảnh chi nhận 》, 《 Huyết vũ 》, 《 Diêm Vương không cao hứng 》 Soạn người			1	55	1	10	5			200091	200092		GoodMentality	LunHui_Kong_9		Experiences31						
+1025	0	Cáp	Sĩ Kỳ	《Mr Husky》 Chủ yếu nhân vật			1	20	1	11				200093	200094		LunHui_26									
+1026	0	Ngư	Ngư	B Đứng nổi danh trò chơi dẫn chương trình			1	17	2	3				200095	200096		LunHui_27									
+1027	0	Ái	Lỵ	B Đứng nổi danh trò chơi dẫn chương trình			2	17	1	5				200097	200098		LunHui_28			Experiences8						
+1028	0	Lôi	Điện	VGtime Trò chơi thời gian liên hợp người sáng lập, video chủ biên			1	25	1	9				200099	200100		Reader	LunHui_29								
+1029	0	Đại	Lực	VGtime Trò chơi thời gian nổi danh dẫn chương trình, video biên tập			1	34	3	1				200101	200102		Warrior	LunHui_Kong_3								
+1030	0	Trần	TinhHán	Nổi danh trò chơi người chế tác			1	22	1	1				200103	200104		Strong	Anatman	LunHui_30							
+1032	0	Cẩu	Thúc	Nổi danh ACG Cộng đồng diễn đàn Stage1st Trạm trưởng			1	40	1	3				200107	200108		LunHui_Kong_2	LunHui_31								
+1033	0	Ái	TêY	Nổi danh ACG Cộng đồng diễn đàn Stage1st Nhân cách hóa nhân vật, S1 Nương			2	18	1	1				200109	200110		LunHui_32	LunHui_33	Careful							
+1034	0	CôngTrường	Quân	《 A miêu a cẩu 2》, 《 Cổ kiếm kỳ đàm 》1+2 Chờ trò chơi người chế tác			1	40	1	3				200111	200112		LunHui_34	LunHui_35	LunHui_17	Experiences11						
+1035	0	NgưĐầu	Quân	《DYING:Reborn》 Bên trong Boss Nhân vật			1	18	1	8				200113	200114		DarkPatience	LunHui_2	Cruel							
+1036	0	NữVương	Diêm	Nổi danh trò chơi dẫn chương trình			2	18	1	5				200115	200116		Industrious	Optimistic	Strong							
+1037	0	Mục	Phi	Độc lập trò chơi phòng làm việc hỏa tiễn quyền người sáng lập, 《 Danh hiệu cứng rắn hạch 》 Người chế tác			1	31	1	8				200087	200088		LunHui_Kong_6	Careful	LunHui_Kong_8							
+1038	0	Tôn	Tra	Nổi danh mangaka, họa sĩ			1	30	1	3				200123	200124		Lazy	LunHui_5	LunHui_24							
+1039	0	TiêuDiêu	TánNhân	B Đứng nổi danh UP Chủ			1	29	1	1				200121	200122		LunHui_39			LunHui_Experiences6						
+1040	0	Bán	ChiYên	Nổi danh trò chơi dẫn chương trình			1	16	1	4	-1			200125	200126											
+1041	0	Văn	Chỉ	《 Tam sắc vẽ luyến 》 Chủ yếu nhân vật			2	17	1	5			1	200127	200128		HeartKnot	BeautifulFace1	DeepPotential	Experiences11	Experiences26					
+1042	0	Mặc	TiểuCúc	《 Tam sắc vẽ luyến 》 Chủ yếu nhân vật			2	17	1	2			1	200129	200130											
+1043	0	PhânMễ	ThươngMộc	Hơi nước động lực nhân viên quản lý			1	17	1	7			0	200131	200132		HeartKnot	Craftsman	LunHui_40							
+1044	0	PhiThôn	KhaBắc	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			2	20	1	5			1	200133	200134		BanLove	LunHui_41						1045|Spouse		
+1045	0	Miêu	Phàm	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			1	19	1	3			1	200135	200136		BanLove	LunHui_34						1044|Spouse		
+1046	0	Trư	TiểuThiền	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			2	19	1	3			3	200137	200138		Artist	NoHeavyWork	Deaf							
+1047	0	SưTử	Đầu	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			1	31	3	9	5		3	200139	200140		BanLove	SonOfDestiny	GoodMentality					1048|Spouse		
+1048	0	Cảnh	Tượng	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			2	22	1	5			1	200141	200142		BanLove	SonOfDestiny	Optimistic					1047|Spouse		
+1049	0	Đàn	Thiêu	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			2	150	1	5		Item_WhiteCloth	1	200145	200146		LunHui_Kong_12	LunHui_Kong_2	LunHui_24							
+1050	0	Đâu	Tử	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			1	28	1	9	2		0	200147	200148		Affinity	Artist								
+1051	0	NạpLan	Dạ	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			1	27	1	3	-1		0	200149	200150		Artist	Reader	BeautifulFace1							
+1052	0	Lưu	TrinhHạo	《 Trung Quốc thức gia trưởng 》 Người chế tác			1	18	1	1			0	200151	200152		Optimistic	LunHui_43								
+1053	0	Hồ	TuyếtPhi	Đấu cá dẫn chương trình a Phi			1	27	1				3	200153	200154		LunHui_40	Warrior								
+1054	0	Ngọ Dạ	Mạt Mạt Trà	Đấu cá dẫn chương trình nửa đêm chùi chùi trà			1	18	1				3	200155	200156		LunHui_Kong_6	Careful	LunHui_20	Experiences29						
+1055	0	Bặc	Vân Lực	Đến từ một cái tên là mực thôn thần kỳ thôn xóm			1	30	1	8	-1		3	200157	200158		Optimistic	LunHui_Kong_11								
+1056	0	Dần	Tử	Đấu cá dẫn chương trình dần tử			1	25	1	7	-1		0	200159	200160		LunHui_20	LunHui_4	LunHui_44							
+1057	0	Quỷ	Phụ	Răng nanh dẫn chương trình quỷ cha			1	16	1	3	-1		0	200161	200162		UglyFace2	LunHui_Kong_13		LunHui_Experiences7						
+1058	0	Cổ	Lạc	Trò chơi 《 Bọt biển đông cảnh 》 Người chế tác, tạp chí AVGSprits Người sáng lập			1	18	1	4	-1		0	200163	200164		LunHui_45	LunHui_46		Experiences4						
+1059	0	Sâm	TrungNhân	Phối âm diễn viên			1	18	1	4	-1		0	200165	200166		LunHui_Kong_3	LunHui_47		Experiences4						
+1060	0	Lâm	NhạNgâm	Nàng là ai?			2	18	1	5	-1		0	200167	200168		LunHui_48	LunHui_49								
+1061	0	Thái	CápTử	Đi ngang qua trò chơi dẫn chương trình			1	27	1	10	-1		0	200169	200170		LunHui_35	LunHui_50		Experiences4						
+1062	0	Tôn	ÁLong	Cười cười, đức mây sắc một đài trực tiếp viên, DNF Hắc quang Kiếm Thánh, LOL IG Phân bộ tiền đội dài, hàng năm tốt nhất giải thích			1	30	1	8	-1		0	200171	200172		SonOfDestiny	LunHui_20		LunHui_Experiences8	Experiences3	Experiences29	Experiences9	1063|Friend		
+1063	0	Lý	HạoVũ	Sika, đức mây sắc một đài trực tiếp viên, LOL PE Đội trưởng, copy ninja Tây Tây thẻ			1	25	3	1	-1		0	200173	200174		LunHui_51	LunHui_52	LunHui_53	Experiences4				1062|Friend		
+1064	0	ĐộcCô	Tinh	Y nguyên tiểu Trí			1	18	1	3	-1		0	200175	200176		LunHui_54	Enthusiasm		LunHui_Experiences9						
+1065	0	Lục	PhuNhân	Thần kỳ Lục phu nhân, thần kỳ vận mệnh người thao túng			2	31	1	5	-1	Item_PurpleCloth	0	200177	200178		LunHui_55			LunHui_Experiences10						
+1066	0	Dương	Thụ	Đấu cá dẫn chương trình Dương Thụ			1	18	1	1	-1		0	200179	200180		LunHui_Kong_2	LunHui_56		LunHui_Experiences11	Experiences7					
+1067	0	NặcNgõa	Đường	B Đứng khu trò chơi UP Chủ			1	29	1	3	-1		0	200181	200182		LunHui_58	LunHui_59		Experiences9	Experiences3	Experiences10				
+1068	0	Chiếu	Đát	Nội trắc thân tàn chí kiên phi thăng giải thi đấu người chiến thắng: Biên tập biệt danh.			1	18	1	10	-1		0	200183	200184		LunHui_60	LunHui_61		Experiences14	Experiences29	LunHui_Experiences12				
+1069	0	ThânThân	NhưDã	Baidu Post Bar 《 Không tầm thường tu tiên máy mô phỏng đi 》, may mắn trúng thưởng người!			1	26	2	3	-1		1	200185	200186					Experiences30	LunHui_Experiences13					
+1070	0	Tuấn	Hách	Đấu cá dẫn chương trình tuấn hách, một kiếm lưu tông sư			1	19	1				1	200187	200188		LunHui_Kong_14	LunHui_4	LunHui_62	LunHui_Experiences14						
+1071	0	ĐềLạp	MễTô	Hách môn đệ tử, Thái Thượng Lão Quân tọa hạ đồng tử			1	20	1				1	200189	200190		LunHui_63									
+1072	0	Thiên	TiểuThiến	Hách môn đệ tử, đến ăn tiêu trời công chúa			2	18	1				1	200191	200192		YinBody	BeautifulFace2	DragonBlood							
+1073	0	Lâm	Hoa	Thượng Thanh Đạo Nhân			1	18	1			Item_BlackCloth	0	200193	200194		Enthusiasm			LunHui_Experiences15						
+1074	0	Tiểu	Lâu	Nổi danh dẫn chương trình, nổi danh giải thích.			2	18	1		-1	Item_WhiteCloth	1	200195	200196		LunHui_Kong_15	LunHui_66	LunHui_67							
+1075	0	PhiVũ	TiênCuồng	B Đứng nổi danh UP Chủ, Thái Nhất Ma Môn truyền đạo người			1	28	1	10	3		0	200197	200198		Reader	Optimistic		Experiences4	Experiences29	Experiences14				
+2001	0	Thiểm	Cẩu				1	25	1	8	-1			200143	200144											
+2002	2	XíchTùng	Tử	Thượng cổ liệt tiên, hào trái thánh.			1																			
+2003	2	NinhPhong	Tử	Thượng cổ liệt tiên, hào rồng khiêu chân nhân.			1																			
+2004	2	Tề	SấuMinh	《 Thục Sơn Kiếm Hiệp Truyện 》 Nhân vật, Đông Hải ba tiên một trong.			1																			
+2005	2	Huyền	ChânTử	《 Thục Sơn Kiếm Hiệp Truyện 》 Nhân vật, Đông Hải ba tiên một trong.			1																			
+2006	2	KhổHành	ĐầuĐà	《 Thục Sơn Kiếm Hiệp Truyện 》 Nhân vật, Đông Hải ba tiên một trong.			1																			
+2007	2	Bạch	CốcDật	《 Thục Sơn Kiếm Hiệp Truyện 》 Nhân vật, Tung Sơn Nhị lão một trong.			1																			
+2008	2	Chu	Mai	《 Thục Sơn Kiếm Hiệp Truyện 》 Nhân vật, Tung Sơn Nhị lão một trong.			1																			
+3001	2	Tiểu	Thương	Nổi danh dẫn chương trình, nổi danh giải thích			2	20	1	3				200105	200106											
+5001	2	Chiêm	Nhất				1																			
+5002	2	Chiêm	Nhị				1																			
+5003	2	Chiêm	Tam				1																			
+5004	2	Chiêm	Tứ				1																			
+5005	2	Chiêm	Ngũ				1																			
+5006	2	Chiêm	Lục				1																			
+10000	2	ThầnBí	TuHànhGiả				1	75	2	10	2		3													
+10001	1	Thu	Tư				2	22	1	2			1	7	502	200042	Sys_YuSheTeXing3			Experiences4	Experiences29	Experiences24		10002|Spouse		
+10002	1	TrườngTôn	Sơn				1	22	2	8			3	46	512	200042	Sys_YuSheTeXing1	Industrious						10001|Spouse		
+10003	1	VănNhân	Ngọc				1	17	1	1			0	14	521	200042	Sys_YuSheTeXing2	Feminization								
+10004	1	Tùy	VănYên				2	19	1	5			1	51	552	200042	Sys_YuSheTeXing4	DeepPotential	Artist							

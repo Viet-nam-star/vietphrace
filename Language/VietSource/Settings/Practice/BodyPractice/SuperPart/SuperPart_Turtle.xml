@@ -1,0 +1,13 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Turtle_1">
+      <Prefix>Đạo Hóa Thần về</Prefix>
+      <Suffix>Giáp</Suffix>
+      <Desc>Thượng cổ rùa tộc Yêu Thánh truyền lại chi bí thể, lấy đạo hóa chi lực rèn luyện giáp xác, một khi luyện thành, cơ hồ là vạn pháp khó xâm.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trung lượng tăng lên bí thể cứng cỏi \n Đại lượng tăng lên bí thể phòng ngự xác suất thành công</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản đại lượng tăng lên bí thể cứng cỏi</Levels.1.Desc>
+    </Text>
+  </List>
+</Texts>

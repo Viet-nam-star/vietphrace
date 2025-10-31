@@ -1,0 +1,175 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="LsXuanWu_Carve" sParam="Building">
+      <ThingName>Huyền Vũ Điêu Tượng</ThingName>
+      <Desc>Huyền Vũ pho tượng. Có thể dùng để phục sinh hoặc triệu hoán Huyền Vũ.</Desc>
+    </Text>
+    <Text Name="ZhenWuCarve" sParam="Building">
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+      <ThingName>Chân Vũ Đại Đế Điêu Tượng</ThingName>
+      <Desc>Tế bái Chân Vũ đại đế tượng thần, trên đó thần uy như ngục, thần ân như biển, không thể xâm phạm.</Desc>
+    </Text>
+    <Text Name="TurTleMonu" sParam="Building">
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+      <ThingName>Bí Hý Thác Bi</ThingName>
+      <Desc>Tương truyền tại Viễn Cổ thời đại, Đại Vũ thu phục Bí Hí, đem dùng cho khơi thông đường sông, dẫn lưu hồ nước, bình định lũ lụt, cống hiến đều tại đây trên tấm bia ghi chép</Desc>
+    </Text>
+    <Text Name="IncenseTripod" sParam="Building">
+      <ThingName>Phần Hương Đỉnh</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+      <Desc>Đạo môn dùng để đốt hương ninh thần lô đỉnh.</Desc>
+    </Text>
+    <Text Name="DragonIncense" sParam="Building">
+      <ThingName>Long Đầu Hương</ThingName>
+      <StoryBnts.0.Name>Tế Bái</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử tế bái long đầu hương</StoryBnts.0.Desc>
+      <Desc>Đứng ở núi Võ Đang nam nham cung chi kỳ tích, ở vào vách núi chi bên cạnh, nếu là muốn lên hương, cần tay chân cùng sử dụng, hơi không cẩn thận liền sẽ trượt chân rơi vào vực sâu.</Desc>
+    </Text>
+    <Text Name="RedWallDownLeft" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác ( Đại )</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, mặc dù rất có khí thế, nhưng không thể làm thành gian phòng.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallDownLeft2" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeft" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeft2" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallMidUp" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallMidUp2" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallMidRight" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallMidRight2" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallVertical" sParam="Building">
+      <ThingName>Hồng Tường Trung Đoạn ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallVerticalHalf" sParam="Building">
+      <ThingName>Hồng Tường Mạt Đoan ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallHorizontalHalf" sParam="Building">
+      <ThingName>Hồng Tường Mạt Đoan ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallHorizontal" sParam="Building">
+      <ThingName>Hồng Tường ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallDownLeftTiny" sParam="Building">
+      <ThingName>Hồng Tường Tiểu Chuyển Giác ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeftTiny" sParam="Building">
+      <ThingName>Hồng Tường Tiểu Chuyển Giác ( Đại )</ThingName>
+    </Text>
+    <Text Name="RedWallGate" sParam="Building">
+      <ThingName>Đạo Môn Lâu Phường</ThingName>
+      <Desc>Đạo môn phong cách khí phái lâu phường.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallDrum" sParam="Building">
+      <ThingName>Thái Cực Đạo Cổ</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+      <Desc>Trang trí dùng kiến trúc, căn cứ chế tác vật liệu có thể ảnh hưởng chung quanh cánh đồng thuộc tính ngũ hành.</Desc>
+    </Text>
+    <Text Name="WuDangBigGate" sParam="Building">
+      <ThingName>Vũ Đương Sơn Môn</ThingName>
+      <Desc>Phái Võ Đang tiêu chí đại môn, khí phái mà trang nghiêm.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangScreen" sParam="Building">
+      <ThingName>Huyền Loan Bình Phong</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangFlag" sParam="Building">
+      <ThingName>Vũ Đương Kỳ Xí</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXiangLu" sParam="Building">
+      <ThingName>Long Điêu Hương Lô</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangPuTuan" sParam="Building">
+      <ThingName>Bát Quái Bồ Đoàn</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXianHeDeng" sParam="Building">
+      <ThingName>Linh Hạc Tiên Đăng</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangDivine" sParam="Building">
+      <ThingName>Huyền Thiên Thượng Đế Thánh Bài</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+      <Desc>Núi Võ Đang đặc thù kiến trúc, trên đó có khắc họa Huyền Thiên Thượng Đế thánh hào.</Desc>
+    </Text>
+    <Text Name="WuDangJinDian" sParam="Building">
+      <ThingName>Kim Điện</ThingName>
+      <Desc>Đứng ở phái Võ Đang kim đỉnh phía trên kỳ quan, đến Huyền Thiên Thượng Đế thần uy bảo hộ, trong đó càng ẩn chứa có Võ Đang chí cao chi truyền thừa huyền bí, người hữu duyên đều có thể lĩnh ngộ tu hành.</Desc>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Lĩnh hội ẩn chứa trong đó thiên đạo pháp tắc</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXuanWuDeng" sParam="Building">
+      <ThingName>Huyền Vũ Linh Đăng</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChaShu1" sParam="Building">
+      <ThingName>Vân Đỉnh Trà Thụ</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChaShu2" sParam="Building">
+      <ThingName>Vân Đỉnh Trà Thụ</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong1" sParam="Building">
+      <ThingName>Vũ Đương Tiên Tùng</ThingName>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_WuDangSong2" sParam="Building">
+      <ThingName>Vũ Đương Tiên Tùng</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong3" sParam="Building">
+      <ThingName>Vũ Đương Tiên Tùng</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong4" sParam="Building">
+      <ThingName>Vũ Đương Tiên Tùng</ThingName>
+    </Text>
+    <Text Name="Table_TaiZi" sParam="Building">
+      <StoryBnts.0.Name>Tiếp Xúc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức tiếp xúc vật này</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_BigSwordPillar_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>Tiếp Xúc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức tiếp xúc vật này</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_XiaoDanLu1_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>Tiếp Xúc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức tiếp xúc vật này</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ShiBei_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>Tiếp Xúc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng thần thức tiếp xúc vật này</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,180 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SYS_LOST">
+      <DisplayName>Mô Tổ Đâu Thất</DisplayName>
+      <Desc>Thất lạc chi vật, không có người nhận biết cái này.\n( Mô tổ mất đi )</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences1">
+      <DisplayName>Hà Lạc Đại Hiệp</DisplayName>
+      <Desc>Lần này xuyên qua mặc dù công lực mất hết, nhưng thân là hà lạc đại hiệp tuyệt chiêu lại như cũ không có quên.\n\n\n[size=10] Ban đầu gia tăng bí tịch: [color=#D06508] Dã cầu quyền [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences2">
+      <DisplayName>Mỹ Hảo Thế Giới</DisplayName>
+      <Desc>Một cái hộp kỳ lạ, bên trong bao hàm vô số người đối mỹ hảo khát vọng.\n\n\n[size=10] Ban đầu gia tăng bí bảo: [color=#D06508] Mỹ hảo thế giới [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences3">
+      <DisplayName>Dị Giới Lai Khách</DisplayName>
+      <Desc>Ngươi đến từ dị giới, tùy thân mang theo có một thanh quỷ dị bảo kiếm.\n\n\n[size=10] Ban đầu gia tăng thần binh: [color=#D06508] Đạt kéo băng đi [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences4">
+      <DisplayName>Vị Lai Khoa Kỹ Chi Kiếm</DisplayName>
+      <Desc>Kiếm này chính là tương lai khoa học kỹ thuật chưởng môn tín vật, gặp kiếm này như gặp già cúc!\n\n\n[size=10] Ban đầu gia tăng thần binh: [color=#D06508] Tương lai khoa học kỹ thuật chi kiếm [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences5">
+      <DisplayName>Xuân Hồi Đại Địa</DisplayName>
+      <Desc>Một bản thần kỳ bí tịch, có thể đem linh khí hội tụ đầu, để cho người ta tư duy linh động, đề cao ngộ tính. Thuận tiện......\n\n\n[size=10] Ban đầu gia tăng bí tịch: [color=#D06508] Hồi xuân đại địa [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences6">
+      <DisplayName>Tinh Đồ Thiểm Diệu</DisplayName>
+      <Desc>Bị phong ấn một đoạn ký ức, ghi chép tán nhân tại cái nào đó thời không gả nữ nhi trân quý hồi ức ~\n\n\n[size=10] Ban đầu gia tăng bảo vật: [color=#D06508] Phong ấn ký ức: Tinh đồ lấp lánh [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences7">
+      <DisplayName>Thâu Thiên Hoán Nhật</DisplayName>
+      <Desc>Người này trời sinh có thâu thiên hoán nhật chi mệnh cách, tự có ký ức lên, trong đầu liền có một môn quỷ quyệt công pháp.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508] Thâu thiên quyết [/color]\n Nhu cầu thuộc tính: Căn cốt cực cao.[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences8">
+      <DisplayName>Hắc Quang Kiếm Thánh</DisplayName>
+      <Desc>Người này là ngày xưa vang danh thiên hạ Kiếm Thánh chuyển thế, ngày xưa từng tuyệt cảnh phản sát Cao Ly độc vương, Hoa Hạ giương oai, nhất chiến thành danh.\n\n\n[size=10] Ban đầu gia tăng thần binh: [color=#D06508] Song long ma ảnh kiếm [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences9">
+      <DisplayName>Bạo Phát Chi Lực</DisplayName>
+      <Desc>Người này có độc môn tuyệt kỹ lực bộc phát, có thể tại thời khắc mấu chốt tiêu hao sinh mệnh bộc phát ra siêu cường sức chiến đấu.\n\n\n[size=10] Ban đầu gia tăng bí tịch: [color=#D06508] Lực bộc phát [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences10">
+      <DisplayName>Thần Kỳ Phù Chú</DisplayName>
+      <Desc>Người này tùy thân mang theo có một cái thần kỳ phù chú hộp, trong đó chứa lấy ba tấm thần bí phù chú.\n\n\n[size=10] Ban đầu gia tăng bảo vật: [color=#D06508] Thần kỳ phù chú hộp [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences11">
+      <DisplayName>Thiên Tứ Thần Phù</DisplayName>
+      <Desc>Người này tùy thân mang theo có một cái thần phù hộp, trong đó chứa lấy một trương tuyệt phẩm phù chú.\n\n\n[size=10] Ban đầu gia tăng bảo vật: [color=#D06508] Thần phù hộp [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences12">
+      <DisplayName>Côn Lôn Tiên Pháp</DisplayName>
+      <Desc>Người này cả đời tìm tiên phảng phất đạo, rốt cục tại Côn Luân Sơn tìm tới một bản cổ đại tiên nhân bí tịch.\n\n\n[size=10] Ban đầu gia tăng bí tịch: [color=#D06508] Côn Luân tiên pháp [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences13">
+      <DisplayName>Kỳ Nguyện Hóa Thân</DisplayName>
+      <Desc>Người này kia là chúng sinh cầu nguyện chi lực hóa thân, trời sinh có thần dị.\n\n\n[size=10] Ban đầu gia tăng bí tịch: [color=#D06508] Thân thân phù [/color].\n Ban đầu gia tăng bảo vật: [color=#D06508] Cầu nguyện chi tâm [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences14">
+      <DisplayName>Kiếm Tiên Chuyển Thế</DisplayName>
+      <Desc>Người này kiếp trước chính là tiếng tăm lừng lẫy Kiếm Tiên, bản mệnh pháp bảo thuận theo chuyển thế, mặc dù thần uy mất hết, nhưng y nguyên giữ lại phi phàm bản chất.\n\n\n[size=10] Ban đầu gia tăng bảo vật: [color=#D06508] Phương đông hách thần châm [/color].[/size]</Desc>
+    </Text>
+    <Text Name="LunHui_Experiences15">
+      <DisplayName>Đa Bảo Truyện Thừa</DisplayName>
+      <Desc>Ngươi là thượng thanh truyền nhân, sau khi thành niên ký ức thức tỉnh, tự nhiên thu hoạch được 《 Mình dần chín xông Đa Bảo chân giải 》 Truyền thừa.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Mình dần chín xông Đa Bảo chân giải 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1">
+      <DisplayName>Thái Hòa Phong Đệ Tử</DisplayName>
+      <Desc>Ngươi từ nhập môn lên liền muốn trở thành Thái Nhất Môn Thái Hòa phong đệ tử, trải qua không ngừng cố gắng, rốt cục thành công, lấy được truyền Thái Nhất Môn Ngũ Hành chân pháp một trong 《 Thái hòa mười sáu động thiên 》.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Thái hòa mười sáu động thiên 》[/color]\n Nhu cầu thuộc tính: Căn cốt cao, mị lực bên trong, ngộ tính bên trong.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences2">
+      <DisplayName>Bắc Đấu Phong Đệ Tử</DisplayName>
+      <Desc>Ngươi từ nhập môn lên liền muốn trở thành Thái Nhất Môn Bắc Đẩu phong đệ tử, trải qua không ngừng cố gắng, rốt cục thành công, lấy được truyền Thái Nhất Môn Ngũ Hành chân pháp một trong 《 Bắc Đẩu động tâm kiếp pháp 》.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Bắc Đẩu động tâm kiếp pháp 》[/color]\n Nhu cầu thuộc tính: Thần thức cao, căn cốt bên trong, ngộ tính bên trong.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences3">
+      <DisplayName>Luân Hồi Phong Đệ Tử</DisplayName>
+      <Desc>Ngươi từ nhập môn lên liền muốn trở thành Thái Nhất Môn Luân Hồi Phong đệ tử, trải qua không ngừng cố gắng, rốt cục thành công, lấy được truyền Thái Nhất Môn Ngũ Hành chân pháp một trong 《 Trường sinh Lục Đạo Luân Hồi trải qua 》.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Trường sinh Lục Đạo Luân Hồi trải qua 》[/color]\n Nhu cầu thuộc tính: Căn cốt bên trong, thần thức cao, ngộ tính cao.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences4">
+      <DisplayName>Tam Dương Phong Đệ Tử</DisplayName>
+      <Desc>Ngươi từ nhập môn lên liền muốn trở thành Thái Nhất Môn tam dương phong đệ tử, trải qua không ngừng cố gắng, rốt cục thành công, lấy được truyền Thái Nhất Môn Ngũ Hành chân pháp một trong 《 Tam dương tam muội Bính Đinh luyện lửa quyết 》.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Tam dương tam muội Bính Đinh luyện lửa quyết 》[/color]\n Nhu cầu thuộc tính: Trong thần thức, căn cốt bên trong, mị lực bên trong, ngộ tính bên trong, cơ duyên bên trong.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences5">
+      <DisplayName>Quỳ Hoa Phong Đệ Tử</DisplayName>
+      <Desc>Ngươi từ nhập môn lên liền muốn trở thành Thái Nhất Môn Quỳ Hoa phong đệ tử, trải qua không ngừng cố gắng, rốt cục thành công, lấy được truyền Thái Nhất Môn Ngũ Hành chân pháp một trong 《 Quỳ Hoa luyện thần đại pháp 》.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Quỳ Hoa luyện thần đại pháp 》[/color]\n Nhu cầu thuộc tính: Thần thức cao, mị lực cao, ngộ tính cao.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences6">
+      <DisplayName>Tùy Ngộ Nhi An</DisplayName>
+      <Desc>Ngươi từ nhập môn lên cũng chỉ muốn đánh tốt tu hành cơ sở, đối đi Thái Nhất Môn ngũ phong bên trong cái nào phong tu luyện cũng không có rất mạnh mục đích tâm, gặp sao yên vậy nghe theo sự an bài của vận mệnh liền tốt.\n\n\n[size=10][color=#D06508] Năm chiều [/color] Tăng lên.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1G1_1">
+      <DisplayName>Cửu Chuyển Truyện Thừa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn trước đó liền cơ duyên xảo hợp từng chiếm được 《 Cửu chuyển Kim Đan trực chỉ 》 Truyền thừa, bởi vậy ngươi những năm này lo lắng hãi hùng, không dám gây nên bất luận người nào chú ý.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Cửu chuyển Kim Đan trực chỉ 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1G1_2">
+      <DisplayName>Đa Bảo Truyện Thừa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn trước đó liền cơ duyên xảo hợp từng chiếm được 《 Mình dần chín xông Đa Bảo chân giải 》 Truyền thừa, bởi vậy ngươi những năm này lo lắng hãi hùng, không dám gây nên bất luận người nào chú ý.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Mình dần chín xông Đa Bảo chân giải 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1G1_3">
+      <DisplayName>Thất Sát Truyện Thừa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn trước đó liền cơ duyên xảo hợp từng chiếm được 《 Thất Sát Kiếm quyết 》 Truyền thừa, bởi vậy ngươi những năm này lo lắng hãi hùng, không dám gây nên bất luận người nào chú ý.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Thất Sát Kiếm quyết 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1G1_4">
+      <DisplayName>Thâu Thiên Truyện Thừa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn trước đó liền cơ duyên xảo hợp từng chiếm được 《 Thâu thiên quyết 》 Truyền thừa, bởi vậy ngươi những năm này lo lắng hãi hùng, không dám gây nên bất luận người nào chú ý.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Thâu thiên quyết 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences1G1_5">
+      <DisplayName>Thái Thượng Truyện Thừa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn trước đó liền cơ duyên xảo hợp từng chiếm được 《 Thái thượng vong tình đạo 》 Truyền thừa, bởi vậy ngươi những năm này lo lắng hãi hùng, không dám gây nên bất luận người nào chú ý.\n\n\n[size=10] Giải tỏa công pháp: [color=#D06508]《 Thái thượng vong tình đạo 》[/color]\n Công pháp này bắt đầu gian nan, không đề nghị ban đầu lựa chọn.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences23">
+      <DisplayName>Thưởng Cứu Pháp Bảo</DisplayName>
+      <Desc>Tại diệt môn chi dạ, khí lư cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy món trân quý pháp bảo mang đi.\n\n\n[size=10] Ban đầu vật tư tăng thêm [color=#D06508] Cao giai pháp bảo [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences24">
+      <DisplayName>Thưởng Cứu Đan Dược</DisplayName>
+      <Desc>Tại diệt môn chi dạ, thuốc lư cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy bình trân quý đan dược mang đi.\n\n\n[size=10] Ban đầu vật tư tăng thêm [color=#D06508] Cao giai đan dược [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences25">
+      <DisplayName>Thưởng Cứu Bí Tịch</DisplayName>
+      <Desc>Tại diệt môn chi dạ, Tàng Kinh Lâu cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy sách trân quý bí tịch mang đi.\n\n\n[size=10] Ban đầu vật tư tăng thêm [color=#D06508] Cao giai bí tịch [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences26">
+      <DisplayName>Thưởng Cứu Phù Lục</DisplayName>
+      <Desc>Tại diệt môn chi dạ, mây lục phòng cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy trương trân quý phù lục mang đi.\n\n\n[size=10] Ban đầu vật tư tăng thêm [color=#D06508] Cao giai phù lục [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences31">
+      <DisplayName>Cô Tích Chi Nhân</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn sau, hoàn toàn không nguyện ý tốn thời gian xã giao, chỉ là chuyên tâm tu hành. Tại diệt môn chi dạ, cũng không người nào nguyện ý đi theo ngươi, chỉ có ngươi một người đào thoát.\n\n\n[size=10] Ban đầu [color=#D06508] Đệ tử cột vị [/color] Giảm bớt 2![/size]</Desc>
+    </Text>
+    <Text Name="Experiences27">
+      <DisplayName>Bất Thiện Giao Tế</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn sau, biết rõ đánh tốt cơ sở mới là hết thảy, cũng không có tận lực kết giao người khác. Tại diệt môn chi dạ, chỉ có một hảo hữu cùng ngươi cùng một chỗ đào thoát.\n\n\n[size=10] Ban đầu [color=#D06508] Đệ tử cột vị [/color] Giảm bớt 1![/size]</Desc>
+    </Text>
+    <Text Name="Experiences29">
+      <DisplayName>Hảo Hữu Chúng Đa</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn sau, kết giao rất nhiều cùng chung chí hướng đạo hữu. Diệt môn chi dạ, bọn hắn cùng ngươi cùng một chỗ chạy ra môn phái.\n\n\n[size=10] Ban đầu [color=#D06508] Đệ tử cột vị [/color] Gia tăng 1![/size]</Desc>
+    </Text>
+    <Text Name="Experiences30">
+      <DisplayName>Ngoại Môn Lĩnh Tụ</DisplayName>
+      <Desc>Ngươi tiến vào Thái Nhất Môn sau, hoa rất nhiều thời gian dùng để đoàn kết đồng môn, tại cùng thời kỳ trong ngoại môn đệ tử thu hoạch to lớn danh vọng. Diệt môn chi dạ, bọn hắn cùng ngươi cùng một chỗ chạy ra môn phái.\n\n\n[size=10] Ban đầu [color=#D06508] Đệ tử cột vị [/color] Gia tăng 2![/size]</Desc>
+    </Text>
+    <Text Name="Experiences7">
+      <DisplayName>Hưởng Thụ Sinh Hoạt</DisplayName>
+      <Desc>Ngươi vẫn cho rằng tu tiên chính là vì hưởng thụ sinh hoạt, bởi vậy khi tiến vào Thái Nhất Môn sau, ngươi thường thường lợi dụng Tiên gia đệ tử thân phận xuống núi tiêu dao hưởng lạc.\n\n\n[size=10][color=#D06508] Mị lực [/color] Tăng lên.\n[color=#D06508] Xử thế [/color] Kỹ năng tăng lên.\n Ban đầu trang bị tăng thêm [color=#D06508] Quần áo trang sức [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences8">
+      <DisplayName>Trữ Bị Lương</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, tại một lần lịch luyện bên trong bị trận pháp vây lại một tháng. Bị đói tra tấn qua đi, ngươi liền có tùy thân mang theo đầy đủ lương khô thói quen.\n\n\n[size=10][color=#D06508] Căn cốt [/color] Tăng lên.\n Ban đầu [color=#D06508] Ẩm thực loại vật tư [/color] Tăng lên trên diện rộng.\n Ban đầu vật tư tăng thêm [color=#D06508] Tích Cốc đan [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences9">
+      <DisplayName>Kiến Thiết Đệ Tử</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, phụ trách ngoại môn kiến thiết công việc. Tùy thân mang theo các loại vật tư, bôn ba tại môn phái bên trong là ngươi mỗi ngày công việc trạng thái bình thường.\n\n\n[size=10][color=#D06508] Thần thức [/color] Tăng lên.\n Ban đầu [color=#D06508] Kiến thiết loại vật tư [/color] Tăng lên trên diện rộng.\n Ban đầu vật tư tăng thêm bộ phận [color=#D06508] Hi hữu vật liệu [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences10">
+      <DisplayName>Tàng Kinh Các Đệ Tử</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, phụ trách trông coi Tàng Kinh Các. Gần nước ban công phía dưới, cũng là sao chép ghi chép một chút nhập môn bí tịch tham khảo.\n\n\n[size=10][color=#D06508] Ngộ tính [/color] Tăng lên.\n Ban đầu vật tư tăng thêm [color=#D06508] Bí tịch: 《 Thái bình phù lục muốn sách 》《 Chân Đan yếu lược 》[/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences11">
+      <DisplayName>Thần Kiếm Trạch Chủ</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, tại một lần xuống núi lịch lãm bên trong thu hoạch được một thanh danh kiếm. Ngươi đối với nó yêu thích không buông tay, thời khắc đeo trên người, hi vọng tương lai có thể đem kiếm này luyện vì pháp bảo. Vì thế, ngươi thường thường Hướng sư huynh các trưởng bối thỉnh giáo ngự khí chi pháp quyết khiếu.\n\n\n[size=10][color=#D06508] Ngự vật [/color] Kỹ năng tăng lên.\n Ban đầu vật tư tăng thêm [color=#D06508] Thần binh - Kiếm [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences12">
+      <DisplayName>Linh Quang Thối Thần</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, tại một lần mượn đọc Tàng Kinh Các thuật pháp tàng thư lúc, trong sách đột nhiên bắn ra một đạo linh quang tiến vào thức hải ngươi. Từ đó về sau, ngươi liền biểu hiện ra thuật pháp phương diện tuyệt hảo thiên phú.\n\n\n[size=10][color=#D06508] Thuật pháp [/color] Kỹ năng tăng lên.\n Ban đầu [color=#D06508] Thuật pháp uy lực [/color] Gia tăng.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences13">
+      <DisplayName>Kim Cương Chi Thể</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, tại một lần lịch luyện bên trong lầm phục dị quả. Trải qua sư trưởng kiểm trắc, phát hiện này quả cải thiện ngươi khí mạch, có thể khiến cho ngươi hộ thể linh khí tăng gấp bội.\n\n\n[size=10][color=#D06508] Hộ thể [/color] Kỹ năng tăng lên.\n Ban đầu [color=#D06508] Linh Khí Hộ Thuẫn cường độ [/color] Gia tăng.[/size]</Desc>
+    </Text>
+    <Text Name="Experiences14">
+      <DisplayName>Dược Lư Đồng Tử</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, bị phân đến thuốc lư đang trực. Ngươi tùy thân mang theo các loại linh dược, để tùy thời vì luyện đan sư huynh trưởng bối đưa.\n\n\n[size=10][color=#D06508] Trung y [/color] Kỹ năng tăng lên.\n[color=#D06508] Đan khí [/color] Kỹ năng tăng lên.\n Ban đầu [color=#D06508] Dược liệu loại vật tư [/color] Tăng lên trên diện rộng.\n Ban đầu vật tư tăng thêm [color=#D06508] Hi hữu linh dược [/color].[/size]</Desc>
+    </Text>
+    <Text Name="Experiences15">
+      <DisplayName>Khí Lư Đồng Tử</DisplayName>
+      <Desc>Ngươi gia nhập Thái Nhất Môn sau, bị phân khí lư đang trực. Ngươi tùy thân mang theo các loại vật tư, để tùy thời vì luyện khí sư huynh trưởng bối đưa.\n\n\n[size=10][color=#D06508] Thợ khéo [/color] Kỹ năng tăng lên.\n[color=#D06508] Đan khí [/color] Kỹ năng tăng lên.\n Ban đầu [color=#D06508] Vật liệu loại vật tư [/color] Tăng lên trên diện rộng.\n Ban đầu vật tư tăng thêm [color=#D06508] Hi hữu vật liệu [/color].[/size]</Desc>
+    </Text>
+  </List>
+</Texts>

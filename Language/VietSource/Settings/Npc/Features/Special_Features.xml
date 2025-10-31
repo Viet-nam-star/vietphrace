@@ -1,0 +1,433 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SonOfDestiny">
+      <DisplayName>Mệnh Vận Chi Tử</DisplayName>
+      <Desc>Người này chung thiên địa khí vận mà sinh, là chính cống đứa con của số phận.</Desc>
+    </Text>
+    <Text Name="YinBody">
+      <DisplayName>Thuần Âm Chi Thể</DisplayName>
+      <Desc>Người này thể chất thuần âm, tuổi thọ rất ngắn. Nhưng lại vô cùng có mị lực, lại có được cực giai tu hành thiên phú.</Desc>
+    </Text>
+    <Text Name="YangBody">
+      <DisplayName>Thuần Dương Chi Thể</DisplayName>
+      <Desc>Người này thể chất Thuần Dương, tuổi thọ kéo dài, trời sinh hiếu chiến lại rất có mị lực. Nhưng là hắn lại rất khó khống chế tâm cảnh của mình.</Desc>
+    </Text>
+    <Text Name="Cleanliness">
+      <DisplayName>Khiết Phích</DisplayName>
+      <Desc>Người này có bệnh thích sạch sẽ.</Desc>
+    </Text>
+    <Text Name="Slovenly">
+      <DisplayName>Lạp Tháp</DisplayName>
+      <Desc>Người này mười phần lôi thôi.</Desc>
+    </Text>
+    <Text Name="DragonBlood">
+      <DisplayName>Long Huyết Giả</DisplayName>
+      <Desc>Thử nhân thân thể người này bên trong có mỏng manh long chi huyết mạch, cái này khiến [IT] So với hắn người nhạy cảm lại cường tráng. Nhưng cái này truyền thừa từ tiên tổ dã tính cũng làm cho [IT] Càng khó khống chế tâm tình của mình.</Desc>
+    </Text>
+    <Text Name="DemonBlood">
+      <DisplayName>Ma Huyết Giả</DisplayName>
+      <Desc>Thử nhân thân thể người này bên trong có mỏng manh ma tộc huyết mạch, cái này khiến [IT] Đối nội trạng thái không khí cảm giác. Nhưng cũng làm cho [IT] Tâm cảnh dễ thụ ba động.</Desc>
+    </Text>
+    <Text Name="Realization">
+      <DisplayName>Giác Ngộ</DisplayName>
+      <Desc>Mặc dù người này không thể nhận ra cảm giác mình là luân hồi giả sự thật, nhưng [IT] Y nguyên có một loại bẩm sinh giác ngộ, cái này khiến hắn tốt hơn chuyên chú dưới mắt sinh hoạt.</Desc>
+    </Text>
+    <Text Name="Retarded">
+      <DisplayName>Trí Chướng</DisplayName>
+      <Desc>Thiểu năng đặc tính nhãn hiệu</Desc>
+    </Text>
+    <Text Name="LunHui_1">
+      <DisplayName>Minh Sát Thu Hào</DisplayName>
+      <Desc>Người này sáng mắt như điện, nhìn rõ mọi việc.</Desc>
+    </Text>
+    <Text Name="LunHui_2">
+      <DisplayName>Linh Tính</DisplayName>
+      <Desc>Người này rất sâu xa linh tính, có được hơn người ngộ tính.</Desc>
+    </Text>
+    <Text Name="LunHui_3">
+      <DisplayName>Hung Hữu Đại Chí</DisplayName>
+      <Desc>Người này nhất tâm hướng đạo, so sánh những người khác càng có khả năng chịu được tu hành nỗi khổ.</Desc>
+    </Text>
+    <Text Name="LunHui_4">
+      <DisplayName>Bất Miên Giả</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, tinh lực dồi dào, thức đêm không đáng kể.</Desc>
+    </Text>
+    <Text Name="LunHui_5">
+      <DisplayName>Quy Tốc</DisplayName>
+      <Desc>Người này đi rất chậm, thật rất chậm.</Desc>
+    </Text>
+    <Text Name="LunHui_6">
+      <DisplayName>Xuyên Việt Chi Nhân</DisplayName>
+      <Desc>Xuyên qua quá trình để người này có được dài dằng dặc tuổi thọ cùng không sợ nóng lạnh thể chất đặc thù.</Desc>
+    </Text>
+    <Text Name="LunHui_7">
+      <DisplayName>Phượng Hoàng Huyết Mạch</DisplayName>
+      <Desc>Người này tuân theo Phượng Hoàng huyết mạch xuất sinh, chỉ là tại tu luyện chi pháp sớm đã đoạn tuyệt xã hội hiện đại không có tác dụng gì.</Desc>
+    </Text>
+    <Text Name="LunHui_8">
+      <DisplayName>Hiện Đại Nhân</DisplayName>
+      <Desc>Đến từ hiện đại tri thức cùng tư duy mặc dù để [IT] Ở cái thế giới này vô cùng loá mắt, cũng làm cho [IT] Không cách nào đảm nhiệm cổ đại rất nhiều công việc. Đồng thời đến từ hiện đại ánh mắt cũng làm cho [IT] Không có khả năng yêu thế giới này bất luận kẻ nào.</Desc>
+    </Text>
+    <Text Name="LunHui_9">
+      <DisplayName>Thiên Sinh Công Đức</DisplayName>
+      <Desc>Người này xuất sinh liền mang theo đại công đức, trời xanh đối phá lệ tha thứ.</Desc>
+    </Text>
+    <Text Name="LunHui_10">
+      <DisplayName>Hiện Đại Nhân</DisplayName>
+      <Desc>Đến từ hiện đại tri thức cùng tư duy để [IT] Có được siêu nhân tri thức, nhưng đối phong kiến mê tín mãnh liệt mâu thuẫn làm [IT] Con đường tu hành gấp đôi gian nan.</Desc>
+    </Text>
+    <Text Name="LunHui_11">
+      <DisplayName>Hiện Đại Nhân</DisplayName>
+      <Desc>Hiện đại sinh hoạt để hắn quen thuộc che giấu mình tồn tại, tồn tại cảm cực thấp [IT] Thậm chí bị giới này thiên đạo xem nhẹ, trời sinh đạo hạnh ít. Quen thuộc hiện đại sinh hoạt [IT] Không cách nào đảm nhiệm rất nhiều cổ đại công việc, [IT] Một lòng muốn thông qua phi thăng trở về thế giới của mình, không muốn tại giới này lưu tình.</Desc>
+    </Text>
+    <Text Name="LunHui_12">
+      <DisplayName>Nhân Định Thắng Thiên</DisplayName>
+      <Desc>Người này lấy bốn mươi năm như một ngày khổ luyện đền bù trời thiếu chi thể, vì tu hành đánh xuống cơ sở vững chắc. Những kinh nghiệm này cũng làm cho hắn so người khác càng có khả năng chịu được tu hành nỗi khổ.</Desc>
+    </Text>
+    <Text Name="LunHui_13">
+      <DisplayName>Mạc Ngư</DisplayName>
+      <Desc>[IT] Làm việc không nhanh không chậm, thường xuyên trên đường mù lắc lư.</Desc>
+    </Text>
+    <Text Name="LunHui_14">
+      <DisplayName>Sách Hoa</DisplayName>
+      <Desc>Lâu dài văn phòng sinh hoạt để hắn không am hiểu lao động. Nhưng mà phong phú sức tưởng tượng để hắn nhanh chóng dung nhập thế giới này.</Desc>
+    </Text>
+    <Text Name="LunHui_15">
+      <DisplayName>Tà Tức Nhập Thể</DisplayName>
+      <Desc>Người này tầng bởi vì tu luyện công pháp tà môn mà thu được kì lạ thể chất, mặc dù trúc cơ so với hắn người càng khó, nhưng là tiềm lực của hắn lại vượt qua người bên ngoài.</Desc>
+    </Text>
+    <Text Name="LunHui_16">
+      <DisplayName>Thần Thụ</DisplayName>
+      <Desc>Người này từng bị tiên nhân báo mộng, thay đổi thể chất, có được kéo dài tuổi thọ.</Desc>
+    </Text>
+    <Text Name="LunHui_17">
+      <DisplayName>Kiếm Si</DisplayName>
+      <Desc>Người này thực chất bên trong thị kiếm như mạng, quả thực có thể được xưng là làm kiếm mà sinh.</Desc>
+    </Text>
+    <Text Name="LunHui_18">
+      <DisplayName>Hiện Đại Nhân</DisplayName>
+      <Desc>Lâu dài hiện đại sinh hoạt để hắn thể chất yếu đuối, nhưng hắn lại có được khoáng đạt tầm mắt cùng tiên tiến phương thức tư duy.</Desc>
+    </Text>
+    <Text Name="LunHui_19">
+      <DisplayName>Đạp Tuyết Vô Ngân</DisplayName>
+      <Desc>Người này từ bay chồn trên thân lĩnh ngộ ra đạp tuyết vô ngân bộ pháp, cái này khiến hắn tốc độ di chuyển viễn siêu thường nhân.</Desc>
+    </Text>
+    <Text Name="LunHui_20">
+      <DisplayName>Trượng Nghĩa</DisplayName>
+      <Desc>Người này là người trượng nghĩa, để người khác sinh lòng hảo cảm.</Desc>
+    </Text>
+    <Text Name="LunHui_21">
+      <DisplayName>Lỗ Mãng</DisplayName>
+      <Desc>Người này lỗ mãng, làm việc tùy tiện, dễ kích động.</Desc>
+    </Text>
+    <Text Name="LunHui_22">
+      <DisplayName>Đảm Tiểu</DisplayName>
+      <Desc>Người này nhát gan, làm việc hết sức cẩn thận.</Desc>
+    </Text>
+    <Text Name="LunHui_23">
+      <DisplayName>Lược Thảo Kinh Phong</DisplayName>
+      <Desc>Người này thân pháp cấp tốc, tốc độ di chuyển mười phần mau lẹ.</Desc>
+    </Text>
+    <Text Name="LunHui_24">
+      <DisplayName>Thị Thụy</DisplayName>
+      <Desc>Người này rất thích đi ngủ, động một chút lại mệt rã rời.</Desc>
+    </Text>
+    <Text Name="LunHui_25">
+      <DisplayName>Ngụy Tấn Chi Phong</DisplayName>
+      <Desc>Người này có Ngụy Tấn khí khái, học thức uyên bác, có đặc biệt mị lực.</Desc>
+    </Text>
+    <Text Name="LunHui_26">
+      <DisplayName>Cốt Đầu Ái Hảo Giả</DisplayName>
+      <Desc>Người này đối xương cốt có cuồng nhiệt hứng thú.</Desc>
+    </Text>
+    <Text Name="LunHui_27">
+      <DisplayName>Ngư Dân</DisplayName>
+      <Desc>Người này am hiểu bắt cá, tay mắt lanh lẹ.</Desc>
+    </Text>
+    <Text Name="LunHui_28">
+      <DisplayName>Tắc Nhâm Chi Ca</DisplayName>
+      <Desc>Người này tiếng ca mỹ diệu, như trong truyền thuyết Siren có ma lực.</Desc>
+    </Text>
+    <Text Name="LunHui_29">
+      <DisplayName>Văn Nghệ Thanh Niên</DisplayName>
+      <Desc>Người này có được phong phú tình cảm cùng mẫn cảm nội tâm, [IT] Trời sinh có được siêu nhân sức tưởng tượng.</Desc>
+    </Text>
+    <Text Name="LunHui_30">
+      <DisplayName>Du Nhàn</DisplayName>
+      <Desc>Người này đã tính trước, thời khắc đều nhìn qua rất nhàn nhã, chưa từng hiển bối rối.</Desc>
+    </Text>
+    <Text Name="LunHui_31">
+      <DisplayName>Bối Oa Hiệp</DisplayName>
+      <Desc>Người này bị động tiếp nồi, sâu mọi người yêu thích.</Desc>
+    </Text>
+    <Text Name="LunHui_32">
+      <DisplayName>Hạnh Vận Nhi</DisplayName>
+      <Desc>Người này trời sinh may mắn, để cho người ta ghen tị.</Desc>
+    </Text>
+    <Text Name="LunHui_33">
+      <DisplayName>Đẩu S</DisplayName>
+      <Desc>Người này là cái run S, emmm.</Desc>
+    </Text>
+    <Text Name="LunHui_34">
+      <DisplayName>Khí Vận Siêu Quần</DisplayName>
+      <Desc>Người này trời sinh khí vận siêu quần.</Desc>
+    </Text>
+    <Text Name="LunHui_35">
+      <DisplayName>Động Vật Chi Hữu</DisplayName>
+      <Desc>Người này yêu quý động vật, không thể xử lí đi săn công việc.</Desc>
+    </Text>
+    <Text Name="LunHui_36">
+      <DisplayName>Vị Lai Khoa Kỹ</DisplayName>
+      <Desc>Người này nắm giữ lấy tương lai khoa học kỹ thuật áo nghĩa, công việc hiệu suất cao hơn, tốc độ di chuyển càng nhanh.</Desc>
+    </Text>
+    <Text Name="LunHui_37">
+      <DisplayName>Đổng Sự Trường</DisplayName>
+      <Desc>Làm rất được dân tâm chủ tịch, rất được các công nhân viên yêu thích.</Desc>
+    </Text>
+    <Text Name="LunHui_38">
+      <DisplayName>Linh Xảo Hiệp Đạo</DisplayName>
+      <Desc>Người này là cái hiệp đạo, lòng mang chính nghĩa, thân pháp mau lẹ.</Desc>
+    </Text>
+    <Text Name="LunHui_39">
+      <DisplayName>Tán Nhân Cán Bất Tử</DisplayName>
+      <Desc>Người này từng có người tính bền dẻo, chịu rét chịu nhiệt, thân thủ nhanh nhẹn, thọ nguyên kéo dài.</Desc>
+    </Text>
+    <Text Name="LunHui_40">
+      <DisplayName>Cường Bách Chứng</DisplayName>
+      <Desc>Người này có ép buộc chứng, làm việc mà rất chậm, nhưng là làm tương đối tốt.</Desc>
+    </Text>
+    <Text Name="LunHui_41">
+      <DisplayName>Hiệp Nghĩa Hào Sảng</DisplayName>
+      <Desc>Người này lòng hiệp nghĩa, tính cách hào sảng, để cho người ta gặp một lần liền sinh lòng hảo cảm.</Desc>
+    </Text>
+    <Text Name="LunHui_42">
+      <DisplayName>Thần Trù</DisplayName>
+      <Desc>Người này trù nghệ cái thế.</Desc>
+    </Text>
+    <Text Name="LunHui_43">
+      <DisplayName>Hoàn Mỹ Chủ Nghĩa</DisplayName>
+      <Desc>Người này có hoàn mỹ chủ nghĩa, làm việc mà rất chậm, nhưng là làm tương đối tốt.</Desc>
+    </Text>
+    <Text Name="LunHui_44">
+      <DisplayName>Tam Bách Lục Thập Hành</DisplayName>
+      <Desc>Đối cái gì đều cảm thấy hứng thú, làm cái gì đều vui vẻ.</Desc>
+    </Text>
+    <Text Name="LunHui_45">
+      <DisplayName>Thần Hành Bách Biến</DisplayName>
+      <Desc>Người này hành động nhanh nhẹn, ánh mắt như điện.</Desc>
+    </Text>
+    <Text Name="LunHui_46">
+      <DisplayName>Phúc Ngữ Thuật</DisplayName>
+      <Desc>Người này không yêu mở miệng, lấy thuật nói bằng bụng cùng người giao lưu.</Desc>
+    </Text>
+    <Text Name="LunHui_47">
+      <DisplayName>Nhân Tại Giang Hồ</DisplayName>
+      <Desc>Người này trời sinh người giang hồ.</Desc>
+    </Text>
+    <Text Name="LunHui_48">
+      <DisplayName>Thụ Hoan Nghênh</DisplayName>
+      <Desc>Người này trời sinh nhận tất cả mọi người hoan nghênh!</Desc>
+    </Text>
+    <Text Name="LunHui_49">
+      <DisplayName>Thất Ức</DisplayName>
+      <Desc>Người này đã quên mất quá khứ, chỉ hưởng thụ cuộc sống bây giờ!</Desc>
+    </Text>
+    <Text Name="LunHui_50">
+      <DisplayName>Cô Cô Cô</DisplayName>
+      <Desc>Cô Cô Cô</Desc>
+    </Text>
+    <Text Name="LunHui_51">
+      <DisplayName>Thiên Phú Dị Bẩm</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, trời sinh chịu rét chịu nhiệt, rất có tư chất tu hành.</Desc>
+    </Text>
+    <Text Name="LunHui_52">
+      <DisplayName>Trĩ Chi Trớ Chú</DisplayName>
+      <Desc>Người này bị vận mệnh nguyền rủa, vĩnh viễn bị bệnh trĩ bối rối.</Desc>
+    </Text>
+    <Text Name="LunHui_53">
+      <DisplayName>Lại Nhân</DisplayName>
+      <Desc>Không có khả năng làm lao động, cả một đời cũng không có khả năng làm lao động!</Desc>
+    </Text>
+    <Text Name="LunHui_54">
+      <DisplayName>Trường Độ Kinh Nhân</DisplayName>
+      <Desc>Người này chiều dài kinh người, để cho người ta nhìn mà than thở.</Desc>
+    </Text>
+    <Text Name="LunHui_55">
+      <DisplayName>Dạ Quan Tinh Tượng</DisplayName>
+      <Desc>Người này lâu dài đêm xem sao trời, đã luyện thành cơ hồ không thế nào đi ngủ cường đại bản lĩnh.</Desc>
+    </Text>
+    <Text Name="LunHui_56">
+      <DisplayName>Chủy Pháo</DisplayName>
+      <Desc>Người này miệng pháo công lực mười phần, phi thường am hiểu thuyết phục người khác.</Desc>
+    </Text>
+    <Text Name="LunHui_57">
+      <DisplayName>Tu Hành Chi Chủng</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, rất có tư chất tu hành.</Desc>
+    </Text>
+    <Text Name="LunHui_58">
+      <DisplayName>Chân Thực</DisplayName>
+      <Desc>Người này chân thực kinh lịch khiến cái khác người lau mắt mà nhìn.</Desc>
+    </Text>
+    <Text Name="LunHui_59">
+      <DisplayName>Khoa Học</DisplayName>
+      <Desc>Người này khoa học kinh lịch làm hắn trong lòng tràn ngập tín niệm.</Desc>
+    </Text>
+    <Text Name="LunHui_60">
+      <DisplayName>Thiên Phú Dị Bẩm</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, thông minh hơn người, học đồ vật rất nhanh.</Desc>
+    </Text>
+    <Text Name="LunHui_61">
+      <DisplayName>Y Giả Nhân Tâm</DisplayName>
+      <Desc>Người này y thuật cao minh, lấy chăm sóc người bị thương làm nhiệm vụ của mình.</Desc>
+    </Text>
+    <Text Name="LunHui_62">
+      <DisplayName>Tu Tiên Cuồng Ma</DisplayName>
+      <Desc>Người này một lòng tu tiên, mỗi ngày tu tiên 15 Giờ trở lên, như điên giống như ma.</Desc>
+    </Text>
+    <Text Name="LunHui_63">
+      <DisplayName>Thần Tượng</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, chế tác vật phẩm phẩm chất rất cao.</Desc>
+    </Text>
+    <Text Name="LunHui_64">
+      <DisplayName>Đan Thanh</DisplayName>
+    </Text>
+    <Text Name="LunHui_65">
+      <DisplayName>Họa Phù Sư</DisplayName>
+      <Desc>Người này tự tay họa qua vô số phù chú, có thể xưng họa Phù Tông sư.</Desc>
+    </Text>
+    <Text Name="LunHui_66">
+      <DisplayName>Nhân Mỹ Hung Đại</DisplayName>
+      <Desc>Người này người ngực đẹp lớn, mị lực kinh người.</Desc>
+    </Text>
+    <Text Name="LunHui_67">
+      <DisplayName>Y Liệu Binh</DisplayName>
+      <Desc>Người này y thuật kinh người, diệu thủ hồi xuân.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_1">
+      <DisplayName>Ngạo Kiều</DisplayName>
+      <Desc>Người này tính cách hết sức không được tự nhiên, đối với người khác quan tâm lại không cách nào nói ra miệng.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_2">
+      <DisplayName>Độc Thiệt</DisplayName>
+      <Desc>Người này miệng mười phần độc, thường xuyên nghẹn người khác nói không ra lời nói.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_3">
+      <DisplayName>Chính Trực</DisplayName>
+      <Desc>Người này mười phần chính trực.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_4">
+      <DisplayName>Giảo Hoạt</DisplayName>
+      <Desc>Người này hết sức giảo hoạt, đối với người nào đều không tin mặc cho.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_5">
+      <DisplayName>Ái Xướng Ca</DisplayName>
+      <Desc>Người này tự tin mà không bị cản trở, rất yêu ca hát.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_6">
+      <DisplayName>Chấp Trứ</DisplayName>
+      <Desc>Người này có được cứng cỏi ý chí, càng có thể đối kháng tu hành mê võng.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_7">
+      <DisplayName>Thanh Tuyến Mê Nhân</DisplayName>
+      <Desc>Người này có được mê người thanh tuyến, để cho người ta sau khi nghe kìm lòng không được thể xác tinh thần buông lỏng.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_8">
+      <DisplayName>Bất Thiện Giao Tế</DisplayName>
+      <Desc>Người này trường kỳ tự bế, bất thiện giao tế.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_9">
+      <DisplayName>Thọ Mệnh Bổ Chính</DisplayName>
+    </Text>
+    <Text Name="LunHui_Kong_10">
+      <DisplayName>Diễn Kỹ Xuất Chúng</DisplayName>
+      <Desc>Người này thiên phú dị bẩm, diễn kỹ xuất chúng!</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_11">
+      <DisplayName>Bát Quái</DisplayName>
+      <Desc>Người này rất bát quái, đối chuyện gì đều thích nghe ngóng.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_12">
+      <DisplayName>Thọ Mệnh Bổ Chính Đại</DisplayName>
+    </Text>
+    <Text Name="LunHui_Kong_13">
+      <DisplayName>Thâu Thiên Hoán Nhật</DisplayName>
+      <Desc>Người này có được vạn dặm không một thâu thiên hoán nhật chi mệnh cách, hắn tựa hồ bị lão thiên lãng quên, trời sinh thọ nguyên thật dài.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_14">
+      <DisplayName>Chưởng Môn</DisplayName>
+      <Desc>Trực tiếp đường vắng hữu ái xưng.</Desc>
+    </Text>
+    <Text Name="LunHui_Kong_15">
+      <DisplayName>Tri Danh Giải Thuyết</DisplayName>
+      <Desc>Người này vô cùng có mị lực, tại vì người khác giải thích quá trình bên trong thu hoạch đại lượng tùy tùng cùng fan hâm mộ.</Desc>
+    </Text>
+    <Text Name="Inborn_Jin_lost">
+      <DisplayName>Tiên Thiên Kim Tổn</DisplayName>
+      <Desc>Tu tập Kim thuộc tính công pháp càng thêm gian nan, lại lại càng dễ nhận Hỏa thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Mu_lost">
+      <DisplayName>Tiên Thiên Mộc Tổn</DisplayName>
+      <Desc>Tu tập Mộc thuộc tính công pháp càng thêm gian nan, lại lại càng dễ nhận Kim thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Shui_lost">
+      <DisplayName>Tiên Thiên Thủy Tổn</DisplayName>
+      <Desc>Tu tập Thủy thuộc tính công pháp càng thêm gian nan, lại lại càng dễ nhận Thổ thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Huo_lost">
+      <DisplayName>Tiên Thiên Hỏa Tổn</DisplayName>
+      <Desc>Tu tập Hỏa thuộc tính công pháp càng thêm gian nan, lại lại càng dễ nhận Thủy thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Tu_lost">
+      <DisplayName>Tiên Thiên Thổ Tổn</DisplayName>
+      <Desc>Tu tập Thổ thuộc tính công pháp càng thêm gian nan, lại lại càng dễ nhận Mộc thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Jin_Add">
+      <DisplayName>Tiên Thiên Kim Đức</DisplayName>
+      <Desc>Tu tập Kim thuộc tính công pháp dễ dàng hơn, lại nhưng tốt hơn chống cự Mộc thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Mu_Add">
+      <DisplayName>Tiên Thiên Mộc Đức</DisplayName>
+      <Desc>Tu tập Mộc thuộc tính công pháp dễ dàng hơn, lại nhưng tốt hơn chống cự Thổ thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Shui_Add">
+      <DisplayName>Tiên Thiên Thủy Đức</DisplayName>
+      <Desc>Tu tập Thủy thuộc tính công pháp dễ dàng hơn, lại nhưng tốt hơn chống cự Hỏa thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Huo_Add">
+      <DisplayName>Tiên Thiên Hỏa Đức</DisplayName>
+      <Desc>Tu tập Hỏa thuộc tính công pháp dễ dàng hơn, lại nhưng tốt hơn chống cự Kim thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Inborn_Tu_Add">
+      <DisplayName>Tiên Thiên Thổ Đức</DisplayName>
+      <Desc>Tu tập Thổ thuộc tính công pháp dễ dàng hơn, lại nhưng tốt hơn chống cự Thủy thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Features_JingGuai_0">
+      <DisplayName>Tinh Quái Chi Hồn</DisplayName>
+      <Desc>Vốn là giữa thiên địa tử vật, ngẫu cảm giác huyền diệu sinh ra ý thức. Thiên tính tản mạn, khó mà bình tĩnh lại tâm thần tìm hiểu đạo pháp. Bất quá cũng bởi vì tâm tư đơn thuần, rất khó chịu chấp niệm, tạp niệm quấy nhiễu, từ góc độ này giảng, là nhất lưu tu hành tâm tính.</Desc>
+    </Text>
+    <Text Name="Features_JingGuai_1">
+      <DisplayName>Linh Chú Chi Thể</DisplayName>
+      <Desc>Nguyên thân chính là linh thạch thành linh, trời sinh căn bản linh khí liền hơn người một bậc.</Desc>
+    </Text>
+    <Text Name="Features_JingGuai_2">
+      <DisplayName>Ẩm Khí Chi Thể</DisplayName>
+      <Desc>Nguyên thân chính là đồ ăn chi vật, trời sinh liền có được cực cao uống khí năng lực, sẽ không đói.</Desc>
+    </Text>
+    <Text Name="Features_JingGuai_3">
+      <DisplayName>Ngự Khí Chi Thể</DisplayName>
+      <Desc>Nguyên thân chính là pháp bảo thành linh, trời sinh liền am hiểu hơn khống chế pháp bảo.</Desc>
+    </Text>
+    <Text Name="Sys_YuSheTeXing1">
+      <DisplayName>Dự Thiết 1</DisplayName>
+    </Text>
+    <Text Name="Sys_YuSheTeXing2">
+      <DisplayName>Dự Thiết 2</DisplayName>
+    </Text>
+    <Text Name="Sys_YuSheTeXing3">
+      <DisplayName>Dự Thiết 3</DisplayName>
+    </Text>
+    <Text Name="Sys_YuSheTeXing4">
+      <DisplayName>Dự Thiết 4</DisplayName>
+    </Text>
+  </List>
+</Texts>

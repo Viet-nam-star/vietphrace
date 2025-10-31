@@ -1,0 +1,81 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_LingZhi_DiaoXie">
+      <DisplayName>Giao Cảm</DisplayName>
+      <Desc>Cùng linh căn giao cảm, cảm nhận được héo tàn bên trong linh thực để lộ ra đau thương khí tức, tâm cảnh hơi có nhiễu loạn.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_GT0_Jin">
+      <DisplayName>Kim Linh Giao Cảm</DisplayName>
+      <Desc>Tại Kim linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Thần thức đề cao, tâm cảnh đề cao, tốc độ tu luyện giảm xuống, tiềm lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_LT0_Jin">
+      <DisplayName>Kim Sát Giao Cảm</DisplayName>
+      <Desc>Tại Kim linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Thần thức đề cao, tâm cảnh giảm xuống, tốc độ tu luyện đề cao, tiềm lực giảm xuống.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_GT0_Mu">
+      <DisplayName>Mộc Linh Giao Cảm</DisplayName>
+      <Desc>Tại mộc linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Căn cốt đề cao, tâm cảnh đề cao, tốc độ tu luyện giảm xuống, tiềm lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_LT0_Mu">
+      <DisplayName>Mộc Sát Giao Cảm</DisplayName>
+      <Desc>Tại mộc linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Căn cốt đề cao, tâm cảnh giảm xuống, tốc độ tu luyện đề cao, tiềm lực giảm xuống.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_GT0_Shui">
+      <DisplayName>Thủy Linh Giao Cảm</DisplayName>
+      <Desc>Tại Thủy linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Mị lực đề cao, tâm cảnh đề cao, tốc độ tu luyện giảm xuống, tiềm lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_LT0_Shui">
+      <DisplayName>Thủy Sát Giao Cảm</DisplayName>
+      <Desc>Tại Thủy linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Mị lực đề cao, tâm cảnh giảm xuống, tốc độ tu luyện đề cao, tiềm lực giảm xuống.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_GT0_Huo">
+      <DisplayName>Hỏa Linh Giao Cảm</DisplayName>
+      <Desc>Tại Hỏa Linh Căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Ngộ tính đề cao, tâm cảnh đề cao, tốc độ tu luyện giảm xuống, tiềm lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_LT0_Huo">
+      <DisplayName>Hỏa Sát Giao Cảm</DisplayName>
+      <Desc>Tại Hỏa Linh Căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Ngộ tính đề cao, tâm cảnh giảm xuống, tốc độ tu luyện đề cao, tiềm lực giảm xuống.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_GT0_Tu">
+      <DisplayName>Thổ Linh Giao Cảm</DisplayName>
+      <Desc>Tại thổ linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Cơ duyên đề cao, tâm cảnh đề cao, tốc độ tu luyện giảm xuống, tiềm lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_LingZhi_LT0_Tu">
+      <DisplayName>Thổ Sát Giao Cảm</DisplayName>
+      <Desc>Tại thổ linh căn phụ cận tu luyện, cùng nó tiến vào giao cảm thái độ. Cơ duyên đề cao, tâm cảnh giảm xuống, tốc độ tu luyện đề cao, tiềm lực giảm xuống.</Desc>
+    </Text>
+    <Text Name="Story_LingZhi_XinJing1">
+      <DisplayName>Tâm Cảnh Không Minh</DisplayName>
+      <Desc>Trong ngắn hạn tâm cảnh đề cao.</Desc>
+    </Text>
+    <Text Name="Story_LingZhi_XinJing2">
+      <DisplayName>Tâm Cảnh Vặn Loạn</DisplayName>
+      <Desc>Trong ngắn hạn tâm cảnh giảm xuống.</Desc>
+    </Text>
+    <Text Name="Story_LingZhi_MaxLing1">
+      <DisplayName>Linh Khí Bị Đoạt</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing1">
+      <DisplayName>Linh Thực Thành Thục Linh Tính Hiệu Quả 1</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing2">
+      <DisplayName>Linh Thực Thành Thục Linh Tính Hiệu Quả 2</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing3">
+      <DisplayName>Linh Thực Thành Thục Linh Tính Hiệu Quả 3</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing4">
+      <DisplayName>Linh Thực Thành Thục Linh Tính Hiệu Quả 4</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing5">
+      <DisplayName>Linh Thực Thành Thục Linh Tính Hiệu Quả 5</DisplayName>
+    </Text>
+    <Text Name="Story_LingZhi_RipeLing_A">
+      <DisplayName>Linh Tức Địch Đãng</DisplayName>
+      <Desc>Thụ linh thực thành thục khí tức tưới nhuần, toàn thân nội môn thương thế đều tại chuyển biến tốt đẹp.</Desc>
+    </Text>
+    <Text Name="Story_LingZhi_RipeSha">
+      <DisplayName>Linh Thực Thành Thục Sát Tính Hiệu Quả</DisplayName>
+    </Text>
+  </List>
+</Texts>

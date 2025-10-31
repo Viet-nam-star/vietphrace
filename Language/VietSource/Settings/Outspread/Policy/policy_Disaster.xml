@@ -1,0 +1,20 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Diaster_Drought">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Phát sinh nạn hạn hán, cần đồ ăn chi viện bách tính, để bù đắp thu hoạch không đủ.</Desc>
+    </Text>
+    <Text Name="Diaster_Flood">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Phát sinh hồng thủy, cần vật liệu đá chi viện bách tính, lấy kiến thiết chống lũ.</Desc>
+    </Text>
+    <Text Name="Diaster_Siberia">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Phát sinh luồng không khí lạnh, cần gỗ thô chi viện bách tính, lấy cung cấp sưởi ấm.</Desc>
+    </Text>
+    <Text Name="Diaster_EarthQuake">
+      <DisplayName>Chẩn Tai</DisplayName>
+      <Desc>Phát sinh chấn, cần vật liệu đá chi viện bách tính, lấy trùng kiến gia viên.</Desc>
+    </Text>
+  </List>
+</Texts>

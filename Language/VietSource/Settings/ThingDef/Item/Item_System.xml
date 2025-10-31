@@ -1,0 +1,394 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="SYS_LOASITEM" sParam="Item">
+      <ThingName>Thất Lạc Chi Vật</ThingName>
+      <Desc>Thất lạc chi vật, không có người nhận biết cái này.\n( Mô tổ mất đi )</Desc>
+    </Text>
+    <Text Name="Item_HorribleMeal" sParam="Item">
+      <ThingName>Cảo Tạp Đích Phạn Thái</ThingName>
+      <Desc>Một đạo nấu nướng thất bại xử lý, hương vị mười phần miễn cưỡng, vẻn vẹn có thể lấp bao tử.</Desc>
+    </Text>
+    <Text Name="Item_HomeFood" sParam="Item">
+      <ThingName>Gia Thường Thái</ThingName>
+      <Desc>Một đạo đơn giản đồ ăn thường ngày, hương vị mộc mạc nhưng là rất thực sự.</Desc>
+    </Text>
+    <Text Name="Item_DeliciousFood" sParam="Item">
+      <ThingName>Giai Hào</ThingName>
+      <Desc>Một đạo món ngon, vô luận dùng tài liệu cùng thủ pháp đều rất khảo cứu. Hương vị coi như không tệ.</Desc>
+    </Text>
+    <Text Name="Item_DelicacyFood" sParam="Item">
+      <ThingName>Trân Tu Mỹ Thực</ThingName>
+      <Desc>Một đạo trân tu, nhất định phải cao siêu trù nghệ cùng tinh xảo nguyên liệu nấu ăn mới có thể hoàn thành, mỹ vị tuyệt luân.</Desc>
+    </Text>
+    <Text Name="Item_GuanyinMud" sParam="Item">
+      <ThingName>Quan Âm Thổ</ThingName>
+      <Desc>Đất sét trắng.</Desc>
+    </Text>
+    <Text Name="Item_Water" sParam="Item">
+      <ThingName>Thủy</ThingName>
+      <Desc>Một phần nước sạch.</Desc>
+      <Item.FabaoSuffix>Thủy</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_DirtyWater" sParam="Item">
+      <ThingName>Dã Ngoại Đích Thủy</ThingName>
+      <Desc>Không sạch sẽ nước, bên trong có đồ vật gì đang du động.</Desc>
+      <Item.FabaoSuffix>Thủy</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Garbage" sParam="Item">
+      <ThingName>Lạp Ngập</ThingName>
+      <Desc>Không dùng được rác rưởi.</Desc>
+      <Item.FabaoSuffix>Tán,Độc,Tra</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Shit" sParam="Item">
+      <ThingName>Phẩn Tiện</ThingName>
+      <Desc>Sinh vật phân và nước tiểu</Desc>
+      <Item.FabaoSuffix>Phẩn,Sa,Thỉ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_DragonShit" sParam="Item">
+      <ThingName>Thiên Long Sa</ThingName>
+      <Desc>Rồng phân và nước tiểu.</Desc>
+      <Item.FabaoSuffix>Phẩn,Sa,Thỉ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunPainting" sParam="Item">
+      <ThingName>Họa</ThingName>
+      <Desc>Một trương họa.</Desc>
+      <Item.FabaoSuffix>Quyển,Đồ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunPoem" sParam="Item">
+      <ThingName>Thư</ThingName>
+      <Desc>Một bản văn tự lấy làm.</Desc>
+      <Item.FabaoSuffix>Sách,Thư,Giản,Quyển</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunMusic" sParam="Item">
+      <ThingName>Cầm Phổ</ThingName>
+      <Desc>Một bài khúc đàn bàn bạc.</Desc>
+      <Item.FabaoSuffix>Phổ,Quyển</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunChess" sParam="Item">
+      <ThingName>Kỳ Cục</ThingName>
+      <Desc>Một trương cờ vây kỳ phổ, ghi chép một trận quyết đấu.</Desc>
+      <Item.FabaoSuffix>Phổ,Quyển,Cục</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysAxe" sParam="Item">
+      <ThingName>Phạt Mộc Phủ</ThingName>
+      <Desc>Một thanh rìu, có thể cực lớn gia tăng chặt cây hiệu suất. Đương nhiên cũng có thể coi như vũ khí sử dụng.</Desc>
+      <Item.FabaoSuffix>Phủ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysPickaxe" sParam="Item">
+      <ThingName>Khoáng Hạo</ThingName>
+      <Desc>Một thanh hạo, có thể cực lớn gia tăng khai thác tốc độ. Đương nhiên cũng có thể coi như vũ khí sử dụng.</Desc>
+      <Item.FabaoSuffix>Hạo</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysSickle" sParam="Item">
+      <ThingName>Nông Cụ</ThingName>
+      <Desc>Một bộ nông cụ, có thể cực lớn gia tăng trồng tốc độ cùng thu hoạch tốc độ..</Desc>
+      <Item.FabaoSuffix>Sừ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysAcupuncture" sParam="Item">
+      <ThingName>Châm Cứu</ThingName>
+      <Desc>Một bộ châm cứu, có thể đề cao chữa bệnh chất lượng cùng xác suất thành công.</Desc>
+      <Item.FabaoSuffix>Châm,Thứ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Umbrella" sParam="Item">
+      <ThingName>Tán</ThingName>
+      <Desc>Một thanh dù che mưa.</Desc>
+      <Item.FabaoSuffix>Tán</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Esoterica" sParam="Item">
+      <ThingName>Bí Tịch</ThingName>
+      <Desc>Một bản bí tịch.</Desc>
+      <Item.FabaoSuffix>Thư,Sách,Quyển</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_StoneBox" sParam="Item">
+      <ThingName>Thạch Hạp</ThingName>
+      <Desc>Thần bí hộp đá, ước chừng một thước vuông. Bề ngoài xác liền thành một khối, không giống phàm vật.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử mở ra cái này hộp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StoneBox1" sParam="Item">
+      <ThingName>Thạch Hạp</ThingName>
+      <Desc>Nam bình phong thôn thợ săn trương Nhị Oa từ nào đó bộ thi thể bên trên thu hoạch được hộp đá, thủy hỏa bất xâm, mười phần linh dị.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử mở ra cái này hộp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_FaBaoBox" sParam="Item">
+      <ThingName>Thái Nhất Bảo Hạp</ThingName>
+      <Desc>Tại diệt môn chi dạ, ngươi phát hiện khí lư cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy món trân quý pháp bảo chứa vào trong hộp mang đi.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_DanBox" sParam="Item">
+      <ThingName>Thái Nhất Bảo Hạp</ThingName>
+      <Desc>Tại diệt môn chi dạ, ngươi phát hiện thuốc lư cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy bình trân quý đan dược chứa vào trong hộp mang đi.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_MiJiBox" sParam="Item">
+      <ThingName>Thái Nhất Bảo Hạp</ThingName>
+      <Desc>Tại diệt môn chi dạ, ngươi phát hiện Tàng Kinh Lâu cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy sách trân quý bí tịch chứa vào trong hộp mang đi.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_FuBox" sParam="Item">
+      <ThingName>Thái Nhất Bảo Hạp</ThingName>
+      <Desc>Tại diệt môn chi dạ, ngươi phát hiện mây lục phòng cấm pháp bị phá, ngươi không đành lòng trong phái chí bảo đều bị cướp sạch, thế là liều chết xâm nhập trong đó, đem mấy trương trân quý phù lục chứa vào trong hộp mang đi.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StoneBox2" sParam="Item">
+      <ThingName>Cổ Cựu Thạch Hạp</ThingName>
+      <Desc>Chôn sâu ở trong núi đá một phương hộp đá, nhìn qua có chút niên đại, không biết bên trong có đồ vật gì.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử mở ra cái này hộp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BuildingBox" sParam="Item">
+      <ThingName>Kiến Trúc Đả Bao</ThingName>
+      <Desc>Một cái kiến trúc đóng gói, có thể một lần nữa cất đặt tại một nơi nào đó.</Desc>
+    </Text>
+    <Text Name="Item_Baobeier" sParam="Item">
+      <ThingName>Bảo Bối Nhi</ThingName>
+      <Desc>Đáng giá kỷ niệm.</Desc>
+      <Item.FabaoSuffix>Căn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LunHui_Box1" sParam="Item">
+      <ThingName>Thần Kỳ Phù Chú Hạp</ThingName>
+      <Desc>Lục phu nhân mang theo người thần kỳ phù chú hộp, trong đó chứa có ba tấm thần kỳ phù chú.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_LunHui_Box2" sParam="Item">
+      <ThingName>Thần Phù Hạp</ThingName>
+      <Desc>Dương Thụ mang theo người thần phù hộp, trong đó chứa có một trương tuyệt phẩm phù chú.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra Thái Nhất bảo hộp.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ZuShiZhiCi" sParam="Item">
+      <ThingName>Tổ Sư Chi Tứ</ThingName>
+      <Desc>Tổ sư chi ban thưởng, trong đó có giấu trân quý chi bảo vật.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra tổ sư chi ban thưởng.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SuoYingZhiJuan" sParam="Item">
+      <ThingName>Vạn Tượng Súc Ảnh Đồ</ThingName>
+      <Desc>Ghi chép có thiên địa sinh ra đến nay tất cả sinh linh triều đại chi ảnh thu nhỏ. Như có thể biết được đối ứng sinh linh chi tên thật, có thể đem từ đồ quyển bên trong triệu hoán cụ hiện mà ra. Chính là khai thiên tích địa lúc sinh ra mười hai kiện Hỗn Độn Linh Bảo một trong.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Mở ra ảnh thu nhỏ chi quyển.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_XiangHuo1" sParam="Item">
+      <ThingName>Tam Tài Tế</ThingName>
+      <Desc>Cơ sở tế tự, quá trình tương đối ngắn gọn. Sinh ra 1 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo2" sParam="Item">
+      <ThingName>Ngũ Hành Tế</ThingName>
+      <Desc>Trung đẳng cấp bậc tế tự, cần một chút khí cụ đến hiệp trợ. Sinh ra 4 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo3" sParam="Item">
+      <ThingName>Thất Tinh Tế</ThingName>
+      <Desc>Đẳng cấp cao nhất tế tự, cần phức tạp khí cụ cùng thời gian dài cầu nguyện. Sinh ra 9 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo4" sParam="Item">
+      <ThingName>Linh Thần Tế</ThingName>
+      <Desc>Cơ sở thần linh tế tự, quá trình tương đối ngắn gọn. Sinh ra 1 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo5" sParam="Item">
+      <ThingName>Thiên Thần Tế</ThingName>
+      <Desc>Trung đẳng cấp bậc thần linh tế tự, cần một chút khí cụ đến hiệp trợ. Sinh ra 4 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo6" sParam="Item">
+      <ThingName>Tôn Thần Tế</ThingName>
+      <Desc>Đẳng cấp cao nhất thần linh tế tự, cần phức tạp khí cụ cùng thời gian dài cầu nguyện. Sinh ra 9 Chút hương hỏa. Như dùng cao cấp đồ ăn tế tự, sẽ sinh ra ngoài định mức hương hỏa.</Desc>
+    </Text>
+    <Text Name="Item_OldSchool_Letter" sParam="Item">
+      <ThingName>Thần Bí Lai Tín</ThingName>
+      <Desc>Tại diệt môn đào vong trên đường, đem các ngươi cứu ra hiểm cảnh thần bí tu sĩ lưu lại thư.</Desc>
+      <Item.FabaoSuffix>Tiên</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Duyệt Độc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Đọc thư tín.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StrangeMush" sParam="Item">
+      <ThingName>Kỳ Quái Đích Ma Cô</ThingName>
+      <Desc>Kỳ quái cây nấm, ăn khả năng xuất hiện ảo giác.</Desc>
+      <Item.FabaoSuffix>Lam,Cô</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Thường Thí Thực Dụng</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng ăn vật này.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_AuctionPaper" sParam="Item">
+      <ThingName>Phách Mại Hội Yêu Thỉnh Hàm</ThingName>
+      <Desc>Diệp Huyền tổ chức đấu giá hội thư mời.</Desc>
+      <StoryBnts.0.Name>Tra Khán</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Xem xét vật này.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan" sParam="Item">
+      <ThingName>Cổ Đại Mật Quyển</ThingName>
+      <Desc>Một bản tại thượng cổ thời kì lưu truyền mật quyển, không biết trong đó ghi lại cái gì.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_1" sParam="Item">
+      <ThingName>Thần Tích: Ngự Thiên Điện</ThingName>
+      <Desc>Ghi chép có thế nào ngưng tụ thần tích: Ngự thiên điện trang giấy, chỉ có thần đạo người tu hành có thể lĩnh ngộ.</Desc>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_2" sParam="Item">
+      <ThingName>Thần Tích Bí Quyển</ThingName>
+      <Desc>Ghi chép có thế nào ngưng tụ thần tích: Phong Thần đài trang giấy, chỉ có thần đạo người tu hành có thể lĩnh ngộ.</Desc>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_3" sParam="Item">
+      <ThingName>Thần Tích Bí Quyển</ThingName>
+      <Desc>Ghi chép có thế nào ngưng tụ thần tích: Hồng trần bể khổ trang giấy, chỉ có thần đạo người tu hành có thể lĩnh ngộ.</Desc>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_4" sParam="Item">
+      <ThingName>Thần Tích Bí Quyển</ThingName>
+      <Desc>Ghi chép có thế nào ngưng tụ thần tích: Phổ hóa cư; Thần tích: Thông hóa cư trang giấy, chỉ có thần đạo người tu hành có thể lĩnh ngộ.</Desc>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_6" sParam="Item">
+      <ThingName>Thần Tích Tàn Quyển: Thánh Bảo Các</ThingName>
+      <Desc>Ghi chép Thánh bảo các đặc thù nào đó kiến tạo phương pháp tàn quyển, chỉ có thần đạo người tu hành có thể lĩnh ngộ.</Desc>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Mật Quyển</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_5" sParam="Item">
+      <ThingName>Thái Nhất Di Vật</ThingName>
+      <Desc>Một viên kì lạ viên cầu, đúng là lấy thiên kiếp chi lực phong ấn mà thành, không biết bên trong cất giấu cái gì.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Giải Khai Phong Ấn</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử mở ra phong ấn</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Gong12" sParam="Item">
+      <ThingName>Thái Nguyên Ngũ Phù Vân Lục</ThingName>
+      <Desc>Nghe đồn chính là kim Tiên Vân nơtron đạo thống, tại truyền thống Kim Đan tu hành hệ thống bên trong mở ra lối riêng, mượn nhờ phá quan cơ hội, nhưng ngưng kết năm đạo bản mệnh chân phù, có khác huyền diệu.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc công pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Body_Gong_2" sParam="Item">
+      <ThingName>Man Cực Kim Thân</ThingName>
+      <Desc>Nhân loại Luyện Thể giả tham chiếu Thái Cổ thời đại đại yêu trời sinh yêu thân sáng tạo luyện thể thuật. Phương pháp này lấy cuồng mãnh bạo liệt lấy xưng, cực kỳ am hiểu rèn luyện xương cốt, cuối cùng nhưng đúc thành rất cực chi thân, nhục thân thành thánh, phá toái hư không.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc công pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Body_Gong_5" sParam="Item">
+      <ThingName>Bại Diệt Tà Thể</ThingName>
+      <Desc>Cổ đại có một bộ phận Luyện Thể giả cho rằng thế này vì lồng giam, mà Vĩnh Dạ loại khí trời này chính là lồng giam bên ngoài bắn ra tiến đến chỉ riêng. Bọn hắn từ Vĩnh Dạ bên trong hấp thu ra một loại kì lạ tinh hoa, cũng dùng cái này rèn luyện thân thể, cho rằng cuối cùng sẽ đem nhục thể tu thành đánh vỡ lồng giam vượt qua bể khổ bảo bè. Loại này luyện thể lưu phái nóng lòng đối Vĩnh Dạ sùng bái, một lần vì thế nhân chỗ không dung, bị trở thành bại diệt tà giáo. Mà về căn bản đại pháp cũng được xưng là 《 Bại diệt tà thể 》.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc công pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_GongAll" sParam="Item">
+      <ThingName>Thần Đạo Bảo Lục</ThingName>
+      <Desc>Cuốn sách này ghi chép thượng cổ thần đạo tu hành mấy loại diệu pháp, chính là Ma Đế nhất thống thiên hạ quá trình bên trong thu nhận sử dụng biên soạn mà thành.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc công pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_Guard1" sParam="Item">
+      <ThingName>Thất Sát Tinh Tủy</ThingName>
+      <Desc>Ẩn chứa Thất Sát tinh tinh lực tinh tủy, như lấy thần đạo bí pháp cảm ứng, có thể dẫn Thất Sát tinh chi lực vì hộ pháp.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc công pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_Guard2" sParam="Item">
+      <ThingName>Phá Quân Tinh Tủy</ThingName>
+      <Desc>Ẩn chứa Phá Quân tinh tinh lực tinh tủy, như lấy thần đạo bí pháp cảm ứng, có thể dẫn Phá Quân tinh chi lực vì hộ pháp.</Desc>
+    </Text>
+    <Text Name="Item_God_Guard3" sParam="Item">
+      <ThingName>Tham Lang Tinh Tủy</ThingName>
+      <Desc>Ẩn chứa Tham Lang tinh tinh lực tinh tủy, như lấy thần đạo bí pháp cảm ứng, có thể dẫn Tham Lang tinh chi lực vì hộ pháp.</Desc>
+    </Text>
+    <Text Name="Item_Sys_Gong" sParam="Item">
+      <ThingName>Công Pháp</ThingName>
+      <Desc>Một bộ công pháp.</Desc>
+      <Item.FabaoSuffix>Thư,Sách,Quyển</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Firecracker" sParam="Item">
+      <ThingName>Pháo Trượng</ThingName>
+      <Desc>Đến từ dị giới kì lạ đồ chơi, lựa chọn một cái địa điểm châm ngòi, rất dễ dàng liền dẫn người chung quanh vây xem. Vật này đối một chút thằng nhát gan tới nói mười phần có uy lực.</Desc>
+      <Item.FabaoSuffix>Pháo</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Điểm Nhiên</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nhóm lửa vật này</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_FirecrackerShit" sParam="Item">
+      <ThingName>Gia Công Hậu Đích Pháo Trượng</ThingName>
+      <Desc>Trải qua đặc thù gia công pháo đốt, phi thường đáng sợ.</Desc>
+      <Item.FabaoSuffix>Pháo</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Điểm Nhiên</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nhóm lửa vật này</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Jiaozi" sParam="Item">
+      <ThingName>Giáo Tử</ThingName>
+      <Desc>Đến từ dị giới đồ ăn, tràn đầy mỹ hảo tâm nguyện cùng vui mừng khí tức. Ăn nó ngẫu nhiên có kinh hỉ!</Desc>
+      <Item.FabaoSuffix>Giáo</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Yingbi1" sParam="Item">
+      <ThingName>Kỳ Phúc Ngạnh Tệ</ThingName>
+      <Desc>Từ sủi cảo bên trong ăn vào cứng rắn kim loại tròn phiến, có ngưng tụ rất nhiều dị giới sinh linh đối phú quý có thừa kỳ vọng. Bản phương thế giới đạo âm dương hóa thân Chúc Long gần đây thụ dị giới khí tức ảnh hưởng trở nên có chút kỳ quái. Nó tựa hồ đối với vật này hết sức cảm thấy hứng thú.</Desc>
+      <Item.FabaoSuffix>Tệ</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Ma Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ma sát thử một chút?</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Yingbi2" sParam="Item">
+      <ThingName>Kỳ Phúc Ngạnh Tệ</ThingName>
+      <Desc>Từ sủi cảo bên trong ăn vào cứng rắn kim loại tròn phiến, có ngưng tụ rất nhiều dị giới sinh linh đối khỏe mạnh trường thọ kỳ vọng. Bản phương thế giới đạo âm dương hóa thân Chúc Long gần đây thụ dị giới khí tức ảnh hưởng trở nên có chút kỳ quái. Nó tựa hồ đối với vật này hết sức cảm thấy hứng thú.</Desc>
+      <Item.FabaoSuffix>Tệ</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Ma Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ma sát thử một chút?</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Yingbi3" sParam="Item">
+      <ThingName>Kỳ Phúc Ngạnh Tệ</ThingName>
+      <Desc>Từ sủi cảo bên trong ăn vào cứng rắn kim loại tròn phiến, có ngưng tụ rất nhiều dị giới sinh linh đối tươi áo tân phục kỳ vọng. Bản phương thế giới đạo âm dương hóa thân Chúc Long gần đây thụ dị giới khí tức ảnh hưởng trở nên có chút kỳ quái. Nó tựa hồ đối với vật này hết sức cảm thấy hứng thú.</Desc>
+      <Item.FabaoSuffix>Tệ</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Ma Sát</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ma sát thử một chút?</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SpringBox" sParam="Item">
+      <ThingName>Niên Hóa</ThingName>
+      <Desc>Đến từ dị giới thần bí lễ vật, bị dị giới người xưng là đồ tết!</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Mở ra</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử mở ra cái này hộp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SuperPartItem" sParam="Item">
+      <ThingName>Đoán Thể Áo Nghĩa</ThingName>
+      <Desc>Thể tu có thể đối tiến hành cảm ngộ học tập, lấy thu hoạch được mới bí thể tri thức.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tham Ngộ Áo Nghĩa</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_AnimalBox" sParam="Item">
+      <ThingName>Tinh Mỹ Đích Lung Tử</ThingName>
+      <Desc>Một cái chiếc lồng, bên trong chứa một con tỉ mỉ bồi dưỡng khai trí kỳ động vật.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_NormalAnimalBox" sParam="Item">
+      <ThingName>Giản Lậu Đích Lung Tử</ThingName>
+      <Desc>Một cái đơn sơ chiếc lồng, bên trong chứa một con khai trí kỳ động vật.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BodyAnimalBox" sParam="Item">
+      <ThingName>Lung Tử</ThingName>
+      <Desc>Một cái chiếc lồng, bên trong chứa một con khai trí kỳ động vật.</Desc>
+      <Item.FabaoSuffix>Hạp</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

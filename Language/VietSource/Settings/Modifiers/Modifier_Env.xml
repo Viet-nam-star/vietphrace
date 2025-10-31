@@ -1,0 +1,64 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BornComa">
+      <DisplayName>Hôn Mê</DisplayName>
+      <Desc>Lâm vào hôn mê.</Desc>
+    </Text>
+    <Text Name="FightPowerUp">
+      <DisplayName>Thực Lực Tăng Trường</DisplayName>
+      <Desc>Công kích cùng phòng ngự từ trên căn bản đạt được tăng lên</Desc>
+    </Text>
+    <Text Name="FightPowerUp_DiMu">
+      <DisplayName>Địa Mẫu Sát Khí</DisplayName>
+      <Desc>Trên mặt đất mẫu sát khí tác dụng dưới, thực lực đạt được tăng lên trên diện rộng.</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp">
+      <DisplayName>Huyền Thủy Chi Lực</DisplayName>
+      <Desc>Giao long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp">
+      <DisplayName>Sí Hỏa Chi Lực</DisplayName>
+      <Desc>Hung phượng linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp">
+      <DisplayName>Âm Dương Chi Lực</DisplayName>
+      <Desc>Chúc Long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp2">
+      <DisplayName>Huyền Thủy Chi Lực</DisplayName>
+      <Desc>Giao long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp3">
+      <DisplayName>Huyền Thủy Chi Lực</DisplayName>
+      <Desc>Giao long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp4">
+      <DisplayName>Huyền Thủy Chi Lực</DisplayName>
+      <Desc>Giao long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp2">
+      <DisplayName>Sí Hỏa Chi Lực</DisplayName>
+      <Desc>Hung phượng linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp3">
+      <DisplayName>Sí Hỏa Chi Lực</DisplayName>
+      <Desc>Hung phượng linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp2">
+      <DisplayName>Âm Dương Chi Lực</DisplayName>
+      <Desc>Chúc Long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp3">
+      <DisplayName>Âm Dương Chi Lực</DisplayName>
+      <Desc>Chúc Long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp4">
+      <DisplayName>Âm Dương Chi Lực</DisplayName>
+      <Desc>Chúc Long linh khí cùng công kích đề cao</Desc>
+    </Text>
+    <Text Name="Dan_LingTree">
+      <DisplayName>Linh Khí Cộng Minh</DisplayName>
+      <Desc>Cùng uẩn Linh Thụ bên trong linh khí sinh ra cộng minh, có thể đề cao linh khí tốc độ khôi phục.</Desc>
+    </Text>
+  </List>
+</Texts>

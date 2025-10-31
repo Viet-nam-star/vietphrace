@@ -1,0 +1,214 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Shit">
+      <DisplayName>Ác Xú</DisplayName>
+    </Text>
+    <Text Name="BurnScar">
+      <DisplayName>Năng Thương Thương Ba</DisplayName>
+    </Text>
+    <Text Name="Scar">
+      <DisplayName>Thương Ba</DisplayName>
+    </Text>
+    <Text Name="Osteodynia">
+      <DisplayName>Cốt Thống</DisplayName>
+    </Text>
+    <Text Name="DeformedSkeleton">
+      <DisplayName>Cơ Hình Cốt Cách</DisplayName>
+    </Text>
+    <Text Name="ViscusInjury">
+      <DisplayName>Tạng Phủ Cựu Tổn</DisplayName>
+    </Text>
+    <Text Name="Deaf">
+      <DisplayName>Nhĩ Tật</DisplayName>
+    </Text>
+    <Text Name="MeridianBlocking">
+      <DisplayName>Trệ Tắc</DisplayName>
+    </Text>
+    <Text Name="Palpitation">
+      <DisplayName>Tâm Quý</DisplayName>
+    </Text>
+    <Text Name="Poisoning1">
+      <DisplayName>Trung Độc ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Poisoning2">
+      <DisplayName>Trung Độc ( Trung )</DisplayName>
+    </Text>
+    <Text Name="Poisoning3">
+      <DisplayName>Trung Độc ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="BloodFreezing1">
+      <DisplayName>Ngưng Huyết Chứng ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="BloodFreezing2">
+      <DisplayName>Ngưng Huyết Chứng ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Cold1">
+      <DisplayName>Phong Tà ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Cold2">
+      <DisplayName>Phong Tà ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Fracture1">
+      <DisplayName>Khai Liệt</DisplayName>
+    </Text>
+    <Text Name="Fracture2">
+      <DisplayName>Chiết Đoạn</DisplayName>
+    </Text>
+    <Text Name="Fracture3">
+      <DisplayName>Toái Liệt</DisplayName>
+    </Text>
+    <Text Name="Fracture4">
+      <DisplayName>Phấn Toái</DisplayName>
+    </Text>
+    <Text Name="Fabao_CutOff">
+      <DisplayName>Trảm Đoạn</DisplayName>
+    </Text>
+    <Text Name="FightSkill_Disintegrate">
+      <DisplayName>Băng Toái</DisplayName>
+    </Text>
+    <Text Name="Corrosion">
+      <DisplayName>Hủ Thực</DisplayName>
+    </Text>
+    <Text Name="ForgLick">
+      <DisplayName>Thấp Đát Đát</DisplayName>
+    </Text>
+    <Text Name="Boil">
+      <DisplayName>Tiết Tử</DisplayName>
+    </Text>
+    <Text Name="Toothache">
+      <DisplayName>Nha Đông</DisplayName>
+    </Text>
+    <Text Name="Faint">
+      <DisplayName>Hôn Quyết</DisplayName>
+    </Text>
+    <Text Name="Hemorrhoids">
+      <DisplayName>Trĩ Sang</DisplayName>
+    </Text>
+    <Text Name="HemorrhoidsEX">
+      <DisplayName>Vĩnh Cửu Chi Trĩ</DisplayName>
+    </Text>
+    <Text Name="Frostbite1">
+      <DisplayName>Đống Thương ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Frostbite2">
+      <DisplayName>Đống Thương ( Trung )</DisplayName>
+    </Text>
+    <Text Name="Frostbite3">
+      <DisplayName>Đống Thương ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Scald1">
+      <DisplayName>Năng Thương ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Scald2">
+      <DisplayName>Năng Thương ( Trung )</DisplayName>
+    </Text>
+    <Text Name="Scald3">
+      <DisplayName>Năng Thương ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Bruise1">
+      <DisplayName>Ứ Thương ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Bruise2">
+      <DisplayName>Ứ Thương ( Trung )</DisplayName>
+    </Text>
+    <Text Name="Bruise3">
+      <DisplayName>Ứ Thương ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Infection">
+      <DisplayName>Ác Hóa Cảm Nhiễm</DisplayName>
+    </Text>
+    <Text Name="Cut1">
+      <DisplayName>Cát Liệt ( Khinh )</DisplayName>
+    </Text>
+    <Text Name="Cut2">
+      <DisplayName>Cát Liệt ( Trung )</DisplayName>
+    </Text>
+    <Text Name="Cut3">
+      <DisplayName>Cát Liệt ( Trọng )</DisplayName>
+    </Text>
+    <Text Name="Puncture">
+      <DisplayName>Xuyên Thứ</DisplayName>
+    </Text>
+    <Text Name="Fabao_Tear">
+      <DisplayName>Tê Toái</DisplayName>
+    </Text>
+    <Text Name="FightSkill_Evaporate">
+      <DisplayName>Chưng Phát</DisplayName>
+    </Text>
+    <Text Name="Deterioration">
+      <DisplayName>Phôi Biến</DisplayName>
+    </Text>
+    <Text Name="VisceralRupture">
+      <DisplayName>Phá Liệt</DisplayName>
+    </Text>
+    <Text Name="VisceralCut">
+      <DisplayName>Cát Liệt</DisplayName>
+    </Text>
+    <Text Name="Destroy">
+      <DisplayName>Tồi Hủy</DisplayName>
+    </Text>
+    <Text Name="Wound">
+      <DisplayName>Thương Khẩu</DisplayName>
+    </Text>
+    <Text Name="FrostbiteInside">
+      <DisplayName>Đống Thương</DisplayName>
+    </Text>
+    <Text Name="SnakeVenom">
+      <DisplayName>Xà Độc</DisplayName>
+    </Text>
+    <Text Name="DiseaseBreath">
+      <DisplayName>Dịch Bệnh Chi Tức</DisplayName>
+    </Text>
+    <Text Name="HolyJudgement">
+      <DisplayName>Linh Lực Xâm Nhiễm</DisplayName>
+    </Text>
+    <Text Name="FirebiteInside">
+      <DisplayName>Trung Thử</DisplayName>
+    </Text>
+    <Text Name="FoodDamage">
+      <DisplayName>Khuyết Thực</DisplayName>
+    </Text>
+    <Text Name="WaterDamage">
+      <DisplayName>Khuyết Thủy</DisplayName>
+    </Text>
+    <Text Name="GuanyinDamage">
+      <DisplayName>Cật Thổ</DisplayName>
+    </Text>
+    <Text Name="AbdominalDistention">
+      <DisplayName>Phúc Trướng</DisplayName>
+    </Text>
+    <Text Name="AbdominalPain">
+      <DisplayName>Phúc Thống</DisplayName>
+    </Text>
+    <Text Name="SysTooTired">
+      <DisplayName>Lao Luy Quá Độ</DisplayName>
+    </Text>
+    <Text Name="DevilBlood_LianHun">
+      <DisplayName>Luyện Hồn Chi Thống</DisplayName>
+    </Text>
+    <Text Name="Anaesthesia">
+      <DisplayName>Ma Túy</DisplayName>
+    </Text>
+    <Text Name="TEST_FULL">
+      <DisplayName>Trắc Thí Thương Hại</DisplayName>
+    </Text>
+    <Text Name="Puppet_Abrasion">
+      <DisplayName>Ma Tổn</DisplayName>
+    </Text>
+    <Text Name="SYS_LOST">
+      <DisplayName>Mô Tổ Di Thất</DisplayName>
+    </Text>
+    <Text Name="BloodFeed">
+      <DisplayName>Tinh Huyết</DisplayName>
+    </Text>
+    <Text Name="LsBiteLighty">
+      <DisplayName>Khinh Giảo</DisplayName>
+    </Text>
+    <Text Name="LsBite">
+      <DisplayName>Trọng Giảo</DisplayName>
+    </Text>
+    <Text Name="Pollinosis">
+      <DisplayName>Hoa Phấn Chứng</DisplayName>
+    </Text>
+  </List>
+</Texts>

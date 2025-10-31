@@ -1,0 +1,569 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Drink1">
+      <DisplayName>Hát Liễu Tạng Thủy</DisplayName>
+      <Desc>Uống nước thời điểm tựa hồ trông thấy có cái gì đang du động.</Desc>
+      <StoryDesc>Vừa bởi vì uống nước bẩn mà nôn khan hai lần</StoryDesc>
+    </Text>
+    <Text Name="Dan_Happiness">
+      <DisplayName>Phiêu Phiêu Dục Tiên</DisplayName>
+      <Desc>Cảm giác thể xác tinh thần cùng với buông lỏng, thật vui vẻ, cái gì đều không muốn làm.</Desc>
+      <StoryDesc>Nguyên nhân chính là cực độ vui vẻ mà mặt mũi tràn đầy hạnh phúc</StoryDesc>
+    </Text>
+    <Text Name="Eat1">
+      <DisplayName>Ác Tâm Đích Thực Vật</DisplayName>
+      <Desc>Những này thứ này có thể ăn sao? Vì cái gì ta không thể không ăn hết bọn chúng, thật buồn nôn a......</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn thứ gì mà buồn nôn</StoryDesc>
+    </Text>
+    <Text Name="Eat3">
+      <DisplayName>Vị Đồng Tước Chá</DisplayName>
+      <Desc>Thứ này hương vị thật sự là một trận tai nạn.</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn thứ gì mà khuôn mặt ngưng trọng</StoryDesc>
+    </Text>
+    <Text Name="Eat4">
+      <DisplayName>Cật Sinh Thực</DisplayName>
+      <Desc>Ăn sinh đồ ăn, thật sự là khó mà nuốt xuống.</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn sống nguyên liệu nấu ăn mà canh cánh trong lòng</StoryDesc>
+    </Text>
+    <Text Name="Eat5">
+      <DisplayName>Cật Thổ</DisplayName>
+      <Desc>Ta thật sự là quá đói, chỉ có thể ăn đất, lại nói ta còn có thể sống bao lâu?</Desc>
+      <StoryDesc>Nguyên nhân chính là đói bụng đến ăn đất mà lòng như tro nguội</StoryDesc>
+    </Text>
+    <Text Name="Eat6">
+      <DisplayName>Cật Bão Liễu</DisplayName>
+      <Desc>Ăn xong không tệ, rất no rất phong phú.</Desc>
+      <StoryDesc>Vừa bởi vì ăn cơm no mà đánh cái nấc</StoryDesc>
+    </Text>
+    <Text Name="Eat7">
+      <DisplayName>Gia Thường Tiện Phạn</DisplayName>
+      <Desc>Hương vị rất tuyệt, ăn rất thỏa mãn.</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn xong bữa việc nhà cơm mà mặt lộ vẻ thỏa mãn</StoryDesc>
+    </Text>
+    <Text Name="Eat8">
+      <DisplayName>Mỹ Thực</DisplayName>
+      <Desc>[TXT] Thật ăn quá ngon, ta cảm thấy rất hạnh phúc.</Desc>
+      <StoryDesc>Nguyên nhân chính là ăn vào mỹ thực mà một mặt hạnh phúc</StoryDesc>
+    </Text>
+    <Text Name="Eat9">
+      <DisplayName>Mỹ Vị Tuyệt Luân</DisplayName>
+      <Desc>[TXT] Thật là nhân gian đồ ăn a! Ta đã không nghĩ tu tiên rồi!</Desc>
+      <StoryDesc>Đang chìm ngâm ở vừa mới ăn vào trân tu món ngon bên trong</StoryDesc>
+    </Text>
+    <Text Name="Eat10">
+      <DisplayName>Thô Tháo Đích Thực Vật</DisplayName>
+      <Desc>Hôm nay ăn [TXT] Thật thô ráp, nếu như có thể ta không nghĩ lại ăn vật như vậy.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới ăn thô ráp mà bất mãn</StoryDesc>
+    </Text>
+    <Text Name="Eat11">
+      <DisplayName>Miễn Cường Đích Nhất Xan</DisplayName>
+      <Desc>Hôm nay ăn [TXT] Thật rất bình thường, muốn ăn điểm tốt hơn.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới ăn quá đơn giản mà có chút bất mãn đủ</StoryDesc>
+    </Text>
+    <Text Name="Eat12">
+      <DisplayName>Dã Thỉ</DisplayName>
+      <Desc>Ta đến cùng tạo cái gì nghiệt......</Desc>
+      <StoryDesc>Chính là bởi vì ăn phân mà ngẩn người</StoryDesc>
+    </Text>
+    <Text Name="Sleep1">
+      <DisplayName>Thụy Miên Sung Phái</DisplayName>
+      <Desc>Rất tốt một lần giấc ngủ, tinh lực dồi dào.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới ngủ ngon giấc mà tinh lực dồi dào</StoryDesc>
+    </Text>
+    <Text Name="Sleep2">
+      <DisplayName>Tố Ngạc Mộng</DisplayName>
+      <Desc>Làm ác mộng, ngủ không ngon......</Desc>
+      <StoryDesc>Nguyên nhân chính là làm một đêm ác mộng mà đầy mặt mệt mỏi</StoryDesc>
+    </Text>
+    <Text Name="Sleep8">
+      <DisplayName>Tố Mỹ Mộng</DisplayName>
+      <Desc>Làm mộng đẹp, thật bổng......</Desc>
+      <StoryDesc>Nguyên nhân chính là làm mộng đẹp mà một mặt dư vị</StoryDesc>
+    </Text>
+    <Text Name="Sleep3">
+      <DisplayName>Thụy Giác Bị Đả Nhiễu</DisplayName>
+      <Desc>Luôn cảm giác có cái gì ở chung quanh hoạt động, không có ngủ an tâm.</Desc>
+      <StoryDesc>Nguyên nhân chính là đi ngủ bị quấy rầy mà ngáp một cái</StoryDesc>
+    </Text>
+    <Text Name="Sleep4">
+      <DisplayName>Thụy Giác Giác Đắc Lãnh</DisplayName>
+      <Desc>Lạnh quá a, đông lạnh tỉnh nhiều lần, ngủ không ngon.</Desc>
+      <StoryDesc>Nguyên nhân chính là trời lạnh ngủ không ngon mà tinh thần không phấn chấn</StoryDesc>
+    </Text>
+    <Text Name="Sleep5">
+      <DisplayName>Thụy Giác Giác Đắc Nhiệt</DisplayName>
+      <Desc>Nóng quá a, nóng tỉnh nhiều lần, ngủ không ngon.</Desc>
+      <StoryDesc>Nguyên nhân chính là trời nóng ngủ không ngon mà tinh thần uể oải</StoryDesc>
+    </Text>
+    <Text Name="Sleep6">
+      <DisplayName>Thụy Tại Địa Thượng</DisplayName>
+      <Desc>Trên sàn nhà ngủ một đêm, cả người xương cốt muốn rời ra từng mảnh.</Desc>
+      <StoryDesc>Nguyên nhân chính là trên sàn nhà ngủ một đêm mà toàn thân đau nhức</StoryDesc>
+    </Text>
+    <Text Name="Sleep7">
+      <DisplayName>Thụy Tại Dã Ngoại</DisplayName>
+      <Desc>Ngủ ở dã ngoại, một đêm lo lắng hãi hùng, ngủ không được ngon giấc.</Desc>
+      <StoryDesc>Nguyên nhân chính là tại dã ngoại đi ngủ mà âm thầm phàn nàn</StoryDesc>
+    </Text>
+    <Text Name="Work">
+      <DisplayName>Hữu Thú Đích Công Tác</DisplayName>
+      <Desc>[TXT] Tốt thú vị, để cho người ta thích thú.</Desc>
+      <StoryDesc>Chính là bởi vì vừa rồi làm thú vị công việc mà thỏa mãn</StoryDesc>
+    </Text>
+    <Text Name="FavoriteWork">
+      <DisplayName>Si Mê Đích Công Tác</DisplayName>
+      <Desc>[TXT] Thật có ý tứ, đắm chìm trong đó hoàn toàn không phát hiện được thời gian trôi qua.</Desc>
+      <StoryDesc>Chính là bởi vì vừa rồi làm si mê công việc mà vẫn chưa thỏa mãn</StoryDesc>
+    </Text>
+    <Text Name="SocialContact9">
+      <DisplayName>Bị Trị Dũ</DisplayName>
+      <Desc>Bị [TXT] Ôn nhu hòa tan, cảm thấy rất chữa trị</Desc>
+      <StoryDesc>Vừa mới bị người nào đó ôn nhu chữa trị</StoryDesc>
+    </Text>
+    <Text Name="SocialContact14">
+      <DisplayName>Biểu Bạch Bị Cự Tuyệt</DisplayName>
+      <Desc>Hướng [TXT] Thổ lộ, bị cự tuyệt, thật là khó chịu.</Desc>
+      <StoryDesc>Còn đắm chìm trong thổ lộ thất bại trong thống khổ</StoryDesc>
+    </Text>
+    <Text Name="SocialContact15">
+      <DisplayName>Thành Vi Tình Lữ</DisplayName>
+      <Desc>Cùng [TXT] Trở thành tình lữ, cảm thấy thật hạnh phúc.</Desc>
+      <StoryDesc>Còn đắm chìm trong thổ lộ thành công trong hạnh phúc</StoryDesc>
+    </Text>
+    <Text Name="Death1">
+      <DisplayName>Hữu Nhân Tử Vong</DisplayName>
+      <Desc>Có người chết, cảm thấy có chút bi thương.</Desc>
+      <StoryDesc>Nguyên nhân chính là sinh mệnh mất đi mà hơi có đau thương</StoryDesc>
+    </Text>
+    <Text Name="Death2">
+      <DisplayName>Đồng Môn Khứ Thế</DisplayName>
+      <Desc>Có một cái đồng môn chết, rất khó chịu......</Desc>
+      <StoryDesc>Nguyên nhân chính là đồng môn mất đi mà khổ sở</StoryDesc>
+    </Text>
+    <Text Name="Death3">
+      <DisplayName>Bằng Hữu Khứ Thế</DisplayName>
+      <Desc>[TXT]... Ngươi làm sao lại đi, hoài niệm chúng ta ở chung thời gian...</Desc>
+      <StoryDesc>Vừa bởi vì nhớ tới qua đời bằng hữu mà lau lau nước mắt</StoryDesc>
+    </Text>
+    <Text Name="Death4">
+      <DisplayName>Ái Nhân Khứ Thế</DisplayName>
+      <Desc>Vì cái gì! Thượng thiên tại sao muốn đối với ta như vậy...... Thật thống khổ......[TXT]...... Ta rất nhớ ngươi</Desc>
+      <StoryDesc>Vừa bởi vì nhớ tới qua đời người yêu mà thống khổ vạn phần</StoryDesc>
+    </Text>
+    <Text Name="Death5">
+      <DisplayName>Sủng Vật Tử Vong</DisplayName>
+      <Desc>Ta đáng yêu [TXT], ngươi bồi ta lâu như vậy, rốt cục vẫn là cách ta mà đi.</Desc>
+      <StoryDesc>Bởi vì yêu sủng qua đời mà mười phần hoài niệm</StoryDesc>
+    </Text>
+    <Text Name="Death6">
+      <DisplayName>Thân Nhân Khứ Thế</DisplayName>
+      <Desc>Ta [TXT] Qua đời, cái này khiến ta rất cảm thấy cô độc cùng khổ sở.</Desc>
+      <StoryDesc>Đang chìm ngâm ở thân nhân qua đời bi thương bên trong</StoryDesc>
+    </Text>
+    <Text Name="Death7">
+      <DisplayName>Địch Nhân Tử Vong</DisplayName>
+      <Desc>[TXT] Tên đáng chết này, rốt cục chết.</Desc>
+      <StoryDesc>Đang vì địch nhân tử vong mà vỗ tay tỏ ý vui mừng</StoryDesc>
+    </Text>
+    <Text Name="Death8">
+      <DisplayName>Đồng Môn Khứ Thế</DisplayName>
+      <Desc>Ta [TXT] Vĩnh viễn rời đi chúng ta..</Desc>
+      <StoryDesc>Chính là bởi vì đồng môn qua đời mà cảm thấy bi thống không thôi</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice1">
+      <DisplayName>Đột Phá Biên Duyên</DisplayName>
+      <Desc>Ta cảm thấy cảnh giới của ta sắp đột phá!</Desc>
+      <StoryDesc>Nguyên nhân chính là tu luyện tới phá quan biên giới mà tràn ngập nhiệt tình</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice2">
+      <DisplayName>Đột Phá Thành Công</DisplayName>
+      <Desc>Đột phá thành công, tu vi lại tiến một bước, rất vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là đột phá cảnh giới mà đắc chí vừa lòng</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice3">
+      <DisplayName>Đột Phá Thất Bại</DisplayName>
+      <Desc>Tiếc nuối, cảnh giới đột phá thất bại......</Desc>
+      <StoryDesc>Nguyên nhân chính là đột phá cảnh giới thất bại mà tiếc nuối</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice4">
+      <DisplayName>Thiên Kiếp Tương Lâm</DisplayName>
+      <Desc>Ta cảm thấy thiên kiếp của ta sắp xảy ra, thấp thỏm.</Desc>
+      <StoryDesc>Nguyên nhân chính là đứng trước thiên kiếp mà có vẻ hơi lo lắng bất an</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice5">
+      <DisplayName>Độ Kiếp Thành Công</DisplayName>
+      <Desc>Độ kiếp thành công!</Desc>
+      <StoryDesc>Nguyên nhân chính là độ kiếp thành công mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="TaoismPractice6">
+      <DisplayName>Độ Kiếp Thất Bại</DisplayName>
+      <Desc>Ngô...... Độ kiếp thất bại, tổn thất nặng nề.........</Desc>
+      <StoryDesc>Nguyên nhân chính là độ kiếp thất bại mà lòng như tro nguội</StoryDesc>
+    </Text>
+    <Text Name="MakeArt">
+      <DisplayName>Nghệ Thuật Phẩm</DisplayName>
+      <Desc>Làm ra một kiện tác phẩm nghệ thuật, đây là tâm huyết của ta!</Desc>
+      <StoryDesc>Chính là bởi vì làm ra một kiện tinh phẩm mà hài lòng gật đầu</StoryDesc>
+    </Text>
+    <Text Name="Health1">
+      <DisplayName>Thụ Thương Liễu</DisplayName>
+      <Desc>Thụ thương, đau quá......</Desc>
+      <StoryDesc>Chính là bởi vì thụ thương mà nhếch nhếch khóe miệng</StoryDesc>
+    </Text>
+    <Text Name="Health2">
+      <DisplayName>Sinh Bệnh Liễu</DisplayName>
+      <Desc>Ngã bệnh, thật là khó chịu......</Desc>
+      <StoryDesc>Nguyên nhân chính là sinh bệnh mà đầy mặt đắng chát</StoryDesc>
+    </Text>
+    <Text Name="Health3">
+      <DisplayName>Tàn Tật Liễu</DisplayName>
+      <Desc>Tàn tật...... Cảm thấy tiền đồ một mảnh ảm đạm......</Desc>
+      <StoryDesc>Nguyên nhân chính là trở thành tàn tật mà sắc mặt u ám</StoryDesc>
+    </Text>
+    <Text Name="SeeSomething1">
+      <DisplayName>Khán Đáo Thi Thể</DisplayName>
+      <Desc>Ta nhìn thấy một cái thi thể đặt ở dễ thấy vị trí.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới nhìn thấy thi thể mà khó chịu</StoryDesc>
+    </Text>
+    <Text Name="SeeSomething2">
+      <DisplayName>Khán Đáo Huyết Tích</DisplayName>
+      <Desc>Một vũng máu... Không thoải mái...</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới nhìn thấy đầy đất vết máu mà mặt lộ vẻ không nhanh</StoryDesc>
+    </Text>
+    <Text Name="NotBury">
+      <DisplayName>Một Hữu Mai Táng</DisplayName>
+      <Desc>Chúng ta không thể thể diện mai táng [TXT].</Desc>
+      <StoryDesc>Nguyên nhân chính là qua đời đồng môn không có bị thích đáng an táng mà oán thầm không thôi</StoryDesc>
+    </Text>
+    <Text Name="SayHi">
+      <DisplayName>Đả Chiêu Hô</DisplayName>
+      <Desc>Cùng [TXT] Lên tiếng chào.</Desc>
+      <StoryDesc>Mới vừa cùng người nào đó lên tiếng chào</StoryDesc>
+    </Text>
+    <Text Name="AfterTalk">
+      <DisplayName>Liêu Thiên</DisplayName>
+      <Desc>Cùng [TXT] Hàn huyên nói chuyện phiếm, cái này thật rất không tệ.</Desc>
+      <StoryDesc>Mới vừa cùng người hàn huyên sẽ trời, nhìn qua tâm tình không tệ</StoryDesc>
+    </Text>
+    <Text Name="DeepTalk">
+      <DisplayName>Đàm Tâm</DisplayName>
+      <Desc>Cùng [TXT] Nói chuyện tâm sự sự tình, trong lòng thoải mái hơn.</Desc>
+      <StoryDesc>Mới vừa cùng người nói chuyện tâm sự, tựa hồ rất có xúc động</StoryDesc>
+    </Text>
+    <Text Name="Neglect">
+      <DisplayName>Đãi Mạn</DisplayName>
+      <Desc>Cùng [TXT] Nói hai câu nói, [IT] Tựa hồ mặc kệ ta, vừa vặn ta cũng lười lý [IT].</Desc>
+      <StoryDesc>Nguyên nhân chính là mới vừa rồi bị lãnh đạm mà nói nhỏ</StoryDesc>
+    </Text>
+    <Text Name="Quarrel">
+      <DisplayName>Sảo Giá</DisplayName>
+      <Desc>Cùng [TXT] Đại sảo một khung, thật rất giận.</Desc>
+      <StoryDesc>Đang vì vừa rồi cãi nhau mà đầy bụng tức giận</StoryDesc>
+    </Text>
+    <Text Name="Insult">
+      <DisplayName>Vũ Nhục</DisplayName>
+      <Desc>Bị [TXT] Vũ nhục, trong lòng rất khó chịu.</Desc>
+      <StoryDesc>Đang vì mới vừa rồi bị vũ nhục mà canh cánh trong lòng</StoryDesc>
+    </Text>
+    <Text Name="SayHiFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Hàn huyên một chút, nhưng là không biết vì cái gì song phương đều không hiểu động hỏa khí, kết quả đánh một trận, thật sự là hỏng bét.</Desc>
+      <StoryDesc>Chính là bởi vì vừa rồi đánh nhau cảm thấy không hiểu thấu</StoryDesc>
+    </Text>
+    <Text Name="AfterTalkFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Hàn huyên nói chuyện phiếm, nhưng là không biết vì cái gì song phương đều không hiểu động hỏa khí, kết quả đánh một trận, thật sự là hỏng bét.</Desc>
+      <StoryDesc>Chính là bởi vì vừa rồi đánh nhau cảm thấy không hiểu thấu</StoryDesc>
+    </Text>
+    <Text Name="DeepTalkFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Nói chuyện tâm sự bên trong lời nói, nhưng là chúng ta lại phát sinh kịch liệt khác nhau, cuối cùng thậm chí động thủ. Cái này thật rất thương cảm tình.</Desc>
+      <StoryDesc>Đang vì vừa rồi động thủ cảm thấy âm thầm hối hận</StoryDesc>
+    </Text>
+    <Text Name="NeglectFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Nói hai câu, nhưng là chúng ta khinh mạn thái độ chọc giận đối phương, nhịn không được động thủ đánh một trận.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa rồi đánh nhau mà nhỏ giọng chửi mắng</StoryDesc>
+    </Text>
+    <Text Name="QuarrelFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Phát sinh cãi vã, đã không hài lòng, chỉ có thể động thủ giải quyết vấn đề.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa rồi đánh nhau mà nhỏ giọng chửi mắng</StoryDesc>
+    </Text>
+    <Text Name="InsultFight">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Ta cùng [TXT] Lẫn nhau vũ nhục đối phương, loại này không có giáo dục gia hỏa chỉ có thể dùng nắm đấm giáo dục.</Desc>
+      <StoryDesc>Chính xoa bị đánh bộ vị cũng lớn tiếng mắng</StoryDesc>
+    </Text>
+    <Text Name="Fighting">
+      <DisplayName>Đả Giá</DisplayName>
+      <Desc>Cùng [TXT] Đánh một trận, [IT] Thật là tên hỗn đản.</Desc>
+      <StoryDesc>Chính xoa bị đánh bộ vị cũng nhỏ giọng mắng</StoryDesc>
+    </Text>
+    <Text Name="BuildBody">
+      <DisplayName>Thân Thể Trọng Tố</DisplayName>
+      <Desc>Thân thể của ta khôi phục, ha ha</Desc>
+      <StoryDesc>Còn ở vào bởi vì thân thể tàn tật bị tái tạo trong hưng phấn</StoryDesc>
+    </Text>
+    <Text Name="FailInLove">
+      <DisplayName>Luân Hãm</DisplayName>
+      <Desc>Ta yêu [TXT], cảm giác này chân kỳ diệu</Desc>
+      <StoryDesc>Chính là bởi vì yêu đương mà cười ngây ngô</StoryDesc>
+    </Text>
+    <Text Name="SleepWithWhat">
+      <DisplayName>Tao Cao Đích An Bài</DisplayName>
+      <Desc>Ta không thể cùng người kia ngủ ở cùng một chỗ</Desc>
+      <StoryDesc>Chính là bởi vì tối hôm qua hỏng bét dừng chân an bài mà tức giận không thôi</StoryDesc>
+    </Text>
+    <Text Name="StayWithGood">
+      <DisplayName>Hạnh Phúc</DisplayName>
+      <Desc>Thích cùng [TXT] Ở cùng một chỗ</Desc>
+      <StoryDesc>Chính dư vị mới vừa rồi cùng thích người cùng một chỗ cảm giác</StoryDesc>
+    </Text>
+    <Text Name="SleepWithSpouse">
+      <DisplayName>Ôn Tồn</DisplayName>
+      <Desc>Cùng [TXT] Ở cùng một chỗ</Desc>
+      <StoryDesc>Nguyên nhân chính là nhớ tới người yêu mà lộ ra hạnh phúc mỉm cười</StoryDesc>
+    </Text>
+    <Text Name="SleepWithLover">
+      <DisplayName>Tu Sáp</DisplayName>
+      <Desc>Cùng [TXT] Ở cùng một chỗ</Desc>
+      <StoryDesc>Chính là bởi vì nhớ tới người yêu mà có chút không có ý tứ</StoryDesc>
+    </Text>
+    <Text Name="FoundOrganization1">
+      <DisplayName>Môn Phái Kiến Lập</DisplayName>
+      <Desc>Chúng ta ẩn cư ở này, tị thế tu hành, hơn nữa còn tu hành có thành tựu, thành lập mình tiểu môn phái. Đó là cái rất không tệ bắt đầu.</Desc>
+      <StoryDesc>Chính là bởi vì thành lập môn phái mà phấn chấn</StoryDesc>
+    </Text>
+    <Text Name="FoundOrganization2">
+      <DisplayName>Môn Phái Tráng Đại</DisplayName>
+      <Desc>Chúng ta môn phái cũng dần dần hiển lộ ra thanh danh, cái này thật rất không dễ dàng. Để chúng ta đem hắn tiếp tục kinh doanh lớn mạnh.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhớ tới môn phái khuếch trương mà ma quyền sát chưởng</StoryDesc>
+    </Text>
+    <Text Name="FoundOrganization3">
+      <DisplayName>Động Thiên Lạc Thành</DisplayName>
+      <Desc>Đây là thuộc về chính chúng ta động Thiên Tiên cảnh.</Desc>
+      <StoryDesc>Nguyên nhân chính là môn phái trở thành động thiên phúc địa mà tự hào</StoryDesc>
+    </Text>
+    <Text Name="BeSchoolMaster">
+      <DisplayName>Thành Vi Chưởng Môn</DisplayName>
+      <Desc>Ta nhất định sẽ dẫn mọi người bước lên tiên đồ.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa nhậm chức chưởng môn mà hồng quang đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="INeedTrousersM">
+      <DisplayName>Nhu Yếu Khố Tử</DisplayName>
+      <Desc>Môn phái liền cái quần đều không có?</Desc>
+      <StoryDesc>Chính là bởi vì không có quần xuyên mà mặt mũi tràn đầy vẻ giận dữ</StoryDesc>
+    </Text>
+    <Text Name="INeedClothesF">
+      <DisplayName>Nhu Yếu Y Phục</DisplayName>
+      <Desc>A! Vì cái gì ta không có mặc quần áo?/ Che ngực</Desc>
+      <StoryDesc>Chính là bởi vì không có y phục mặc mà mặt mũi tràn đầy xấu hổ giận dữ</StoryDesc>
+    </Text>
+    <Text Name="INeedTrousersF">
+      <DisplayName>Nhu Yếu Khố Tử</DisplayName>
+      <Desc>A! Vì cái gì ta không có...?/ Che mặt</Desc>
+      <StoryDesc>Chính là bởi vì không có quần xuyên mà mặt mũi tràn đầy xấu hổ giận dữ</StoryDesc>
+    </Text>
+    <Text Name="Kick1">
+      <DisplayName>Hữu Nhân Bị Khu Trục</DisplayName>
+      <Desc>Có người bị khu trục.</Desc>
+      <StoryDesc>Chính là bởi vì có người bị trục xuất môn phái mà có chút khổ sở</StoryDesc>
+    </Text>
+    <Text Name="Kick2">
+      <DisplayName>Đồng Môn Bị Khu Trục</DisplayName>
+      <Desc>Một cái đồng môn bị khu trục, rất tiếc nuối</Desc>
+      <StoryDesc>Chính là bởi vì đồng môn bị khu trục mà bất mãn</StoryDesc>
+    </Text>
+    <Text Name="Kick3">
+      <DisplayName>Bằng Hữu Bị Khu Trục</DisplayName>
+      <Desc>Các ngươi đang làm gì? Tại sao muốn để cho ta [TXT] Rời đi?</Desc>
+      <StoryDesc>Chính là bởi vì hảo hữu bị trục xuất môn phái mà mặt mũi tràn đầy không thể tin</StoryDesc>
+    </Text>
+    <Text Name="Kick4">
+      <DisplayName>Ái Nhân Bị Khu Trục</DisplayName>
+      <Desc>Các ngươi đang làm gì? Tại sao muốn để cho ta [TXT] Rời đi?</Desc>
+      <StoryDesc>Chính là bởi vì người yêu bị trục xuất môn phái mà giận không kềm được</StoryDesc>
+    </Text>
+    <Text Name="Kick5">
+      <DisplayName>Thân Nhân Bị Khu Trục</DisplayName>
+      <Desc>Các ngươi đang làm gì? Tại sao muốn để cho ta [TXT] Rời đi?</Desc>
+      <StoryDesc>Chính là bởi vì thân nhân bị trục xuất môn phái mà tức giận</StoryDesc>
+    </Text>
+    <Text Name="Kick6">
+      <DisplayName>Sư Môn Bị Khu Trục</DisplayName>
+      <Desc>Ta [TXT] Bị ép rời đi, nhất định là nơi nào xảy ra vấn đề.</Desc>
+      <StoryDesc>Nguyên nhân chính là đồng môn bị trục xuất môn phái mà tức giận bất bình</StoryDesc>
+    </Text>
+    <Text Name="Kick7">
+      <DisplayName>Cừu Nhân Bị Khu Trục</DisplayName>
+      <Desc>[TXT] Bị đuổi đi sao? Ha ha ha</Desc>
+      <StoryDesc>Nguyên nhân chính là cừu nhân bị trục xuất môn phái mà vui vẻ ra mặt</StoryDesc>
+    </Text>
+    <Text Name="Defection1">
+      <DisplayName>Hữu Nhân Bạn Đào</DisplayName>
+      <Desc>Có người phản bội chạy trốn đi ra ngoài phái, đây thật là......</Desc>
+      <StoryDesc>Chính là bởi vì có người phản bội chạy trốn đi ra ngoài phái mà buồn bực</StoryDesc>
+    </Text>
+    <Text Name="Defection2">
+      <DisplayName>Thân Nhân Bạn Đào</DisplayName>
+      <Desc>Ta [TXT] Phản bội chạy trốn ra cửa phái, vì sao lại dạng này......</Desc>
+      <StoryDesc>Chính là bởi vì thân nhân phản bội chạy trốn đi ra ngoài phái mà kinh sợ</StoryDesc>
+    </Text>
+    <Text Name="Defection3">
+      <DisplayName>Bằng Hữu Bạn Đào</DisplayName>
+      <Desc>Ta [TXT] Phản bội chạy trốn ra cửa phái, vì sao lại dạng này......</Desc>
+      <StoryDesc>Chính là bởi vì bằng hữu phản bội chạy trốn đi ra ngoài phái mà kinh sợ</StoryDesc>
+    </Text>
+    <Text Name="Defection4">
+      <DisplayName>Ái Nhân Bạn Đào</DisplayName>
+      <Desc>Ta [TXT] Phản bội chạy trốn ra cửa phái, vì sao lại dạng này......</Desc>
+      <StoryDesc>Chính là bởi vì bằng hữu phản bội chạy trốn đi ra ngoài phái mà một mặt không thể tin được</StoryDesc>
+    </Text>
+    <Text Name="Defection5">
+      <DisplayName>Cừu Nhân Bạn Đào</DisplayName>
+      <Desc>[TXT] Chạy? Coi như hắn thức thời.</Desc>
+      <StoryDesc>Chính là bởi vì cừu nhân phản bội chạy trốn đi ra ngoài phái mà ma quyền sát chưởng</StoryDesc>
+    </Text>
+    <Text Name="DiscontentMood">
+      <DisplayName>Bất Mãn</DisplayName>
+      <Desc>Đối với hiện tại sinh hoạt ít nhiều có chút bất mãn......</Desc>
+      <StoryDesc>Chính là bởi vì đối hiện trạng bất mãn mà nét mặt đầy vẻ giận dữ</StoryDesc>
+    </Text>
+    <Text Name="Mood_BasePracticeAchievements1">
+      <DisplayName>Trúc Cơ Tiểu Thành</DisplayName>
+      <Desc>Mỗi ngày rèn luyện tựa hồ có hiệu quả...... Ta cảm thấy thân thể so với quá khứ khỏe mạnh chút!</Desc>
+      <StoryDesc>Chính là bởi vì trúc cơ tiểu thành mà hưng phấn</StoryDesc>
+    </Text>
+    <Text Name="Mood_BasePracticeAchievements2">
+      <DisplayName>Trúc Cơ Hữu Thành</DisplayName>
+      <Desc>Mỗi ngày rèn luyện là có hiệu quả, ta cảm thấy thân thể so với quá khứ khỏe mạnh rất nhiều, làm việc cũng càng dễ dàng.</Desc>
+      <StoryDesc>Chính là bởi vì trúc cơ có thành tựu mà phấn chấn</StoryDesc>
+    </Text>
+    <Text Name="BecomeDisciple">
+      <DisplayName>Tân Thế Giới</DisplayName>
+      <Desc>Đạp lên con đường tu tiên</Desc>
+      <StoryDesc>Chính là bởi vì mở ra tu tiên chi môn mà đắc chí vừa lòng</StoryDesc>
+    </Text>
+    <Text Name="SeeGod">
+      <DisplayName>Mục Đổ Phi Thăng</DisplayName>
+      <Desc>Tận mắt thấy có người phi thăng giới này, có thụ cổ vũ.</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy có người phi thăng giới này mà ở trong lòng thầm hạ quyết tâm</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing1">
+      <DisplayName>Kinh Lịch Khả Phạ Đích Sự</DisplayName>
+      <Desc>Trên người ta phát sinh đáng sợ sự tình, hắn tại sao có thể đối với ta như vậy.</Desc>
+      <StoryDesc>Chính là bởi vì vừa mới phát sinh đáng sợ sự tình mà hoảng sợ</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing2">
+      <DisplayName>Mục Đổ Khả Phạ Đích Sự</DisplayName>
+      <Desc>Mắt thấy [TXT] Trên thân phát sinh đáng sợ sự tình.</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy phát sinh đáng sợ sự tình mà lo lắng hãi hùng</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing3">
+      <DisplayName>Vi Bằng Hữu Nan Quá</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Trên thân phát sinh đáng sợ sự tình, thật lo lắng.</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy bằng hữu trên thân phát sinh đáng sợ sự tình mà giận lại sợ</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing4">
+      <DisplayName>Vi Ái Nhân Nan Quá</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Trên thân phát sinh đáng sợ sự tình, thật lo lắng.</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy người yêu trên thân phát sinh đáng sợ sự tình mà giận lại sợ</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing5">
+      <DisplayName>Vi Thân Nhân Nan Quá</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Trên thân phát sinh đáng sợ sự tình, sao có thể dạng này?</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy thân nhân trên thân phát sinh đáng sợ sự tình mà giận lại sợ</StoryDesc>
+    </Text>
+    <Text Name="TerribleThing6">
+      <DisplayName>Mục Đổ Khả Phạ Đích Sự</DisplayName>
+      <Desc>Mắt thấy một kiện chuyện rất đáng sợ.</Desc>
+      <StoryDesc>Chính là bởi vì mắt thấy phát sinh đáng sợ sự tình mà lo lắng</StoryDesc>
+    </Text>
+    <Text Name="NiceThing1">
+      <DisplayName>Tiên Pháp</DisplayName>
+      <Desc>Ta bị thi triển tiên pháp. Thật kỳ diệu</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới bị thi triển kỳ diệu tiên thuật mà dư vị</StoryDesc>
+    </Text>
+    <Text Name="NiceThing1_1">
+      <DisplayName>Mỹ Diệu Đích Thể Nghiệm</DisplayName>
+      <Desc>Ta kinh lịch một lần thể nghiệm khó quên, tư vị này quá mỹ diệu.</Desc>
+      <StoryDesc>Nguyên nhân chính là vừa mới bị thi triển kỳ diệu tiên thuật mà si mê lưu luyến</StoryDesc>
+    </Text>
+    <Text Name="NiceThing2">
+      <DisplayName>Mục Đổ Thần Thông</DisplayName>
+      <Desc>Mắt thấy [TXT] Bị thi triển tiên pháp, thật hâm mộ.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhìn thấy người khác bị thi triển tiên thuật mà ghen tị</StoryDesc>
+    </Text>
+    <Text Name="NiceThing2_1">
+      <DisplayName>Mục Đổ Thần Kỳ</DisplayName>
+      <Desc>Mắt thấy có người thi triển tiên pháp, thật thần kỳ.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhìn thấy tiên nhân thi pháp mà ước mơ</StoryDesc>
+    </Text>
+    <Text Name="NiceThing3">
+      <DisplayName>Vi Bằng Hữu Khai Tâm</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Bị tiên pháp lọt mắt xanh, thật vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhìn thấy bằng hữu bị thi triển tiên thuật mà vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="NiceThing4">
+      <DisplayName>Vi Ái Nhân Khai Tâm</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Bị tiên pháp lọt mắt xanh, thật thật tuyệt.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhìn thấy người yêu bị thi triển tiên thuật mà vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="NiceThing5">
+      <DisplayName>Vi Thân Nhân Khai Tâm</DisplayName>
+      <Desc>Mắt thấy ta [TXT] Bị tiên pháp lọt mắt xanh, cảm thấy cao hứng.</Desc>
+      <StoryDesc>Nguyên nhân chính là nhìn thấy thân nhân bị thi triển tiên thuật mà vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="Mood_LingStone">
+      <DisplayName>Linh Khí Cộng Minh</DisplayName>
+      <Desc>Cùng linh khí nước sữa hòa nhau cảm giác thật tuyệt.</Desc>
+      <StoryDesc>Chính là bởi vì tại linh khí nồng đậm bên trong tu luyện mà một mặt thư sướng</StoryDesc>
+    </Text>
+    <Text Name="Mood_LingStone1">
+      <DisplayName>Thâm Độ Linh Khí Cộng Minh</DisplayName>
+      <Desc>Cùng linh khí nước sữa hòa nhau cảm giác thật tuyệt.</Desc>
+      <StoryDesc>Chính là bởi vì tại linh khí nồng đậm bên trong tu luyện mà một mặt thư sướng</StoryDesc>
+    </Text>
+    <Text Name="Mood_Equipment_Fun">
+      <DisplayName>Hữu Thú Đích Ngoạn Cụ</DisplayName>
+      <Desc>Tùy thân mang cái nhỏ đồ chơi, không có việc gì chơi đùa còn thật thú vị.</Desc>
+      <StoryDesc>Chính có chút hăng hái chơi lấy một cái nhỏ đồ chơi</StoryDesc>
+    </Text>
+    <Text Name="Mood_PracticeFoodScanty">
+      <DisplayName>Tinh Nguyên Bất Túc</DisplayName>
+      <Desc>Tinh nguyên không đủ, không cách nào tu luyện.</Desc>
+      <StoryDesc>Nguyên nhân chính là tinh nguyên không đủ không cách nào tu luyện mà buồn rầu</StoryDesc>
+    </Text>
+    <Text Name="SeeBodyPuppet">
+      <DisplayName>Hữu Điểm Sấm Nhân</DisplayName>
+      <Desc>Ta xem một cái đáng sợ đồ vật, nó còn đang động!</Desc>
+      <StoryDesc>Chính là bởi vì vừa trông thấy cái gì linh dị sự vật mà cảm thấy có chút làm người ta sợ hãi</StoryDesc>
+    </Text>
+    <Text Name="Illusion1">
+      <DisplayName>Hạnh Phúc Huyễn Giác</DisplayName>
+      <Desc>Oa, thế giới chân kỳ diệu!</Desc>
+      <StoryDesc>Nhìn thấy mỹ diệu sự vật, người khác không cách nào biết được</StoryDesc>
+    </Text>
+    <Text Name="Illusion2">
+      <DisplayName>Khả Phạ Huyễn Giác</DisplayName>
+      <Desc>Ách, thật là buồn nôn!</Desc>
+      <StoryDesc>Nhìn thấy chuyện quỷ dị vật, người khác không cách nào biết được</StoryDesc>
+    </Text>
+    <Text Name="BeResurrection">
+      <DisplayName>Phục Hoạt</DisplayName>
+      <Desc>Ta sống lại! Ha ha!</Desc>
+      <StoryDesc>Còn ở vào phục sinh trong vui sướng</StoryDesc>
+    </Text>
+    <Text Name="PaoZhang1">
+      <DisplayName>Hữu Thú Đích Yên Hoa</DisplayName>
+      <Desc>Cái đồ chơi này coi như không tệ, nhìn qua rất đẹp.</Desc>
+      <StoryDesc>Đắm chìm trong thú vị pháo hoa bên trong</StoryDesc>
+    </Text>
+    <Text Name="PaoZhang2">
+      <DisplayName>Thái Ác Tâm Liễu</DisplayName>
+      <Desc>Oa! Thật là buồn nôn!</Desc>
+      <StoryDesc>Đắm chìm trong kịch liệt buồn nôn bên trong</StoryDesc>
+    </Text>
+  </List>
+</Texts>

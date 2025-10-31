@@ -1,0 +1,118 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Gong_3_1">
+      <Prefix>Yêu độc</Prefix>
+      <Suffix>Nha</Suffix>
+      <Desc>Đem Song Nha rèn luyện, làm cho mang lên độc tố ăn mòn chi khí, am hiểu đánh tan người tu hành Linh Khí Hộ Thuẫn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể tính công kích có thể</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể công kích tỉ lệ chính xác</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_2">
+      <Prefix>Yêu ảnh Liệt Phong</Prefix>
+      <Suffix>Vĩ</Suffix>
+      <Desc>Đem đuôi dài rèn luyện đến nỗi cánh tay sai sử, nhưng đoạn ảnh liệt không, giỏi về trấn áp pháp bảo.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể tính công kích có thể</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể pháp bảo trấn áp tỉ lệ</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_3">
+      <Prefix>Động Hư</Prefix>
+      <Suffix>Trảo</Suffix>
+      <Desc>Đem bốn trảo rèn luyện đến sắc bén vô song, một khi luyện thành, uy năng nhưng xuyên thủng hư không, thay nhau sử xuất làm cho không người nào có thể tránh né.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Bên trong bức đề cao bí thể công kích tỉ lệ chính xác</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trên diện rộng đề cao bí thể công kích tỉ lệ chính xác</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_4">
+      <Prefix>Lăng Tiêu</Prefix>
+      <Suffix>Đạp</Suffix>
+      <Desc>Uy lực vô cùng bí thể, lấy âm dương chi lực luyện vào thân thể, nghe đồn thời viễn cổ yêu tộc đại thánh dùng cái này đạp nát Lăng Tiêu, quét ngang chư tiên nhà vô địch, bởi vậy gọi tên.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_5">
+      <Prefix>Ngàn mang yêu</Prefix>
+      <Suffix>Tông</Suffix>
+      <Desc>Lấy bí pháp rèn luyện cái cổ bộ cứng rắn tông, lấy thật khí thôi động thuận tiện giống như ngàn vạn ngân mang bắn chụm mà ra, chuyên phá hộ thể cương khí.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_6">
+      <Prefix>Thực cốt</Prefix>
+      <Suffix>Thần Phong</Suffix>
+      <Desc>Lấy bí pháp rèn luyện cánh chim, có thể phát ra có mãnh liệt ăn mòn lực thật khí, am hiểu xuyên thấu Linh Khí Hộ Thuẫn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_7">
+      <Prefix>Hồn thiên yêu</Prefix>
+      <Suffix>Giáp</Suffix>
+      <Desc>Đem toàn thân da lông rèn luyện vì liền thành một khối, có thể chống đỡ ngự quanh thân xâm hại.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Vô cùng lớn lượng đề cao bí thể phòng ngự xác suất thành công</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_8">
+      <Prefix>Yêu ngự</Prefix>
+      <Suffix>Huyền Lân</Suffix>
+      <Desc>Đem thân thể cơ bắp tiến hóa thành cùng loại vảy rồng tồn tại, mười phần am hiểu chống cự cường đại xung kích.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản trung lượng đề cao bí thể cứng cỏi</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Đại lượng đề cao bí thể phòng ngự xác suất thành công</Levels.1.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_9">
+      <Prefix>Vạn hóa</Prefix>
+      <Suffix>Vũ Y</Suffix>
+      <Desc>Nghe đồn Khổng Tước Yêu Thánh truyền lại hộ thân bí thể, lấy vạn hóa chi lực rèn luyện lông vũ, diệu dụng vô tận.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản bên trên đại lượng đề cao bí thể cứng cỏi \n Đại lượng đề cao bí thể pháp bảo trấn áp tỉ lệ</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản bên trên đại lượng đề cao bí thể cứng cỏi \n Đại lượng đề cao bí thể pháp bảo trấn áp tỉ lệ</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể phòng ngự xác suất thành công</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_10">
+      <Prefix>Thái hư yêu</Prefix>
+      <Suffix>Thức</Suffix>
+      <Desc>Lấy vô thượng yêu lực rèn luyện đại não, cô đọng thái hư yêu biết. Dùng cái này rèn luyện nhưng có hiệu đề cao rèn luyện hiệu quả, nếu là rèn luyện đại não, càng có thể làm đại não phát sinh dị biến, khai phát ra toàn thân khí quan tiến hóa tiềm lực.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Tập được rèn luyện pháp: Thái hư yêu biết</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_11">
+      <Prefix>Vạn thú về</Prefix>
+      <Suffix>Tức</Suffix>
+      <Desc>Tập hợp vạn thú hô hấp thổ nạp ảo diệu, cuối cùng tu thành bí thể. Có thể trên diện rộng đề cao thật khí sức khôi phục.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể thật khí khôi phục</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể thật khí khôi phục</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể thật khí khôi phục</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_12">
+      <Prefix>Định tinh</Prefix>
+      <Suffix>Vĩ</Suffix>
+      <Desc>Đường lối sáng tạo bí thể chi pháp, lấy thủ pháp đặc biệt rèn luyện cái đuôi, làm cho có hô ứng Chu Thiên Tinh Đấu lực lượng, trên diện rộng đề cao Luyện Thể giả cân bằng lực, tiếp theo tăng lên toàn cục độ chính xác.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công \n Đại lượng đề cao Luyện Thể giả tất cả bí thể pháp bảo trấn áp tỉ lệ \n Đại lượng đề cao Luyện Thể giả tất cả toàn cục trốn tránh suất</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

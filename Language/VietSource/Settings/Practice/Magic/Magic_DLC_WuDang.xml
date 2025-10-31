@@ -1,0 +1,17 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LsCalmHeart">
+      <DisplayName>Tĩnh Tâm Nạp Khí</DisplayName>
+      <Desc>Đối một cái phe bạn nhân vật phóng thích, khiến cho trong vòng ba ngày không cần ăn uống nước, cũng sẽ không mệt nhọc, nhưng di động biến chậm chạp.</Desc>
+    </Text>
+    <Text Name="LsShapeshift">
+      <DisplayName>Già Thiên Đạo Ý</DisplayName>
+      <Desc>Trì hoãn một cái phe bạn nhân vật Hóa Hình Thiên Kiếp, nhưng cần tiêu hao thọ nguyên.</Desc>
+    </Text>
+    <Text Name="LsLingWater">
+      <DisplayName>Tiên Thiên Linh Thổ</DisplayName>
+      <Desc>Lấy tự thân trưởng thành cùng dinh dưỡng làm đại giới, chung quanh đem một phiến khu vực hóa thành linh thổ, nhưng sẽ làm chung quanh đều hóa thành phổ thông thuỷ vực.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+  </List>
+</Texts>

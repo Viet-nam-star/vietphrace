@@ -1,0 +1,122 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobCloseTo">
+      <DisplayName>Kháo Cận</DisplayName>
+    </Text>
+    <Text Name="JobMoveToBed">
+      <DisplayName>Hưu Dưỡng</DisplayName>
+    </Text>
+    <Text Name="JobDemonLoseSoul">
+      <DisplayName>Ngũ Cảm Phong Bế</DisplayName>
+    </Text>
+    <Text Name="JobDemonClaustrophobia">
+      <DisplayName>U Bế</DisplayName>
+    </Text>
+    <Text Name="JobDemonWail">
+      <DisplayName>Đỗng Khốc</DisplayName>
+    </Text>
+    <Text Name="JobDemonBlank">
+      <DisplayName>Mang Nhiên</DisplayName>
+    </Text>
+    <Text Name="JobObtainThing">
+      <DisplayName>Hoạch Thủ</DisplayName>
+    </Text>
+    <Text Name="JobEatItem">
+      <DisplayName>Cật Đông Tây</DisplayName>
+    </Text>
+    <Text Name="JobEquipItem">
+      <DisplayName>Trang Bị</DisplayName>
+    </Text>
+    <Text Name="JobFaceIdle">
+      <DisplayName>Giao Hỗ</DisplayName>
+    </Text>
+    <Text Name="JobFighting">
+      <DisplayName>Chiến Đấu Trung</DisplayName>
+    </Text>
+    <Text Name="JobFight">
+      <DisplayName>Chiến Đấu</DisplayName>
+    </Text>
+    <Text Name="JobFightDriver">
+      <DisplayName>Chiến Đấu Trung</DisplayName>
+    </Text>
+    <Text Name="JobZhenFighting">
+      <DisplayName>Chiến Đấu Trung</DisplayName>
+    </Text>
+    <Text Name="JobBodyFighting">
+      <DisplayName>Chiến Đấu Trung</DisplayName>
+    </Text>
+    <Text Name="JobLeaveMap">
+      <DisplayName>Ly Khai</DisplayName>
+    </Text>
+    <Text Name="JobWaitHelp">
+      <DisplayName>Lộ Nhân</DisplayName>
+    </Text>
+    <Text Name="JobTalk">
+      <DisplayName>Giao Tế</DisplayName>
+    </Text>
+    <Text Name="JobSimpleAction">
+      <DisplayName>Hành Vi</DisplayName>
+    </Text>
+    <Text Name="JobWalkerHelp">
+      <DisplayName>Bang Trợ</DisplayName>
+    </Text>
+    <Text Name="JobAlarmbell">
+      <DisplayName>Cảnh Chung</DisplayName>
+    </Text>
+    <Text Name="JobMoveTo">
+      <DisplayName>Di Động Đáo</DisplayName>
+    </Text>
+    <Text Name="JobMoveThingTo">
+      <DisplayName>Bàn Vận</DisplayName>
+    </Text>
+    <Text Name="JobYSSleep">
+      <DisplayName>Trầm Thụy</DisplayName>
+    </Text>
+    <Text Name="JobWaitCMD">
+      <DisplayName>Đẳng Hậu Mệnh Lệnh</DisplayName>
+    </Text>
+    <Text Name="JobRobItem">
+      <DisplayName>Thưởng Đoạt</DisplayName>
+    </Text>
+    <Text Name="JobZhenStart">
+      <DisplayName>Kết Trận</DisplayName>
+    </Text>
+    <Text Name="JobStayInZhen">
+      <DisplayName>Vận Chuyển Trận Pháp</DisplayName>
+    </Text>
+    <Text Name="JobRebuildZhen">
+      <DisplayName>Biến Trận</DisplayName>
+    </Text>
+    <Text Name="JobPerformWithBuilding">
+      <DisplayName>Công Tác</DisplayName>
+    </Text>
+    <Text Name="JobPerformFree">
+      <DisplayName>Nhàn Cuống</DisplayName>
+    </Text>
+    <Text Name="JobTryTalk">
+      <DisplayName>Giao Lưu</DisplayName>
+    </Text>
+    <Text Name="JobGotoAndStay">
+      <DisplayName>Tiền Vãng</DisplayName>
+      <Desc>Tiền Vãng</Desc>
+    </Text>
+    <Text Name="JobJGTunShi">
+      <DisplayName>Tinh Quái Thôn Phệ</DisplayName>
+    </Text>
+    <Text Name="JobJGRevival">
+      <DisplayName>Tố Thể Tô Tỉnh</DisplayName>
+    </Text>
+    <Text Name="JobYsThink">
+      <DisplayName>Tư Khảo</DisplayName>
+    </Text>
+    <Text Name="JobStudyThing">
+      <DisplayName>Quan Sát</DisplayName>
+    </Text>
+    <Text Name="JobYsToHuman">
+      <DisplayName>Giác Tỉnh Linh Trí</DisplayName>
+    </Text>
+    <Text Name="JobGoFishing">
+      <DisplayName>Thùy Điếu</DisplayName>
+    </Text>
+  </List>
+</Texts>

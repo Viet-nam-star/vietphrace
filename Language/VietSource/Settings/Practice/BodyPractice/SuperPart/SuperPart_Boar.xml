@@ -1,0 +1,18 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Boar_1">
+      <Prefix>Huyết thần</Prefix>
+      <Suffix>Tông</Suffix>
+      <Desc>Trư yêu thiên phú truyền lại chi bí thể, lấy bí pháp rèn luyện chỗ cổ vừa tông, một khi luyện thành, liền có thể bám vào đến mình bất luận cái gì công kích, đề cao tất cả bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả tất cả bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Boar_2">
+      <Prefix>Động diệt chi</Prefix>
+      <Suffix>Nha</Suffix>
+      <Desc>Trư yêu thiên phú truyền lại chi bí thể, đem phá diệt chi lực bám vào đến duệ răng phía trên, một kích phía dưới có xuyên thủng hết thảy uy năng.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Lượng lớn đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

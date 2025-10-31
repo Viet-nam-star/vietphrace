@@ -1,0 +1,40 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Wall" sParam="Building">
+      <ThingName>Tường</ThingName>
+      <Desc>Cơ bản kiến trúc kết cấu, có thể cùng ngọn núi cùng một chỗ làm thành phong bế phòng ốc. Gian phòng nhỏ nhất cần 3 Cách, lớn nhất không thể vượt qua 400 Cách.</Desc>
+    </Text>
+    <Text Name="Barrier2" sParam="Building">
+      <ThingName>Sách Lan</ThingName>
+      <Desc>Dùng để chia cắt khu vực giản dị tảng đá hoặc là kim loại lan can, không cách nào làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="Barrier" sParam="Building">
+      <ThingName>Sách Lan</ThingName>
+      <Desc>Dùng để chia cắt khu vực giản dị làm bằng gỗ lan can, không cách nào làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="Door" sParam="Building">
+      <ThingName>Môn</ThingName>
+      <Desc>Cơ bản kết cấu kiến trúc, có thể cung cấp người ra vào gian phòng.\n( Cùng phương hướng lại dính liền nhau môn coi là một cái cửa )</Desc>
+    </Text>
+    <Text Name="Door_SpringFestival" sParam="Building">
+      <ThingName>Môn</ThingName>
+      <Desc>Cơ bản kết cấu kiến trúc, có thể cung cấp người ra vào gian phòng. Trương thiếp chữ Phúc, tăng thêm vui mừng khí tức.\n( Cùng phương hướng lại dính liền nhau môn coi là một cái cửa )</Desc>
+    </Text>
+    <Text Name="Door_WanYao" sParam="Building">
+      <ThingName>Môn</ThingName>
+      <Desc>Cơ bản kết cấu kiến trúc, có thể cung cấp người ra vào gian phòng. Điêu khắc có dị thú đầu lâu, tăng thêm hung sát chi khí.\n( Cùng phương hướng lại dính liền nhau môn coi là một cái cửa )</Desc>
+    </Text>
+    <Text Name="Firecracker" sParam="Building">
+      <ThingName>Yên Hoa - Long Ca</ThingName>
+      <Desc>Tràn ngập vui mừng pháo hoa, nhóm lửa sau sẽ dẫn đốt chung quanh ba cách gần nhất pháo hoa. Nghe nói đương đồng thời có 9 Cái pháo hoa tại dưới bầu trời đêm châm ngòi lúc, có thể sẽ có thần kỳ sự tình phát sinh.</Desc>
+    </Text>
+    <Text Name="HideDoor" sParam="Building">
+      <ThingName>Nhập Khẩu</ThingName>
+      <Desc>Gần như chỉ ở biên tập hình thức hạ có thể thấy được</Desc>
+    </Text>
+    <Text Name="AirWall" sParam="Building">
+      <ThingName>Không Khí Tường</ThingName>
+      <Desc>Gần như chỉ ở biên tập hình thức hạ có thể thấy được</Desc>
+    </Text>
+  </List>
+</Texts>

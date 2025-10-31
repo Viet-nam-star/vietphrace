@@ -1,0 +1,74 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="TerrainBase">
+      <DisplayName>Địa Tiêu Cơ Sở</DisplayName>
+      <StoryDesc>Trên đường</StoryDesc>
+    </Text>
+    <Text Name="Null">
+      <DisplayName>Vô</DisplayName>
+    </Text>
+    <Text Name="Soil">
+      <DisplayName>Thổ Địa</DisplayName>
+      <StoryDesc>Tùng bách chi bên cạnh, lục ấm phía dưới</StoryDesc>
+    </Text>
+    <Text Name="Soil_Sand">
+      <DisplayName>Sa Địa</DisplayName>
+      <StoryDesc>Trên cát vàng</StoryDesc>
+    </Text>
+    <Text Name="Mud">
+      <DisplayName>Nê Địa</DisplayName>
+      <StoryDesc>Vũng bùn bên trong, nước bùn phía trên</StoryDesc>
+    </Text>
+    <Text Name="BlackB">
+      <DisplayName>Hư Không</DisplayName>
+      <StoryDesc>Hư không bên trong</StoryDesc>
+    </Text>
+    <Text Name="WetLand">
+      <DisplayName>Thấp Địa</DisplayName>
+      <StoryDesc>Vũng bùn bên trong, vùng đất ngập nước phía trên</StoryDesc>
+    </Text>
+    <Text Name="FertileSoil">
+      <DisplayName>Ốc Thổ</DisplayName>
+      <StoryDesc>Tùng bách chi bên cạnh, lục ấm phía dưới</StoryDesc>
+    </Text>
+    <Text Name="StoneLand">
+      <DisplayName>Nham Thạch Địa Biểu</DisplayName>
+      <StoryDesc>Vách núi bên bờ, gập ghềnh trên sơn đạo</StoryDesc>
+    </Text>
+    <Text Name="SandLand">
+      <DisplayName>Sa Địa</DisplayName>
+      <StoryDesc>Vách núi bên bờ, gập ghềnh trên sơn đạo</StoryDesc>
+    </Text>
+    <Text Name="LingSoil">
+      <DisplayName>Linh Thổ</DisplayName>
+      <StoryDesc>Linh tú chỗ, linh khí vờn quanh bên trong</StoryDesc>
+    </Text>
+    <Text Name="DepthDepthWater">
+      <DisplayName>Thâm Thủy</DisplayName>
+    </Text>
+    <Text Name="DepthWater">
+      <DisplayName>Thâm Thủy</DisplayName>
+    </Text>
+    <Text Name="YunHai">
+      <DisplayName>Vân Hải</DisplayName>
+    </Text>
+    <Text Name="ShallowWater">
+      <DisplayName>Thiển Thủy</DisplayName>
+      <StoryDesc>Ven hồ dưới cây, Tú Thủy chi bên cạnh</StoryDesc>
+    </Text>
+    <Text Name="BloodWater">
+      <DisplayName>Huyết Thủy</DisplayName>
+      <StoryDesc>Bình thường đến từ đồ sát sinh vật</StoryDesc>
+    </Text>
+    <Text Name="DepthBloodWater">
+      <DisplayName>Thâm Huyết Thủy</DisplayName>
+    </Text>
+    <Text Name="LingWater">
+      <DisplayName>Linh Thủy</DisplayName>
+      <StoryDesc>Ven hồ dưới cây, Tú Thủy chi bên cạnh</StoryDesc>
+    </Text>
+    <Text Name="Sand">
+      <DisplayName>Sa Địa</DisplayName>
+    </Text>
+  </List>
+</Texts>

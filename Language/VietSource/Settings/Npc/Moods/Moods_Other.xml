@@ -1,0 +1,129 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Happy1">
+      <DisplayName>Đột Nhiên Tiểu Cao Hưng</DisplayName>
+      <Desc>Không biết vì cái gì, đột nhiên có chút ít cao hứng.</Desc>
+      <StoryDesc>Chính cao hứng hừ phát khúc</StoryDesc>
+    </Text>
+    <Text Name="Happy2">
+      <DisplayName>Đột Nhiên Ngận Khai Tâm</DisplayName>
+      <Desc>Không hiểu rất vui vẻ, tâm tình tốt.</Desc>
+      <StoryDesc>Chính vui vẻ cười to</StoryDesc>
+    </Text>
+    <Text Name="Happy3">
+      <DisplayName>Đột Nhiên Tiểu Nan Quá</DisplayName>
+      <Desc>Không biết vì cái gì, đột nhiên có chút ít khổ sở.</Desc>
+      <StoryDesc>Không biết vì cái gì, sắc mặt có chút khổ sở</StoryDesc>
+    </Text>
+    <Text Name="Happy4">
+      <DisplayName>Đột Nhiên Ngận Tự Tang</DisplayName>
+      <Desc>Đột nhiên cảm thấy rất uể oải, hết thảy tựa hồ cũng tại xấu đi.</Desc>
+      <StoryDesc>Không biết vì cái gì, nhìn qua mười phần uể oải</StoryDesc>
+    </Text>
+    <Text Name="Happy5">
+      <DisplayName>Đột Nhiên Đích Tiêu Trầm</DisplayName>
+      <Desc>Đột nhiên cảm thấy mình không còn gì khác......</Desc>
+      <StoryDesc>Không biết vì cái gì, nhìn qua âm u đầy tử khí</StoryDesc>
+    </Text>
+    <Text Name="Happy6">
+      <DisplayName>Đột Nhiên Đích Cổ Vũ</DisplayName>
+      <Desc>Đột nhiên tràn ngập đấu chí, cảm thấy tâm tình rất tuyệt.</Desc>
+      <StoryDesc>Không biết vì cái gì, nhìn qua tràn ngập đấu chí</StoryDesc>
+    </Text>
+    <Text Name="Happen1">
+      <DisplayName>Mạc Danh Đích Tình Tự</DisplayName>
+      <Desc>Đột nhiên bị một điểm không biết mùi vị cảm xúc vờn quanh......</Desc>
+      <StoryDesc>Sắc mặt rất phức tạp, không biết đang suy nghĩ gì</StoryDesc>
+    </Text>
+    <Text Name="Happen2">
+      <DisplayName>Mạc Danh Đích Tình Tự</DisplayName>
+      <Desc>Đột nhiên cảm thấy giống như từ thế giới cô lập ra...... Tốt cô độc.</Desc>
+      <StoryDesc>Mặt mũi tràn đầy cô đơn, giống như rất cô độc</StoryDesc>
+    </Text>
+    <Text Name="Happen3">
+      <DisplayName>Kỳ Quái Đích Cảm Giác</DisplayName>
+      <Desc>Ta luôn cảm thấy có người trong bóng tối chú ý ta......</Desc>
+      <StoryDesc>Luôn cảm thấy có người bí mật quan sát, sắc mặt kinh nghi bất định</StoryDesc>
+    </Text>
+    <Text Name="Happen4">
+      <DisplayName>Huyễn Thính</DisplayName>
+      <Desc>Có ai tại nói chuyện với ta a? Luôn cảm thấy có người ở bên tai nói cái gì, nghe không rõ...... Thật là phiền</Desc>
+      <StoryDesc>Luôn cảm thấy có người nói với mình, sắc mặt rất kém cỏi</StoryDesc>
+    </Text>
+    <Text Name="Magic1">
+      <DisplayName>Mạc Danh Tâm Tình Hảo</DisplayName>
+      <Desc>Không có chút nào lý do tâm tình tốt.</Desc>
+      <StoryDesc>Không biết nghĩ đến cái gì, một mặt vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="Magic2">
+      <DisplayName>Cự Đại Bi Thống</DisplayName>
+      <Desc>Không có chút nào lý do cực độ bi thống.</Desc>
+      <StoryDesc>Không biết chuyện gì xảy ra, mười phần bi thống</StoryDesc>
+    </Text>
+    <Text Name="ZhenkongJie">
+      <DisplayName>Chân Không Kiếp</DisplayName>
+      <Desc>Cảm giác bị tâm tình móc sạch</Desc>
+      <StoryDesc>Nguyên nhân chính là thân ở chân không kiếp trung mà cảm thấy bất an</StoryDesc>
+    </Text>
+    <Text Name="FengShui1">
+      <DisplayName>Phong Thủy Ngận Hảo</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ rất tốt, gần nhất giống như thượng thiên phù hộ, ngủ ngon, cùng người chung quanh ở chung cũng rất vui vẻ.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ tốt mà mặt mày tỏa sáng</StoryDesc>
+    </Text>
+    <Text Name="FengShui2">
+      <DisplayName>Phong Thủy Lương Hảo</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ không tệ, cảm giác gần đây rất hài lòng, đồng môn cũng đều rất thân mật.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ không tệ mà hồng quang đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="FengShui3">
+      <DisplayName>Phong Thủy Bất Giai</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ không tốt, gần đây tựa như là mệnh phạm Thái Tuế, ngủ cũng ngủ không ngon, cảm giác tất cả mọi người tại nhằm vào ta.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ chênh lệch mà sắc mặt ảm đạm</StoryDesc>
+    </Text>
+    <Text Name="FengShui4">
+      <DisplayName>Phong Thủy Ngận Soa</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ rất tồi tệ, cảm giác gần đây lão thiên gia đều đang cùng ta đối nghịch, không nỡ ngủ làm ác mộng, làm gì đều không thuận, xem ai đều không vừa mắt.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ quá kém mà thần sắc ảm đạm</StoryDesc>
+    </Text>
+    <Text Name="FengShui5">
+      <DisplayName>Phong Thủy Lược Soa</DisplayName>
+      <Desc>Gian phòng của ta phong thuỷ chẳng ra sao cả, ta cảm thấy có điểm gì là lạ, làm việc cũng hầu như cảm thấy khó chịu.</Desc>
+      <StoryDesc>Nguyên nhân chính là gian phòng phong thuỷ không tốt lắm mà nhíu mày</StoryDesc>
+    </Text>
+    <Text Name="Tool_PerfectWorld">
+      <DisplayName>Mỹ Hảo Thế Giới</DisplayName>
+      <Desc>Đắm chìm trong mỹ hảo thế giới trong chuyện xưa, cảm thấy mười phần thú vị.</Desc>
+      <StoryDesc>Nguyên nhân chính là du ngoạn mỹ hảo thế giới mà cảm thấy mười phần thỏa mãn</StoryDesc>
+    </Text>
+    <Text Name="Mood_Tool_LunHui_QiYuan">
+      <DisplayName>Kỳ Nguyện Chi Lực</DisplayName>
+      <Desc>Cảm nhận được cầu nguyện chi tâm lực lượng, tâm tình thư sướng.</Desc>
+      <StoryDesc>Nguyên nhân chính là cầu nguyện chi tâm lực lượng mà cảm thấy vui vẻ</StoryDesc>
+    </Text>
+    <Text Name="Dan_LunHui1">
+      <DisplayName>Bị Cảm Động</DisplayName>
+      <Desc>Bị đoạn này ký ức cảm động, có chút thỏa mãn, lại có chút thất vọng mất mát.</Desc>
+      <StoryDesc>Nguyên nhân chính là đắm chìm trong tinh đồ lấp lánh cố sự bên trong mà có chút thất vọng mất mát</StoryDesc>
+    </Text>
+    <Text Name="Mood_Item_Laxative">
+      <DisplayName>Hồn Thân Hư Thoát</DisplayName>
+      <Desc>Cảm thấy toàn thân hư thoát, có chút khó chịu</Desc>
+      <StoryDesc>Nguyên nhân chính là tiêu chảy mà cảm giác hết sức thống khổ</StoryDesc>
+    </Text>
+    <Text Name="Mood_LunHui_ShiYi">
+      <DisplayName>Hưởng Thụ Hiện Tại</DisplayName>
+      <Desc>Quên quá khứ sự tình, chỉ hưởng thụ hiện tại.</Desc>
+      <StoryDesc>Chính tràn đầy phấn khởi chuẩn bị cái gì</StoryDesc>
+    </Text>
+    <Text Name="Mood_LunHui_XinNian">
+      <DisplayName>Tín Niệm</DisplayName>
+      <Desc>Ta tự có ta tin tưởng vững chắc chi đạo, không vì ngoại vật chỗ nhiễu.</Desc>
+      <StoryDesc>Đang bị tín niệm cổ vũ</StoryDesc>
+    </Text>
+    <Text Name="Mood_GreenBrothel">
+      <DisplayName>Hảo Tâm Tình</DisplayName>
+      <Desc>Vừa mới phóng thích qua bản thân, tâm tình thư sướng.</Desc>
+      <StoryDesc>Đi qua lục lâu phường, cảm giác tâm tình tốt cực kỳ.</StoryDesc>
+    </Text>
+  </List>
+</Texts>

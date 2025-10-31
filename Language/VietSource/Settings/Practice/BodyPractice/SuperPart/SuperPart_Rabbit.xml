@@ -1,0 +1,22 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Rabbit_1">
+      <Prefix>Đỏ ngọc</Prefix>
+      <Suffix>Đồng</Suffix>
+      <Desc>Thỏ yêu chi thiên phú bí thể, lấy chân hỏa rèn luyện hai mắt, lại lấy Mộc sinh Hỏa, tạ lá gan chi mộc khí thôi phát, làm cho có thông diệu tinh huyền chi công. Tu tới tinh thâm thậm chí nhưng tra thiên địa nguyên khí nhỏ bé chi biến.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác \n Chút ít đề cao Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Chút ít đề cao Luyện Thể giả tất cả bí thể pháp bảo trấn áp tỉ lệ \n Chút ít đề cao Luyện Thể giả tất cả bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Chút ít đề cao Luyện Thể giả thổ nạp hiệu suất</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Rabbit_2">
+      <Prefix>Trèo lên mây</Prefix>
+      <Suffix>Thối</Suffix>
+      <Desc>Thỏ yêu thiên phú bí thể, lấy bí pháp rèn luyện lỗ tai cùng hai chân, làm cho sinh ra trong minh minh liên hệ. Một khi phát giác nguy cơ, liền có thể mau lẹ đào thoát.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả toàn cục trốn tránh suất</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

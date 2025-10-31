@@ -1,0 +1,42 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="RockBlockBase" sParam="Item">
+      <Item.FabaoSuffix>Thạch,Ấn,Bi,Giác,Khuê,Khuyết,Trấn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BrownRockBlock" sParam="Item">
+      <ThingName>Tông Thạch Chuyên</ThingName>
+      <Desc>Tông thạch cắt chém thành tấm gạch, mười phần phổ biến, có thể hữu hiệu hơn dùng để tiến hành chế tác, chỉ là mỹ quan độ rất kém cỏi.</Desc>
+      <Item.BeMaterial.NamePrefix>Tông Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_GrayRockBlock" sParam="Item">
+      <ThingName>Hôi Thạch Chuyên</ThingName>
+      <Desc>Đá xám cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác, mỹ quan độ rất bình thường.</Desc>
+      <Item.BeMaterial.NamePrefix>Hôi Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_MarbleBlock" sParam="Item">
+      <ThingName>Đại Lý Thạch Chuyên</ThingName>
+      <Desc>Đá cẩm thạch cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác. Hoa văn tương đối mỹ quan.</Desc>
+      <Item.BeMaterial.NamePrefix>Đại Lý Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_JadeBlock" sParam="Item">
+      <ThingName>Ngọc Thạch Chuyên</ThingName>
+      <Desc>Ngọc thạch cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Ngọc Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SkyStoneBlock" sParam="Item">
+      <ThingName>Thiên Trụ Thạch Chuyên</ThingName>
+      <Desc>Cột trụ trời cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Thiên Trụ Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingStoneBlock" sParam="Item">
+      <ThingName>Linh Thạch Chuyên</ThingName>
+      <Desc>Linh thạch cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingCrystalBlock" sParam="Item">
+      <ThingName>Linh Tinh Chuyên</ThingName>
+      <Desc>Linh Tinh cắt chém thành tấm gạch, có thể hữu hiệu hơn dùng để tiến hành chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Tinh</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,323 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="DanBase" sParam="Item">
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BasePracticeDrug" sParam="Item">
+      <ThingName>Trúc Cơ Đan</ThingName>
+      <Desc>Tiên gia người tu hành luyện chế đan dược, có thể điều chỉnh thể nội ngũ khí, kích hoạt thân thể tiềm lực, tại trong vòng hai mươi tư canh giờ tạm thời đề cao thần thức, căn cốt, ngộ tính các 3 Thành. Dồng phục ngoại môn đệ tử dùng thì có thể cực lớn xúc tiến trúc cơ tiến độ.</Desc>
+    </Text>
+    <Text Name="Item_Dan_JingYuan" sParam="Item">
+      <ThingName>Tinh Nguyên Đan</ThingName>
+      <Desc>Tại 7 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Item_Dan_JingYuan2" sParam="Item">
+      <ThingName>Tham Chi Cửu Khiếu Hoàn</ThingName>
+      <Desc>Tại 14 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Item_Dan_JingYuan3" sParam="Item">
+      <ThingName>Huyết Kiệt Tán</ThingName>
+      <Desc>Tại 28 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Ling" sParam="Item">
+      <ThingName>Tụ Linh Đan</ThingName>
+      <Desc>Giàu có linh khí đan dược, phục dụng có thể khôi phục 3000 Linh khí, cũng tại 6 Canh giờ bên trong gia tốc linh khí khôi phục. Kết Đan kỳ trở lên mới có thể phục dụng, nếu không có thể sẽ không chịu nổi dược tính thụ thương, thậm chí tử vong.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Ling2" sParam="Item">
+      <ThingName>Tử Dương Đan</ThingName>
+      <Desc>Toàn thân tím đậm đan hoàn, phục dụng nhưng khôi phục đại lượng linh khí, cũng tăng lên linh khí hạn mức cao nhất. Nhiều lần nuốt vào, tăng lên linh khí hạn mức cao nhất hiệu quả sẽ từ từ giảm xuống. Kim Đan kỳ trở lên mới có thể phục dụng, nếu không có thể sẽ không chịu nổi dược tính thụ thương, thậm chí tử vong.</Desc>
+    </Text>
+    <Text Name="Item_Dan_PracticeRate" sParam="Item">
+      <ThingName>Hoàng Đình Đan</ThingName>
+      <Desc>Lấy Lang Gia quả, thanh tâm cỏ luyện thành đan dược, có thể khiến người tinh thần như điện, lúc này bình cảnh đột phá xác suất đề cao gấp đôi, tiếp tục hai mươi bốn canh giờ. Nhiều lần nuốt vào, dược hiệu sẽ từ từ giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_Dan_PracticeSpeed" sParam="Item">
+      <ThingName>Hoàng Nha Đan</ThingName>
+      <Desc>Lấy chu quả luyện chế đan dược, có thể đề cao tốc độ tu luyện ba thành, tiếp tục mười hai canh giờ.</Desc>
+    </Text>
+    <Text Name="Item_Dan_CalmDown" sParam="Item">
+      <ThingName>Thanh Tâm Đan</ThingName>
+      <Desc>Lấy thanh tâm cỏ, hàn tinh cát luyện thành đan dược, có thể ổn định tâm cảnh.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Happiness" sParam="Item">
+      <ThingName>Cực Nhạc Đan</ThingName>
+      <Desc>Có thể tại trong hai ngày cảm thấy vui vẻ đan dược, nhưng là ăn về sau biết làm việc hiệu suất sẽ giảm xuống năm thành.</Desc>
+    </Text>
+    <Text Name="Item_Dan_NoHunger" sParam="Item">
+      <ThingName>Ẩm Khí Đan</ThingName>
+      <Desc>Dùng ăn uống khí đan, tại trong vòng hai ngày thu hoạch được uống khí năng lực, tự động hồi phục ẩm thực độ.</Desc>
+    </Text>
+    <Text Name="Item_Dan_NoHunger2" sParam="Item">
+      <ThingName>Tịch Cốc Đan</ThingName>
+      <Desc>Dùng ăn Tích Cốc đan, tại trong vòng hai ngày sẽ không đói.</Desc>
+    </Text>
+    <Text Name="Item_Dan_NoHunger1" sParam="Item">
+      <ThingName>Binh Lương Hoàn</ThingName>
+      <Desc>Sau khi phục dụng có thể bổ sung dinh dưỡng, cũng giảm xuống đói tốc độ cùng mệt nhọc tốc độ, tiếp tục hai ngày.</Desc>
+    </Text>
+    <Text Name="Item_Dan_LostSoul" sParam="Item">
+      <ThingName>Nhiếp Thần Đan</ThingName>
+      <Desc>Rất cơ sở kim thạch đan phương, sau khi phục dụng sẽ ức chế đại não hoạt tính, làm cho lâm vào hôn mê chi Trung Tam Thiên ba đêm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_DredgeQi1" sParam="Item">
+      <ThingName>Thông Mạch Tán</ThingName>
+      <Desc>Lấy nhân sâm chi thảo điều phối thuốc bột, có thể thông trải qua sống mạch, chữa trị có đánh dấu linh loại hình tổn thương.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_DredgeQi" sParam="Item">
+      <ThingName>Lý Khí Đan</ThingName>
+      <Desc>Có thể sắp xếp như ý thể nội lộn xộn chi khí đan dược, nhưng có hiệu chữa trị có đánh dấu linh loại hình tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Dan_WuLingSan" sParam="Item">
+      <ThingName>Ngũ Linh Tán</ThingName>
+      <Desc>Có thể hóa giải có đánh dấu Kim Mộc Thủy Hỏa Thổ loại hình nội môn thương thế, nhưng là hiệu quả chậm chạp.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_CureJinDamage" sParam="Item">
+      <ThingName>Canh Kim Vạn Hóa Hoàn</ThingName>
+      <Desc>Trong nháy mắt hóa giải có đánh dấu mộc loại hình nội môn tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Dan_CureMuDamage" sParam="Item">
+      <ThingName>Bích Xuân Đan</ThingName>
+      <Desc>Trong nháy mắt hóa giải có đánh dấu thổ loại hình nội môn tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Dan_CureShuiDamage" sParam="Item">
+      <ThingName>Thiên Nhất Thừa Khí Tán</ThingName>
+      <Desc>Trong nháy mắt hóa giải có đánh dấu hỏa loại hình nội môn tổn thương.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_CureHuoDamage" sParam="Item">
+      <ThingName>Hỏa Chân Đan</ThingName>
+      <Desc>Trong nháy mắt hóa giải có đánh dấu kim loại hình nội môn tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Dan_CureTuDamage" sParam="Item">
+      <ThingName>Định Khôn Đan</ThingName>
+      <Desc>Trong nháy mắt hóa giải có đánh dấu thủy loại hình nội môn tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_Dan_CureFiveElementDamage" sParam="Item">
+      <ThingName>Ngũ Phương Hóa Thương Đan</ThingName>
+      <Desc>Có thể hóa giải có đánh dấu Kim Mộc Thủy Hỏa Thổ loại hình nội môn thương thế, hiệu quả trị liệu tương đối nhanh.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Restore" sParam="Item">
+      <ThingName>Quy Nguyên Tán</ThingName>
+      <Desc>Kích phát thân thể tiềm năng, có thể chữa trị đại bộ phận cơ thể lưu lại cũ kỹ vết thương..</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_ExtremeLofty" sParam="Item">
+      <ThingName>Tạo Hóa Thần Đan</ThingName>
+      <Desc>Đoạt thiên địa tạo hóa thần đan, chỉ cần còn có một hơi tại, liền có thể từ Diêm Vương trong tay kéo trở về.( Di lưu không thể dùng )</Desc>
+    </Text>
+    <Text Name="Item_Dan_HundredRefine" sParam="Item">
+      <ThingName>Cửu Chuyển Kim Đan</ThingName>
+      <Desc>Đạo môn vô thượng thần đan, chỉ có lần đầu phục dụng hữu hiệu, có thể để tu vi tiến nhanh, nhưng là muốn Kim Đan kỳ mới có thể phục dụng, nếu không sẽ không chịu nổi dược hiệu mà thụ thương thậm chí tử vong.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseLife1" sParam="Item">
+      <ThingName>Trường Sinh Đan</ThingName>
+      <Desc>Có thể duyên thọ tam giáp tử đan dược, chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau dược hiệu sẽ giảm bớt đi nhiều.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseLife2" sParam="Item">
+      <ThingName>Huyền Tẫn Tục Mệnh Tán</ThingName>
+      <Desc>Có thể duyên thọ hai trăm năm đan dược, chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau dược hiệu sẽ giảm bớt đi nhiều.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_IncreaseLife3" sParam="Item">
+      <ThingName>Ngũ Cực Linh Đan</ThingName>
+      <Desc>Phục dụng nhưng duyên thọ năm trăm năm, cũng tăng lên năm chiều 1 Thành. Chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau dược hiệu sẽ giảm bớt đi nhiều.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseLife4" sParam="Item">
+      <ThingName>Tái Tạo Kim Đan</ThingName>
+      <Desc>Có thể duyên thọ hai trăm năm mươi sáu năm đan dược, chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau dược hiệu sẽ giảm bớt đi nhiều.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseLife5" sParam="Item">
+      <ThingName>Vị Lai Tinh Túc Hóa Kiếp Đan</ThingName>
+      <Desc>Có thể duyên thọ bốn trăm chín mươi năm đan dược, cũng có thể đem thiên kiếp trời triệu trì hoãn bốn chín ngày. Chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau dược hiệu sẽ giảm bớt đi nhiều.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseNeckCountdown1" sParam="Item">
+      <ThingName>Càn Nguyên Tị Kiếp Đan</ThingName>
+      <Desc>Có thể đem thiên kiếp trời triệu trì hoãn một trăm linh tám trời đan dược. Chỉ có lần thứ nhất phục dụng có toàn hiệu, về sau hiệu quả sẽ dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_Dan_IncreaseNeckCountdown2" sParam="Item">
+      <ThingName>Bích Huyết Đan Thanh</ThingName>
+      <Desc>Lấy chín khỏa Huyền Tẫn Châu bên trong yêu thú hồn linh làm yểm hộ, che đậy thiên cơ, có thể đem thiên kiếp trời triệu trì hoãn hai mươi bảy ngày. Nhưng nhiều lần phục dụng.</Desc>
+    </Text>
+    <Text Name="Item_Dan_SwordBall" sParam="Item">
+      <ThingName>Kiếm Hoàn</ThingName>
+      <Desc>Thất Sát Kiếm quyết ghi chép đan hoàn, nhưng tại đan lô lấy ngũ kim chi tinh cô đọng mà thành. Tuyệt đối không thể nuốt.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Defense" sParam="Item">
+      <ThingName>Chân Cương Đan</ThingName>
+      <Desc>Sau khi phục dụng nhưng tại trong mười hai thời thần tăng cường hộ thể chân khí cường độ.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Ling3" sParam="Item">
+      <ThingName>Vạn Linh Tán</ThingName>
+      <Desc>Sau khi phục dụng nhưng khôi phục 300000 Điểm linh khí, cũng tại trong vòng hai mươi tư canh giờ tăng cường linh khí cực đại nhất 100000 Điểm. Nếu như người dùng tu vi quá thấp, khả năng dẫn đến khí hải bạo liệt mà tử vong.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBase1" sParam="Item">
+      <ThingName>Thông Thiên Hoàn</ThingName>
+      <Desc>Sau khi phục dụng kích hoạt nguyên khí, nhưng tại trong vòng hai mươi tư canh giờ tăng cường thần thức 3 Thành. Nhưng cũng sẽ bởi vậy giảm thọ 3 Năm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBase2" sParam="Item">
+      <ThingName>Nạp Địa Hoàn</ThingName>
+      <Desc>Sau khi phục dụng kích hoạt nguyên khí, nhưng tại trong vòng hai mươi tư canh giờ tăng cường căn cốt 3 Thành. Nhưng cũng sẽ bởi vậy giảm thọ 3 Năm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBase3" sParam="Item">
+      <ThingName>Dật Tiên Hoàn</ThingName>
+      <Desc>Sau khi phục dụng kích hoạt nguyên khí, nhưng tại trong vòng hai mươi tư canh giờ tăng cường mị lực 3 Thành. Nhưng cũng sẽ bởi vậy giảm thọ 3 Năm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBase4" sParam="Item">
+      <ThingName>Minh Thông Hoàn</ThingName>
+      <Desc>Sau khi phục dụng kích hoạt nguyên khí, nhưng tại trong vòng hai mươi tư canh giờ tăng cường ngộ tính 3 Thành. Nhưng cũng sẽ bởi vậy giảm thọ 3 Năm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBase5" sParam="Item">
+      <ThingName>Thần Hữu Hoàn</ThingName>
+      <Desc>Sau khi phục dụng kích hoạt nguyên khí, nhưng tại trong vòng hai mươi tư canh giờ tăng cường cơ duyên 3 Thành. Nhưng cũng sẽ bởi vậy giảm thọ 3 Năm.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FiveBaseFromLife" sParam="Item">
+      <ThingName>Ngũ Độc Ngũ Khí Nguyên Thần Đan</ThingName>
+      <Desc>Sau khi phục dụng kích phát nguyên khí, năm chiều thuộc tính đề cao 1 Thành. Nhưng cũng sẽ bởi vậy giảm thọ một giáp.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Fail1" sParam="Item">
+      <ThingName>Luyện Hủy Đích Đan Dược</ThingName>
+      <Desc>Luyện chế thất bại đan dược cặn bã, trong đó có lực lượng kỳ lạ đang cuộn trào, ăn hết không biết sẽ phát sinh chuyện gì.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Fail2" sParam="Item">
+      <ThingName>Luyện Hủy Đích Đan Dược</ThingName>
+      <Desc>Luyện chế thất bại đan dược cặn bã, trong đó có lực lượng kỳ lạ đang cuộn trào, ăn hết không biết sẽ phát sinh chuyện gì.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Fail3" sParam="Item">
+      <ThingName>Luyện Hủy Đích Đan Dược</ThingName>
+      <Desc>Luyện chế thất bại đan dược cặn bã, trong đó có lực lượng kỳ lạ đang cuộn trào, ăn hết không biết sẽ phát sinh chuyện gì.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Fail4" sParam="Item">
+      <ThingName>Luyện Hủy Đích Đan Dược</ThingName>
+      <Desc>Luyện chế thất bại đan dược, tựa hồ quá phận hấp thu đan lô bên trong Chân Hỏa Chi Lực, có thể để dùng ăn người ngũ tạng câu phần, mà lại sẽ có tổn hại thọ nguyên. Nhưng nếu như từ loại này thương thế bên trong sống sót, có lẽ sẽ thu hoạch được một chút chỗ tốt.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Fail5" sParam="Item">
+      <ThingName>Luyện Hủy Đích Đan Dược</ThingName>
+      <Desc>Luyện chế thất bại đan dược cặn bã, trong đó có lực lượng kỳ lạ đang cuộn trào, ăn hết không biết sẽ phát sinh chuyện gì.</Desc>
+    </Text>
+    <Text Name="Item_Dan_TreeEXP" sParam="Item">
+      <ThingName>Thiên Đạo Thần Đan</ThingName>
+      <Desc>Ẩn chứa chư thiên tạo hóa thần đan, phục dụng nhưng cảm thụ đại đạo vận chuyển cũng từ đó thu hoạch được lĩnh hội. Thu hoạch được lĩnh hội nhiều ít căn cứ người dùng ngộ tính cùng phục dụng lúc tâm cảnh quyết định.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Thin" sParam="Item">
+      <ThingName>Tố Thân Đan</ThingName>
+      <Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể để nhân vật hình thể biến gầy.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FaceLock" sParam="Item">
+      <ThingName>Định Nhan Đan</ThingName>
+      <Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể để nhân vật trước mắt dung nhan khóa chặt.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FaceUnLock" sParam="Item">
+      <ThingName>Chân Dung Đan</ThingName>
+      <Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể để nhân vật dung mạo trở về chân thực.</Desc>
+    </Text>
+	<Text Name="Item_Dan_FaceLock1" sParam="Item">
+		<ThingName>Đồng Nhan Đan</ThingName>
+		<Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể đem dung mạo tạo nên vì đồng tử lúc thiên chân vô tà dáng vẻ.</Desc>
+	</Text>
+	<Text Name="Item_Dan_FaceLock2" sParam="Item">
+		<ThingName>Thịnh Nhan Đan</ThingName>
+		<Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể đem dung mạo tạo nên vì trở thành thâm niên hăng hái dáng vẻ.</Desc>
+	</Text>
+	<Text Name="Item_Dan_FaceLock3" sParam="Item">
+		<ThingName>Thương Nhan Đan</ThingName>
+		<Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể đem dung mạo tạo nên vì lão niên lúc tang thương thâm thúy dáng vẻ.</Desc>
+	</Text>
+    <Text Name="Item_Dan_Fat" sParam="Item">
+      <ThingName>Tráng Thể Đan</ThingName>
+      <Desc>Tiên gia người tu hành luyện chế đan dược, phục dụng có thể để nhân vật hình thể trở nên béo.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Soul1" sParam="Item">
+      <ThingName>Thần Khấp Đan</ThingName>
+      <Desc>Lấy u phách làm dẫn luyện chế đan dược, phục dụng có thể thu hoạch được lĩnh hội, nhưng dược tính âm hàn, sẽ tổn hại 9 Năm thọ nguyên.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Soul2" sParam="Item">
+      <ThingName>Thông Huyền Đan</ThingName>
+      <Desc>Lấy linh phách làm dẫn luyện chế đan dược, phục dụng có thể thu hoạch được lĩnh hội, nhưng dược tính mãnh liệt, phục dụng sẽ có tổn hại khí hải, từ trên căn bản giảm xuống 10 Điểm linh khí giá trị.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Soul3" sParam="Item">
+      <ThingName>Ngưng Phách Đan</ThingName>
+      <Desc>Lấy thà phách làm dẫn cô đọng thành đan dược, phục dụng có thể thu hoạch được lĩnh hội. Theo phục dụng số lần tăng nhiều, dược hiệu sẽ dần dần tăng cường. Nhưng mà người dùng sẽ bởi vì bị còn sót lại hỗn loạn thần thức xung kích, tổn thương đại não.</Desc>
+    </Text>
+    <Text Name="Item_Dan_Soul4" sParam="Item">
+      <ThingName>Nhiên Hồn Đan</ThingName>
+      <Desc>Lấy thà phách làm dẫn luyện thành đan dược, phục dụng có thể thiêu đốt trăm năm tuổi thọ, tại trong vòng một canh giờ thu hoạch siêu phàm trí tuệ, cực lớn đề cao lĩnh hội thu hoạch hiệu suất. Nhưng ở dược hiệu sau sẽ thương tổn nghiêm trọng thần trí, vĩnh cửu giảm xuống 2 Thành ngộ tính. Viên thuốc này hiệu sẽ theo phục dụng số lần mà dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_Dan_LunHui1" sParam="Item">
+      <ThingName>Phong Ấn Đích Ký Ức: Tinh Đồ Thiểm Diệu</ThingName>
+      <Desc>Sau khi phục dụng có thể từ đoạn này trong trí nhớ thu hoạch lĩnh hội giá trị, cũng bị cảm động.\n[color=#D06508] Dùng cái này cảm tạ tiêu dao tán nhân 《 Tinh đồ lấp lánh 》 Hệ liệt video cấp cho ta sung sướng cùng lực lượng![/color]</Desc>
+    </Text>
+    <Text Name="Item_Dan_ReBorn" sParam="Item">
+      <ThingName>Huyền Tẫn Trọng Sinh Đan</ThingName>
+      <Desc>Lấy phách làm dẫn, mượn Huyền Tẫn Châu chi thần hiệu luyện thành đan dược. Sau khi phục dụng có thể quay về phàm nhân chi thân, tái tạo thân thể. Dù là thời khắc hấp hối, cũng có thể cứu trở về một cái mạng.</Desc>
+    </Text>
+    <Text Name="Item_Dan_ReBorn_4" sParam="Item">
+      <ThingName>Lục Đạo Luân Hồi Đan</ThingName>
+      <Desc>Lấy luân hồi chi lực luyện chế thần đan, phục dụng có thể trở lại phàm nhân chi thân, tái tạo thân thể, cũng giữ lại toàn bộ lĩnh hội.</Desc>
+    </Text>
+    <Text Name="Item_Dan_LingYuanZhong" sParam="Item">
+      <ThingName>Linh Nguyên Chủng</ThingName>
+      <Desc>Lấy bí pháp đem Ngũ Hành thần dược cùng tạo hóa ngọc tử hợp luyện mà thành chí bảo, diệu dụng vô tận. Chôn dưới đất bên trong nhưng tự động hoá làm linh mạch kéo dài tới, chậm chạp đem chung quanh cánh đồng tạo hóa vì linh thổ hoặc linh thủy. Đeo thì có thể nóng lạnh bất xâm, che đậy thiên đạo, giảm xuống đạo hạnh. Phục dụng có thể trên diện rộng từ trên căn bản đề cao linh khí cực đại nhất.</Desc>
+      <StoryBnts.0.Name>Mai Hạ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Đem vật này chôn dưới đất.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Dan_LingYuanSha" sParam="Item">
+      <ThingName>Tạo Hóa Ngọc Sa</ThingName>
+      <Desc>Lấy bí pháp đem tạo hóa ngọc tử luyện hóa thành cát. Mặc dù linh hiệu giảm bớt, nhưng lại có thể chi làm môi giới nhiều lần thi triển thần thông, tạo hóa đất màu mỡ.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_LongDan1" sParam="Item">
+      <ThingName>Long Hồn Chân Linh Đan</ThingName>
+      <Desc>Lấy Chân Long Nguyên Thần luyện chế mà ra linh đan, phục dụng có thể đem luyện hóa thành một đạo phân thần, ngoài định mức khống chế một kiện pháp bảo. Chỉ có lần thứ nhất phục dụng hữu hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FengDan1" sParam="Item">
+      <ThingName>Phượng Hồn Chân Linh Đan</ThingName>
+      <Desc>Lấy hung Phượng Nguyên thần luyện chế mà thành linh đan, phục dụng có thể đem luyện hóa thành một đạo phân thần, ngoài định mức khống chế một kiện pháp bảo. Chỉ có lần thứ nhất phục dụng hữu hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_ZhuLongDan1" sParam="Item">
+      <ThingName>Âm Dương Chân Linh Đan</ThingName>
+      <Desc>Lấy Chúc Long Nguyên Thần luyện chế mà thành linh đan, phục dụng có thể đem luyện hóa thành một đạo phân thần, ngoài định mức khống chế một kiện pháp bảo. Chỉ có lần thứ nhất phục dụng hữu hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FenShen1" sParam="Item">
+      <ThingName>Bàn Cổ Nguyên Thần Đan</ThingName>
+      <Desc>Thái Cổ thời đại thần đan, nghe nói là lấy khai thiên tích địa một sợi tiên thiên thanh trọc chi khí luyện chế, phương pháp luyện chế sớm đã thất truyền. Phục dụng đan này nhưng tại Nguyên Thần bên trong tái diễn khai thiên tích địa, lấy thu hoạch được hai đạo Nguyên Thần phân thần. Đan này cả đời chỉ có thể phục dụng một lần, chỉ có Nguyên Thần kỳ tu vi phục dụng mới có hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FenShen2" sParam="Item">
+      <ThingName>Tạo Hóa Đồng Tâm Đan</ThingName>
+      <Desc>Thái Cổ thời đại thần đan, phương pháp luyện chế sớm đã thất truyền. Phục dụng đan này nhưng tại Nguyên Thần bên trong rõ ràng một cái khác mình, lấy tạo ra một đạo Nguyên Thần phân thần. Đan này cả đời chỉ có thể phục dụng một lần, chỉ có Nguyên Thần kỳ tu vi phục dụng mới có hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_FenShen3" sParam="Item">
+      <ThingName>Liệt Thần Đan</ThingName>
+      <Desc>Thái Cổ thời đại thần đan, phương pháp luyện chế sớm đã thất truyền. Phục dụng đan này có thể mượn trợ đan này bá đạo dược tính, cưỡng ép tạo ra một đạo Nguyên Thần phân thần, nhưng là đan này sẽ vĩnh cửu nghiêm trọng tổn hại người tu hành tâm cảnh. Chỉ có Nguyên Thần kỳ tu vi phục dụng mới có hiệu.</Desc>
+    </Text>
+    <Text Name="Item_Dan_TiShen" sParam="Item">
+      <ThingName>Thế Thân Đan</ThingName>
+      <Desc>Sau khi phục dụng có thể sử dụng thế thân tham dự đấu giá hội, vạn nhất linh thạch không đủ có thể lập tức đào thoát.</Desc>
+    </Text>
+    <Text Name="Item_QiZhi" sParam="Item">
+      <ThingName>Khải Trí Đan</ThingName>
+      <Desc>Có thể cho dã thú phục dụng, khiến cho cảm nhận được linh trí, tiến vào khai trí kỳ.</Desc>
+    </Text>
+    <Text Name="Item_Fall_LingZhi" sParam="Item">
+      <ThingName>Thu Linh Đan</ThingName>
+      <Desc>Cải tiến Kim thuộc tính linh khí, phát động vật cũng có thể thu hoạch được đối mùa thu cấp độ sâu nhận biết, từ đó cảm nhận được đối ứng suy nghĩ.</Desc>
+    </Text>
+    <Text Name="Item_Winter_LingZhi" sParam="Item">
+      <ThingName>Đông Linh Đan</ThingName>
+      <Desc>Cải tiến Thủy thuộc tính linh khí, phát động vật cũng có thể thu hoạch được đối mùa đông cấp độ sâu nhận biết, từ đó cảm nhận được đối ứng suy nghĩ.</Desc>
+    </Text>
+    <Text Name="Item_Spring_LingZhi" sParam="Item">
+      <ThingName>Xuân Linh Đan</ThingName>
+      <Desc>Cải tiến Mộc thuộc tính linh khí, phát động vật cũng có thể thu hoạch được đối mùa xuân cấp độ sâu nhận biết, từ đó cảm nhận được đối ứng suy nghĩ.</Desc>
+    </Text>
+    <Text Name="Item_Summer_LingZhi" sParam="Item">
+      <ThingName>Hạ Linh Đan</ThingName>
+      <Desc>Cải tiến Hỏa thuộc tính linh khí, phát động vật cũng có thể thu hoạch được đối mùa hạ cấp độ sâu nhận biết, từ đó cảm nhận được đối ứng suy nghĩ.</Desc>
+    </Text>
+    <Text Name="Item_Earth_LingZhi" sParam="Item">
+      <ThingName>Thổ Linh Đan</ThingName>
+      <Desc>Cải tiến Thổ thuộc tính linh khí, phát động vật cũng có thể thu hoạch được đối đại địa cấp độ sâu nhận biết, từ đó cảm nhận được đối ứng suy nghĩ.</Desc>
+    </Text>
+  </List>
+</Texts>

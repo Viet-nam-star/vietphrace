@@ -1,0 +1,76 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_WuDang_HuangJing" sParam="Item">
+      <ThingName>Hoàng Tinh</ThingName>
+      <Desc>Một loại linh dược, cảm giác ngọt sướng miệng, phục dụng đã nhưng đỡ đói, lại có thể bổ ích thân thể. Tiên gia coi là chi thảo loại hình, lấy đến khôn thổ chi tinh túy, cho nên gọi là hoàng tinh.</Desc>
+      <Item.FabaoSuffix>Quả,Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WuDang_HuangJingFen" sParam="Item">
+      <ThingName>Hoàng Tinh Phấn</ThingName>
+      <Desc>Hoàng tinh phơi khô sau mài chế thành phấn, bản thân cũng có nhất định dược tính, nhưng càng đa dụng hơn đến chế tác đan dược.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WeaponFuChen" sParam="Item">
+      <ThingName>Phất Trần</ThingName>
+      <Desc>Một cây phất trần, tiên phong đạo cốt.</Desc>
+      <Item.FabaoSuffix>Nhu,Phất</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WeaponDaoSword" sParam="Item">
+      <ThingName>Đạo Kiếm</ThingName>
+      <Desc>Một thanh chuyên môn dùng để tác pháp kiếm, đối pháp lực có tốt đẹp tương tính.</Desc>
+      <Item.FabaoSuffix>Kiếm</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XuanTianShangDiPai" sParam="Item">
+      <ThingName>Huyền Thiên Thượng Đế Thánh Bài</ThingName>
+      <Desc>Có khắc họa Huyền Thiên Thượng Đế thánh hào treo biển hành nghề, đeo có thể thu hoạch được Huyền Thiên Thượng Đế phù hộ, đề cao cơ duyên cùng tâm cảnh.</Desc>
+      <Item.FabaoSuffix>Bài</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_WuQiNoHunger2" sParam="Item">
+      <ThingName>Ngũ Khí Tịch Cốc Đan</ThingName>
+      <Desc>Núi Võ Đang bí truyền Tích Cốc đan thuốc. So sánh phổ thông Tích Cốc đan, dược hiệu càng dài, chừng ba mươi ngày nhiều.</Desc>
+    </Text>
+    <Text Name="Item_Dan_SanHuaHuangJing" sParam="Item">
+      <ThingName>Tam Hoa Hoàng Tinh Hoàn</ThingName>
+      <Desc>Núi Võ Đang bí truyền đan dược. Phục dụng nhưng cố định đề cao linh khí hạn mức cao nhất. Thuốc này mặc dù đối tu vi cao thâm tu sĩ mà nói tương đối gân gà, nhưng mười phần thích hợp vì đệ tử mới nhập môn đặt nền móng. Nhiều lần phục dụng, dược hiệu sẽ cực kì giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZhenWuDangMoShenJian" sParam="Item">
+      <ThingName>Chân Vũ Đãng Ma Thần Kiếm</ThingName>
+      <Desc>Chân Vũ đại đế lại xưng đãng Ma Thiên tôn, kiếm này chính là cầm lấy quét dọn quần ma chí bảo. Kiếm dài hai thước bảy tấc, thân kiếm vì ngọc thạch rèn luyện mà thành, lại tại trong đó luyện vào đãng ma chân pháp, bởi vậy thân kiếm phát ra hạo nhiên chi quang. Một khi ngự ra liền sẽ hóa thành trượng dài lôi đình phích lịch, không có gì không thúc.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo vật này cũng đánh giết Nguyên Thần yêu xà 1 Chỉ</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.ActiveCondition.1.des>Mang theo vật này cũng đánh giết Nguyên Thần Yêu Lang 1 Chỉ</Item.Fabao.ActiveCondition.1.des>
+      <Item.Fabao.ActiveCondition.2.des>Mang theo vật này cũng đánh giết Nguyên Thần yêu gấu 1 Chỉ</Item.Fabao.ActiveCondition.2.des>
+      <Item.Fabao.ActiveCondition.3.des>Mang theo vật này cũng đánh giết Nguyên Thần yêu rùa 1 Chỉ</Item.Fabao.ActiveCondition.3.des>
+      <Item.Fabao.ActiveCondition.4.des>Mang theo vật này cũng đánh giết Nguyên Thần yêu trư 1 Chỉ</Item.Fabao.ActiveCondition.4.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Công kích dị tộc ( Không phải nhân tộc ) Có thể tạo thành 3 Lần tổn thương.</Item.Fabao.SpecialAbility.0.Desc>
+      <Item.Fabao.SpecialAbility.1.Desc>Nhân tộc trang bị có thể tạo thành 3 Lần tổn thương.</Item.Fabao.SpecialAbility.1.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZiXiaoChi" sParam="Item">
+      <ThingName>Tử Tiêu Xích</ThingName>
+      <Desc>Phái Võ Đang truyền lại bí bảo, lấy hoàn chỉnh cột trụ trời điêu khắc thước thân, lại đem 7 Mai thiên kiếp chi tức lấy Bắc Đẩu chi thế luyện vì thước thượng vân văn khắc độ, lại trải qua 7 Lượt thiên kiếp ma luyện mà thành. Một khi luyện thành liền có thể mượn thiên đạo chi lực đo đạc chúng sinh công lao sự nghiệp.</Desc>
+      <Item.Fabao.ActiveCondition.0.des>Mang theo bảo vật vượt qua 7 Lần phi thăng thiên kiếp</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>Mỗi lần công kích căn cứ vào song phương đạo hạnh chênh lệch tạo thành tổn thương. Mỗi 1 Điểm đạo hạnh chênh lệch đề cao 1% Tổn thương. </Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Fish_SkySnake" sParam="Item">
+      <ThingName>Vân Thiện</ThingName>
+      <Desc>Tại biển mây bên trong đặc thù thiện cá. Chất thịt nhẹ nhàng, tựa như không khí, nhưng thật ra là bởi vì thể nội tràn ngập linh khí.</Desc>
+      <Item.FabaoSuffix>Mi,Ngư,Thứ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Fish_SkyFish" sParam="Item">
+      <ThingName>Dạ Lý</ThingName>
+      <Desc>Ở trong mây sinh hoạt cá chép, chỉ có ban đêm mới có thể ẩn hiện.</Desc>
+    </Text>
+    <Text Name="Fish_SkyCrab" sParam="Item">
+      <ThingName>Kim Ngao</ThingName>
+      <Desc>Tại biển mây sinh hoạt con cua, thân thể cứng rắn vô cùng, nghe nói bọn chúng lấy trong mây thiểm điện làm thức ăn.</Desc>
+    </Text>
+    <Text Name="Item_XuanWuEgg" sParam="Item">
+      <ThingName>Huyền Vũ Linh Ngọc</ThingName>
+      <StoryBnts.0.Name>Tra Khán</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Xem xét Huyền Vũ linh ngọc.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Wonder_ZhenWuShenNian" sParam="Item">
+      <ThingName>Chân Vũ Linh Dẫn</ThingName>
+      <Desc>Chân Vũ đại đế một tia linh dẫn, có thể dưới đây kiến tạo Chân Vũ đại đế pho tượng.</Desc>
+    </Text>
+  </List>
+</Texts>

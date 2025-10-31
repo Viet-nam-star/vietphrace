@@ -1,0 +1,46 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="YGAnimal_SnakeBody">
+      <Part.Parts.0.DisplayName>Đầu Bộ</Part.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.0.DisplayName>Đầu Cốt</Part.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.1.DisplayName>Não</Part.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.0.Parts.2.DisplayName>Tả Nhãn</Part.Parts.0.Parts.2.DisplayName>
+      <Part.Parts.0.Parts.3.DisplayName>Hữu Nhãn</Part.Parts.0.Parts.3.DisplayName>
+      <Part.Parts.0.Parts.4.DisplayName>Tị</Part.Parts.0.Parts.4.DisplayName>
+      <Part.Parts.0.Parts.5.DisplayName>Khẩu</Part.Parts.0.Parts.5.DisplayName>
+      <Part.Parts.0.Parts.6.DisplayName>Hầu</Part.Parts.0.Parts.6.DisplayName>
+      <Part.Parts.0.Parts.7.DisplayName>Thượng Tiêm Nha</Part.Parts.0.Parts.7.DisplayName>
+      <Part.Parts.0.Parts.8.DisplayName>Hạ Tiêm Nha</Part.Parts.0.Parts.8.DisplayName>
+      <Part.Parts.0.Parts.9.DisplayName>Trường Thiệt</Part.Parts.0.Parts.9.DisplayName>
+      <Part.Parts.0.Parts.10.DisplayName>Đầu</Part.Parts.0.Parts.10.DisplayName>
+      <Part.Parts.1.DisplayName>Thân Khu</Part.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.0.DisplayName>Mật Tập Lặc Cốt</Part.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.1.Parts.1.DisplayName>Tích Trụ</Part.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.2.DisplayName>Tâm</Part.Parts.1.Parts.2.DisplayName>
+      <Part.Parts.1.Parts.3.DisplayName>Can</Part.Parts.1.Parts.3.DisplayName>
+      <Part.Parts.1.Parts.4.DisplayName>Tỳ</Part.Parts.1.Parts.4.DisplayName>
+      <Part.Parts.1.Parts.5.DisplayName>Phế</Part.Parts.1.Parts.5.DisplayName>
+      <Part.Parts.1.Parts.6.DisplayName>Thận</Part.Parts.1.Parts.6.DisplayName>
+      <Part.Parts.1.Parts.7.DisplayName>Vị</Part.Parts.1.Parts.7.DisplayName>
+      <Part.Parts.1.Parts.8.DisplayName>Tràng</Part.Parts.1.Parts.8.DisplayName>
+      <Part.Parts.1.Parts.9.DisplayName>Tiên</Part.Parts.1.Parts.9.DisplayName>
+      <Part.Parts.1.Parts.10.DisplayName>Thân Khu Cơ Nhục</Part.Parts.1.Parts.10.DisplayName>
+      <Part.Parts.1.Parts.11.DisplayName>Lân Phiến</Part.Parts.1.Parts.11.DisplayName>
+      <Part.Parts.1.Parts.12.DisplayName>Khu Cán</Part.Parts.1.Parts.12.DisplayName>
+      <Part.Parts.1.Parts.13.DisplayName>Trường Vĩ</Part.Parts.1.Parts.13.DisplayName>
+      <Part.Parts.2.DisplayName>Toàn Thân</Part.Parts.2.DisplayName>
+      <Part.Parts.3.DisplayName>Kinh Mạch</Part.Parts.3.DisplayName>
+      <Part.Parts.3.Parts.0.DisplayName>Tử Phủ</Part.Parts.3.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.1.DisplayName>Giáng Cung</Part.Parts.3.Parts.1.DisplayName>
+      <Part.Parts.3.Parts.2.DisplayName>Đan Điền</Part.Parts.3.Parts.2.DisplayName>
+      <Part.Parts.3.Parts.3.DisplayName>Nhậm Mạch</Part.Parts.3.Parts.3.DisplayName>
+      <Part.Parts.3.Parts.4.DisplayName>Đốc Mạch</Part.Parts.3.Parts.4.DisplayName>
+      <Part.Parts.3.Parts.5.DisplayName>Trùng Mạch</Part.Parts.3.Parts.5.DisplayName>
+      <Part.Parts.3.Parts.6.DisplayName>Đái Mạch</Part.Parts.3.Parts.6.DisplayName>
+      <Part.Parts.3.Parts.7.DisplayName>Âm Duy Mạch</Part.Parts.3.Parts.7.DisplayName>
+      <Part.Parts.3.Parts.8.DisplayName>Âm Khiêu Mạch</Part.Parts.3.Parts.8.DisplayName>
+      <Part.Parts.3.Parts.9.DisplayName>Dương Duy Mạch</Part.Parts.3.Parts.9.DisplayName>
+      <Part.Parts.3.Parts.10.DisplayName>Dương Khiêu Mạch</Part.Parts.3.Parts.10.DisplayName>
+    </Text>
+  </List>
+</Texts>

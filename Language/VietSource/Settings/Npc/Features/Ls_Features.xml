@@ -1,0 +1,84 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Bear_Fat">
+      <DisplayName>Hậu Chi Phương</DisplayName>
+      <Desc>Trời sinh mỡ rất nhiều, tương đối chịu rét, đồng thời đối Ngũ Hành kháng tính cũng so với mạnh.</Desc>
+    </Text>
+    <Text Name="Rabbit_Fast">
+      <DisplayName>Tấn Tiệp</DisplayName>
+      <Desc>Chạy bộ tốc độ rất nhanh, tốc độ học tập cũng rất nhanh, nhưng tâm tính vội vàng xao động.</Desc>
+    </Text>
+    <Text Name="Rabbit_Hear">
+      <DisplayName>Cảnh Giác</DisplayName>
+      <Desc>Thính giác phi thường linh mẫn, cảm giác rất cao.</Desc>
+    </Text>
+    <Text Name="Chicken_Sleep">
+      <DisplayName>Nhật Tư Dạ Tưởng</DisplayName>
+      <Desc>Trời sinh giấc ngủ rất nhỏ, mười phần chăm chỉ.</Desc>
+    </Text>
+    <Text Name="Wolf_Calm">
+      <DisplayName>Tàn Nhẫn Lãnh Tĩnh</DisplayName>
+      <Desc>Là trời sinh chiến sĩ, loại thiên phú này năng lực chiến đấu đột phá nhân chi cực hạn.</Desc>
+    </Text>
+    <Text Name="Snake_Progenitor">
+      <DisplayName>Đoạn Đại Chi Tộc</DisplayName>
+      <Desc>Thời kỳ viễn cổ, xà yêu Luyện Thể giả muốn rèn luyện thân thể hóa hình thành rồng, lọt vào long tộc chèn ép, bởi vậy cơ hồ diệt tuyệt, cũng không có lưu truyền hạ cái gì luyện thể áo nghĩa. Nhưng điều này cũng làm cho bọn hắn tiên thiên có được siêu việt thường nhân đối với linh khí cảm giác cùng thiên phú.</Desc>
+    </Text>
+    <Text Name="Frog">
+      <DisplayName>Khôi Phục Lực</DisplayName>
+      <Desc>Thân thể trời sinh có được khá mạnh sức khôi phục.</Desc>
+    </Text>
+    <Text Name="Frog_Vision">
+      <DisplayName>Vi Quan</DisplayName>
+      <Desc>Tự thân nhỏ kích thước làm ếch xanh đối vạn vật chi tiết càng có hơn giải, chế tác càng để ý chi tiết.</Desc>
+    </Text>
+    <Text Name="Boar">
+      <DisplayName>Tạp Thực</DisplayName>
+      <Desc>Cái gì đều ăn, tiêu hóa rất tốt, lại càng dễ đem đồ ăn chuyển hóa thành tinh nguyên.</Desc>
+    </Text>
+    <Text Name="Snake">
+      <DisplayName>Linh Tính</DisplayName>
+      <Desc>Trời sinh có rất mạnh linh tính.</Desc>
+    </Text>
+    <Text Name="Wolf">
+      <DisplayName>Quần Cư</DisplayName>
+      <Desc>Quần cư cùng hợp tác khiến cho rất am hiểu cùng người khác ăn ý hợp tác.</Desc>
+    </Text>
+    <Text Name="Cat_Elegant">
+      <DisplayName>Ưu Nhã</DisplayName>
+      <Desc>Rất khó ngăn cản vật này trời sinh mị lực.</Desc>
+    </Text>
+    <Text Name="Cat_Elegant">
+      <DisplayName>Khinh Xảo</DisplayName>
+      <Desc>Đi đường cơ hồ sẽ không phát ra bất kỳ thanh âm, am hiểu ẩn nấp.</Desc>
+    </Text>
+    <Text Name="Tor_Longevity">
+      <DisplayName>Trường Thọ</DisplayName>
+      <Desc>Trường thọ, thọ nguyên rất dài.</Desc>
+    </Text>
+    <Text Name="Tor_Slow">
+      <DisplayName>Quy Tốc</DisplayName>
+      <Desc>Rùa đen tốc độ rất chậm, nhưng tâm tính rất tốt, đồ ăn cùng uống nước tiêu hao cũng so với chậm.</Desc>
+    </Text>
+    <Text Name="Tor_Def">
+      <DisplayName>Quy Xác</DisplayName>
+      <Desc>Rùa đen trời sinh lực phòng ngự cực mạnh.</Desc>
+    </Text>
+    <Text Name="Tiger_Pier">
+      <DisplayName>Hung Mãnh</DisplayName>
+      <Desc>Phi thường hung mãnh, am hiểu vật lộn. Tiến công tính đối ngự kiếm cũng có trợ giúp rất lớn.</Desc>
+    </Text>
+    <Text Name="Cow_Farmer">
+      <DisplayName>Ôn Thuận Hòa Thiện</DisplayName>
+      <Desc>Trời sinh am hiểu làm nông, chịu khổ nhọc.</Desc>
+    </Text>
+    <Text Name="Cow_Big">
+      <DisplayName>Dược Tính Tinh Thông</DisplayName>
+      <Desc>Có được đặc biệt hệ tiêu hoá, khiến cho đối thảo dược chi tính nhận biết viễn siêu người khác.</Desc>
+    </Text>
+    <Text Name="Cat_Pot">
+      <DisplayName>Hảo Kỳ</DisplayName>
+      <Desc>Mèo trời sinh đối không biết tràn ngập hiếu kì, cái này tại trong tu hành là tương đối quan trọng tố chất.</Desc>
+    </Text>
+  </List>
+</Texts>

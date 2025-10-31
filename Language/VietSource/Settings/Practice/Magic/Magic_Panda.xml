@@ -1,0 +1,18 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LcSchoolPanda">
+      <DisplayName>Tiên Giới Đại Sử</DisplayName>
+      <Desc>Phái tiến về một môn phái, cải thiện đối phương cùng ta phái quan hệ.</Desc>
+      <sParam2>Mạch</sParam2>
+    </Text>
+    <Text Name="PandaLingXi">
+      <DisplayName>Tự Nhiên Chi Hữu</DisplayName>
+      <Desc>Thuần hóa một con dã thú.</Desc>
+      <TargetDesc>Mời lựa chọn một cái không phải phe bạn động vật</TargetDesc>
+    </Text>
+    <Text Name="Magic_YG_RealYinYang">
+      <DisplayName>Nguyên Thân Chân Lực ( Hỗn )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao ngự khí uy lực, bí thể uy lực, Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+  </List>
+</Texts>

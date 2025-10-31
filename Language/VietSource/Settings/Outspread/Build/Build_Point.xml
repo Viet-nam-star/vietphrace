@@ -1,0 +1,28 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Farm">
+      <DisplayName>Nông Điền</DisplayName>
+      <Desc>Thế gian đồng ruộng, sản xuất lúa mì.</Desc>
+    </Text>
+    <Text Name="Mine">
+      <DisplayName>Khoáng Tràng</DisplayName>
+      <Desc>Thế gian quặng mỏ, sản xuất tông thạch.</Desc>
+    </Text>
+    <Text Name="Lumber">
+      <DisplayName>Phạt Mộc Tràng</DisplayName>
+      <Desc>Thế gian đốn củi trận, sản xuất gỗ thô.</Desc>
+    </Text>
+    <Text Name="LingMine">
+      <DisplayName>Linh Thạch Khoáng Tràng</DisplayName>
+      <Desc>Thế gian khai thác linh thạch quặng mỏ, sản xuất linh thạch.</Desc>
+    </Text>
+    <Text Name="Statue">
+      <DisplayName>Điêu Tượng</DisplayName>
+      <Desc>Một vị nào đó thần minh pho tượng, kiến thiết về sau, nếu như thần tu đệ tử tại thần quốc bên trong xây dựng diễn diệu đường, thì có thể chỉ định nên đệ tử ở đây phụ thân.</Desc>
+    </Text>
+    <Text Name="Arena">
+      <DisplayName>Diễn Vũ Tràng</DisplayName>
+      <Desc>Diễn võ trường, kiến thiết về sau, có thể để trú đóng ở nơi đây các đệ tử tiến vào bên trong, tương hỗ luận bàn.</Desc>
+    </Text>
+  </List>
+</Texts>

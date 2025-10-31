@@ -1,0 +1,144 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BuildMine">
+      <DisplayName>Tạo Sơn Thuật</DisplayName>
+      <Desc>Tiêu hao đại lượng linh lực, đem chôn chỗ sâu khoáng sản rút ra mặt đất.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="BuildRain">
+      <DisplayName>Cam Lâm Thuật</DisplayName>
+      <Desc>Tại một phiến khu vực bên trong triệu hoán một mảnh Cam Lâm, có thể dập tắt hỏa diễm, cũng hơi đề cao thực vật sinh trưởng tốc độ.</Desc>
+      <TargetDesc>Mời lựa chọn một cái địa điểm</TargetDesc>
+    </Text>
+    <Text Name="Prophesy">
+      <DisplayName>Chu Thiên Thần Toán</DisplayName>
+      <Desc>Tiêu hao tuổi thọ suy tính thiên cơ, ý đồ trong tương lai trong một tháng thu hoạch được tiên tri chi lực. Đạo hạnh, ngộ tính, cơ duyên càng cao, xác suất thành công cũng càng cao.</Desc>
+    </Text>
+    <Text Name="Prophesy_MapStory">
+      <DisplayName>Đại Diễn Thần Toán</DisplayName>
+      <Desc>Tiêu hao tuổi thọ suy tính thiên cơ, ý đồ thu hoạch một đầu bí văn. Đạo hạnh, ngộ tính, cơ duyên càng cao, xác suất thành công cũng càng cao.</Desc>
+    </Text>
+    <Text Name="BuildSea">
+      <DisplayName>Khai Hồ Thuật</DisplayName>
+      <Desc>Thi triển thần thông, đem một phiến khu vực cải tạo vì nước cạn.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="BuildLand">
+      <DisplayName>Tạo Lục Thuật</DisplayName>
+      <Desc>Thi triển thần thông, đem một phiến khu vực cải tạo vì thổ địa.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="BuildLing">
+      <DisplayName>Tạo Hóa Linh Thổ</DisplayName>
+      <Desc>Lấy bí pháp duy nhất một lần kích phát tạo hóa ngọc tử chi linh hiệu, đem một phiến khu vực hóa thành linh thổ.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="BuildLingWater">
+      <DisplayName>Tạo Hóa Linh Trì</DisplayName>
+      <Desc>Lấy bí pháp duy nhất một lần kích phát tạo hóa ngọc tử chi linh hiệu, đem một phiến khu vực hóa thành linh thủy.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="BuildFertileSoil">
+      <DisplayName>Tạo Hóa Ốc Thổ</DisplayName>
+      <Desc>Lấy bí pháp kích phát một viên tạo hóa ngọc cát chi linh hiệu, đem một phiến khu vực hóa thành đất màu mỡ.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="FengshuiItemOpen">
+      <DisplayName>Phong Thủy Giám Định</DisplayName>
+      <Desc>Tiêu hao linh thạch, kích phát phong thuỷ trấn vật, lấy phân biệt đặc tính.</Desc>
+      <TargetDesc>Mời lựa chọn một cái chưa giám định phong thuỷ trấn vật</TargetDesc>
+    </Text>
+    <Text Name="FengshuiItemCreate">
+      <DisplayName>Phong Thủy Ngưng Luyện</DisplayName>
+      <Desc>Tiêu hao bản nguyên tinh huyết vì một kiện vật phẩm giao phó phong thuỷ trấn vật thuộc tính. Nhưng mà chưa tuế nguyệt cô đọng, sử dụng phương pháp này tạo ra trấn vật hiệu quả yếu kém, lại vĩnh viễn không có khả năng tạo ra thông linh trấn vật.\n[color=#FF0000] Theo thiên cơ biến động, cái này thần thông tựa hồ đã mất đi tác dụng [/color]</Desc>
+      <TargetDesc>Mời lựa chọn một cái không phải phong thuỷ trấn vật đạo cụ</TargetDesc>
+    </Text>
+    <Text Name="LingXiZhou">
+      <DisplayName>Linh Tê Chú</DisplayName>
+      <Desc>Lấy thần niệm giao cảm đối phương thần niệm, nếm thử thuyết phục đối phương gia nhập bên ta trận doanh. Tự thân đạo hạnh càng cao, song phương cảnh giới cùng cảm giác chênh lệch càng lớn, càng dễ dàng thành công. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Đối cùng một cái mục tiêu chỉ có thể sử dụng một lần.</Desc>
+      <TargetDesc>Mời lựa chọn một cái không bị sử dụng qua linh tê chú địch nhân</TargetDesc>
+    </Text>
+    <Text Name="XinYinJue">
+      <DisplayName>Tâm Ấn Quyết</DisplayName>
+      <Desc>Lấy tâm tương ấn, sinh ra cộng minh, lấy thuyết phục đối phương gia nhập bên ta trận doanh. Tự thân đạo hạnh càng cao, song phương chênh lệch cảnh giới càng lớn, càng dễ dàng thành công. Nếu như song phương có tương tự xuất sinh triều đại đặc tính hoặc quan hệ thân thích, thì đề cao mạnh xác suất thành công. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mười phần hung hiểm, một khi thất bại, mục tiêu tử vong, tự thân cũng sẽ thụ tổn thương.</Desc>
+      <TargetDesc>Mời lựa chọn một địch nhân</TargetDesc>
+    </Text>
+    <Text Name="TianMoWu">
+      <DisplayName>Thiên Ma Vũ</DisplayName>
+      <Desc>Thi triển Thiên Ma Vũ, đem mục tiêu chuyển hóa đến bên ta trận doanh. Theo thời gian trôi qua, mục tiêu thanh tỉnh khả năng dần dần đề cao. Song phương cảnh giới cùng mị lực chênh lệch càng lớn, thanh tỉnh tỉ lệ càng thấp. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mỗi lần thi triển đều sẽ tổn thương mục tiêu thần chí.</Desc>
+      <TargetDesc>Mời lựa chọn một địch nhân</TargetDesc>
+    </Text>
+    <Text Name="WuYinKeShen">
+      <DisplayName>Ngũ Ấn Khắc Thần</DisplayName>
+      <Desc>Lấy bá đạo pháp thuật cưỡng ép tẩy não, đem mục tiêu chuyển hóa đến bên ta trận doanh một đoạn thời gian. Song phương cảnh giới cùng ngộ tính chênh lệch càng lớn, tiếp tục thời gian càng dài. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mỗi lần thi triển đều sẽ cực lớn kéo dài tiếp tục thời gian, nhưng là sẽ đối mục tiêu thần thức sinh ra không thể nghịch chuyển tổn hại.</Desc>
+      <TargetDesc>Mời lựa chọn một địch nhân</TargetDesc>
+    </Text>
+    <Text Name="FenShenZhiShu">
+      <DisplayName>Phân Thần Chi Thuật</DisplayName>
+      <Desc>Vận chuyển bản mệnh Nguyên Thần, cưỡng ép đem phân liệt, lấy thu hoạch được ngoài định mức một đầu phân thần. Ở trong quá trình này sẽ tổn thất lớn nhất linh khí hạn mức cao nhất, cũng nhanh chóng già yếu. Vận dụng phân thần chi thuật số lần càng nhiều, trả ra đại giới cũng càng lớn.</Desc>
+    </Text>
+    <Text Name="LinghunKaowen">
+      <DisplayName>Linh Hồn Khảo Vấn</DisplayName>
+      <Desc>Có thể đối di lưu nhân vật tiến hành linh hồn khảo vấn, nếm thử thu hoạch được đối phương bí mật.</Desc>
+      <TargetDesc>Mời lựa chọn cần khảo vấn nhân vật</TargetDesc>
+    </Text>
+    <Text Name="LiuRenShensuan">
+      <DisplayName>Lục Nhâm Thần Toán</DisplayName>
+      <Desc>Lựa chọn một vai, nếm thử thu hoạch hành tung. Đạo hạnh càng cao, hiểu rõ tin tức càng nhiều, thu hoạch hành tung xác suất thành công càng cao..</Desc>
+    </Text>
+    <Text Name="Linghunwenzhong">
+      <DisplayName>Thần Linh Vấn Tung Pháp</DisplayName>
+      <Desc>Lựa chọn một vai, nếm thử thu hoạch hành tung. Thần dân số lượng càng nhiều, hiểu rõ tin tức càng nhiều, thu hoạch hành tung xác suất thành công càng cao.</Desc>
+    </Text>
+    <Text Name="YouTongLing_Item">
+      <DisplayName>Huyền Hồn Tạo Mệnh</DisplayName>
+      <Desc>Tiêu hao 7 Mai u phách, 3 Mai linh phách cùng 1 Mai nguyên linh chi phách, nếm thử làm mục tiêu vật phẩm thông linh. Thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Vật phẩm tại thông linh bên trong lúc không thể bị lần nữa thông linh. Thi thuật giả đạo hạnh càng cao, vật phẩm bị thông linh số lần càng nhiều, càng dễ dàng thông linh thành công.</Desc>
+      <TargetDesc>Mời lựa chọn một cái vật phẩm</TargetDesc>
+    </Text>
+    <Text Name="LingTongLing_Building">
+      <DisplayName>Mệnh Hỏa Trúc Linh</DisplayName>
+      <Desc>Tiêu hao mười năm mệnh nguyên cùng 1 Mai nguyên linh chi phách, nếm thử làm mục tiêu kiến trúc thông linh. Thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Kiến trúc tại thông linh bên trong lúc không thể bị lần nữa thông linh. Thi thuật giả đạo hạnh càng cao, kiến trúc bị thông linh số lần càng nhiều, càng dễ dàng thông linh thành công.</Desc>
+      <TargetDesc>Mời lựa chọn một cái kiến trúc</TargetDesc>
+    </Text>
+    <Text Name="ZaoHuaSuTi">
+      <DisplayName>Tạo Hóa Tố Thể</DisplayName>
+      <Desc>Tiêu hao một viên tạo hóa ngọc tử, đem mục tiêu tuổi tác tái tạo vì 14 Tuổi trạng thái, cũng khôi phục tổn thất tất cả thân thể bộ kiện. Như đối tinh quái sử dụng, thì sẽ vì tạo nên một bộ mới tinh thân thể.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="DianHua">
+      <DisplayName>Tạo Hóa Khí Tức</DisplayName>
+      <Desc>Thi triển pháp thuật mô phỏng thiên đạo đủ loại biến hóa, phát động vật cảm nhận được tạo hóa huyền diệu, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_Angry">
+      <DisplayName>Thông Tâm: Phẫn Hận</DisplayName>
+      <Desc>Sử dụng Mộc thuộc tính linh khí, phát động sản vật sinh phẫn hận tình cảm, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_Happy">
+      <DisplayName>Thông Tâm: Hỉ Nhạc</DisplayName>
+      <Desc>Sử dụng Hỏa thuộc tính linh khí, phát động sản vật sinh vui vẻ tình cảm, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_Miss">
+      <DisplayName>Thông Tâm: Tư Niệm</DisplayName>
+      <Desc>Sử dụng Thổ thuộc tính linh khí, phát động sản vật sinh tưởng niệm tình cảm, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_Afraid">
+      <DisplayName>Thông Tâm: Cụ Phố</DisplayName>
+      <Desc>Sử dụng Thủy thuộc tính linh khí, phát động sản vật rất sợ sợ tình cảm, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_Worry">
+      <DisplayName>Thông Tâm: Ưu Lự</DisplayName>
+      <Desc>Sử dụng Kim thuộc tính linh khí, phát động sản vật sinh sầu lo tình cảm, xúc tiến linh trí thức tỉnh. Cử động lần này có tổn thương thiên đạo, tiêu hao thọ nguyên.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="Magic_YuanLing">
+      <DisplayName>Nguyên Linh Bổ Thiên Quyết</DisplayName>
+      <Desc>Đối bí bảo phôi thai sử dụng, tiêu hao 1 Mai nguyên linh chi phách, khiến cho kích hoạt điều kiện trực tiếp thỏa mãn.</Desc>
+      <TargetDesc>Mời lựa chọn một cái pháp bảo phôi thai</TargetDesc>
+    </Text>
+  </List>
+</Texts>

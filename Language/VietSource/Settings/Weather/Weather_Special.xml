@@ -1,0 +1,111 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LingUpWave_Sp">
+      <DisplayName>Linh Khí Cuồng Triều</DisplayName>
+      <StoryDesc>Linh khí bộc phát bên trong</StoryDesc>
+    </Text>
+    <Text Name="FireRain">
+      <DisplayName>Trung Vũ</DisplayName>
+    </Text>
+    <Text Name="Rainstorm_Teach">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <StoryDesc>Mưa to như thác nước bên trong</StoryDesc>
+    </Text>
+    <Text Name="Rainstorm_Teach2">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <StoryDesc>Mưa to như thác nước bên trong</StoryDesc>
+    </Text>
+    <Text Name="LightningStorm_Hack">
+      <DisplayName>Lôi Bạo</DisplayName>
+      <StoryDesc>Nghịch chuyển nhân quả, làm trời nổi giận.</StoryDesc>
+    </Text>
+    <Text Name="Rainstorm_AllSeason">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <StoryDesc>Mưa to như thác nước bên trong</StoryDesc>
+    </Text>
+    <Text Name="Fohn_AllSeason">
+      <DisplayName>Phần Phong</DisplayName>
+      <StoryDesc>Gió phơn hừng hực bên trong</StoryDesc>
+    </Text>
+    <Text Name="DustStorm_AllSeason">
+      <DisplayName>Trần Bạo</DisplayName>
+      <StoryDesc>Đầy trời cát vàng bên trong</StoryDesc>
+    </Text>
+    <Text Name="Miasma_AllSeason">
+      <DisplayName>Chướng Khí</DisplayName>
+      <StoryDesc>Chướng khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="LightningStorm_AllSeason">
+      <DisplayName>Lôi Bạo</DisplayName>
+      <StoryDesc>Lôi bạo oanh minh bên trong, điện xà cuồng vũ bên trong</StoryDesc>
+    </Text>
+    <Text Name="JinLingMiMan">
+      <DisplayName>Kim Linh Di Mạn</DisplayName>
+      <StoryDesc>Kim thuộc tính linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="MuLingMiMan">
+      <DisplayName>Mộc Linh Di Mạn</DisplayName>
+      <StoryDesc>Mộc thuộc tính linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="ShuiLingMiMan">
+      <DisplayName>Thủy Linh Di Mạn</DisplayName>
+      <StoryDesc>Thủy thuộc tính linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="HuoLingMiMan">
+      <DisplayName>Hỏa Linh Di Mạn</DisplayName>
+      <StoryDesc>Hỏa thuộc tính linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="TuLingMiMan">
+      <DisplayName>Thổ Linh Di Mạn</DisplayName>
+      <StoryDesc>Thổ thuộc tính linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="LingUpWave_Big">
+      <DisplayName>Linh Khí Bành Phái</DisplayName>
+      <StoryDesc>Linh khí bành trướng bên trong</StoryDesc>
+    </Text>
+    <Text Name="LingRarefiedWave_Big">
+      <DisplayName>Linh Khí Khô Kiệt</DisplayName>
+      <StoryDesc>Linh khí khô kiệt bên trong</StoryDesc>
+    </Text>
+    <Text Name="Weather_Boss_Drought">
+      <DisplayName>Dị Thường Đích Cao Ôn</DisplayName>
+      <StoryDesc>Tại dị thường nhiệt độ cao bên trong</StoryDesc>
+    </Text>
+    <Text Name="Weather_Boss_HighTemp">
+      <DisplayName>Gia Kịch Đích Cán Hạn</DisplayName>
+      <StoryDesc>Tựa hồ càng ngày càng nghiêm trọng khô hạn bên trong</StoryDesc>
+    </Text>
+    <Text Name="DimCave">
+      <DisplayName>Động Huyệt</DisplayName>
+      <StoryDesc>Lờ mờ hang động</StoryDesc>
+    </Text>
+    <Text Name="ForestRain">
+      <DisplayName>Hạ Vũ</DisplayName>
+      <StoryDesc>Rừng mưa công chính đang đổ mưa</StoryDesc>
+    </Text>
+    <Text Name="SunSet">
+      <DisplayName>Vãn Hà</DisplayName>
+      <StoryDesc>Vãn Hà</StoryDesc>
+    </Text>
+    <Text Name="DustPlace">
+      <DisplayName>Trần Bạo</DisplayName>
+      <StoryDesc>Đầy trời cát vàng bên trong</StoryDesc>
+    </Text>
+    <Text Name="EverSnow">
+      <DisplayName>Tiểu Tuyết</DisplayName>
+      <StoryDesc>Tiểu Tuyết nhao nhao, tơ bạc đầy trời, tuyết mịn tung bay</StoryDesc>
+    </Text>
+    <Text Name="Weather_Magic_ZhenShuiJieJie">
+      <DisplayName>Cửu Âm Chân Thủy Giới</DisplayName>
+      <StoryDesc>Cửu Âm chân thủy giới bên trong</StoryDesc>
+    </Text>
+    <Text Name="Weather_Magic_BeiDouJianJie">
+      <DisplayName>Bắc Đấu Kiếm Giới</DisplayName>
+      <StoryDesc>Bắc Đẩu kiếm giới bên trong</StoryDesc>
+    </Text>
+    <Text Name="Weather_Magic_ZhenHuoJieJie">
+      <DisplayName>Cửu Dương Thần Hỏa Giới</DisplayName>
+      <StoryDesc>Cửu Dương thần hỏa giới bên trong</StoryDesc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,24 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Magic_MakeHorse_1">
+      <DisplayName>Phong Linh Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phong Linh Thuật \n Đối thấp hơn mình cảnh giới hôn mê hoặc ngã xuống đất yêu thú sử dụng, đem phong ấn vì linh khế.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_WanWuTongLing1">
+      <DisplayName>Huyền Hồn Tạo Mệnh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Huyền Hồn tạo mệnh \n Tiêu hao 7 Mai u phách cùng 3 Mai linh phách, nếm thử làm mục tiêu vật phẩm thông linh. Thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Vật phẩm tại thông linh bên trong lúc không thể bị lần nữa thông linh. Thi thuật giả đạo hạnh càng cao, vật phẩm bị thông linh số lần càng nhiều, càng dễ dàng thông linh thành công.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_WanWuTongLing2">
+      <DisplayName>Mệnh Hỏa Trúc Linh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Mệnh lửa trúc linh \n Tiêu hao mười năm mệnh nguyên cùng 1 Mai nguyên linh chi phách, nếm thử làm mục tiêu kiến trúc thông linh. Thông linh kết quả phải cần một khoảng thời gian mới có thể xuất hiện. Kiến trúc tại thông linh bên trong lúc không thể bị lần nữa thông linh. Thi thuật giả đạo hạnh càng cao, kiến trúc bị thông linh số lần càng nhiều, càng dễ dàng thông linh thành công.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_ZaoHuaSuTi">
+      <DisplayName>Tạo Hóa Tố Thể</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tạo hóa tố thể \n Tiêu hao một viên tạo hóa ngọc tử, đem mục tiêu tuổi tác tái tạo vì 14 Tuổi trạng thái, cũng khôi phục tổn thất tất cả thân thể bộ kiện.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_YuanLing">
+      <DisplayName>Nguyên Linh Bổ Thiên Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Nguyên linh Bổ Thiên quyết \n Đối bí bảo phôi thai sử dụng, tiêu hao 1 Mai nguyên linh chi phách, khiến cho kích hoạt điều kiện trực tiếp thỏa mãn.[/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

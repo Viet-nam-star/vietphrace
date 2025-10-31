@@ -1,0 +1,32 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="GodPractice_GodPowerEffect">
+      <DisplayName>Thần Tính</DisplayName>
+      <Desc>Theo thần tính đề cao, nhân vật đối thần lực chưởng khống liền càng cao, năng lực chiến đấu cũng càng mạnh, đồng thời tâm tình co lại thả hệ số cũng sẽ đề cao.</Desc>
+    </Text>
+    <Text Name="GodPractice_GodPowerEffect_A">
+      <DisplayName>Thần Tính</DisplayName>
+      <Desc>0-30 Điểm thần tính hiệu quả thực tế</Desc>
+    </Text>
+    <Text Name="GodPractice_GodPowerEffect_B">
+      <DisplayName>Thần Tính</DisplayName>
+      <Desc>30-100 Điểm thần tính hiệu quả thực tế</Desc>
+    </Text>
+    <Text Name="GodPractice_Xinzhai">
+      <DisplayName>Tâm Trai</DisplayName>
+      <Desc>Thông qua tâm trai, tạm thời giảm xuống tâm tình ảnh hưởng, tâm trai chỗ tiêu tốn thời gian càng dài, tâm trai sau khi thành công hiệu quả tiếp tục thời gian càng dài. Trong lòng trai quá trình bên trong, tâm cảnh sẽ không cải biến.</Desc>
+    </Text>
+    <Text Name="GodPractice_GodLike">
+      <DisplayName>Thần Hóa</DisplayName>
+      <Desc>Tạm thời đem thần tính điều chỉnh đến 99.99%, tiếp tục 300 Giây, tại kết thúc sau vĩnh cửu thu hoạch được 1% Thần tính.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_XinYang_KeJi">
+      <DisplayName>Khắc Kỷ</DisplayName>
+      <Desc>Tín ngưỡng tu hành - Khắc kỷ</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_XinYang_ZongYu">
+      <DisplayName>Tung Dục</DisplayName>
+      <Desc>Tín ngưỡng tu hành - Túng dục</Desc>
+    </Text>
+  </List>
+</Texts>

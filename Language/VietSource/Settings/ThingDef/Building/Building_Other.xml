@@ -1,0 +1,39 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Building_Jiaolong_Body" sParam="Building">
+      <ThingName>Giao Long Thi Thể</ThingName>
+      <Desc>Giao long vẫn lạc sau lưu lại thi thể.</Desc>
+    </Text>
+    <Text Name="Building_Dragon_Hole" sParam="Building">
+      <ThingName>Thần Bí Động Huyệt</ThingName>
+      <Desc>Trong huyệt động thỉnh thoảng sẽ phát ra cường đại ý niệm, hướng ngươi đưa ra tế tự yêu cầu. Có thể thông qua gian phòng phong thuỷ trấn áp, gian phòng phong thuỷ càng tốt, hoạt tính càng thấp, đưa ra tế tự khoảng cách càng dài. Mỗi lần thành công tế tự đều sẽ tăng cường thần bí trong huyệt động ý niệm, trấn áp độ khó cũng sẽ đề cao.</Desc>
+      <StoryBnts.0.Name>Kích Nộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử lấp chôn hang động.</StoryBnts.0.Desc>
+      <StoryBnts.0.Script>local t = bind.ID; CS.Wnd_Message.Show("Trong huyệt động ý niệm tràn ngập nguy hiểm mà khí tức cường đại, nhất định phải chọc giận nó sao?( Chấp hành nên mệnh lệnh sẽ triệu hồi ra thượng cổ chi thú, nếu như không có chuẩn bị sẵn sàng, sẽ có khả năng dẫn đến diệt môn, làm ơn tất nghĩ lại.)", 2, function(b) if (b ~= "1") then return end local hole = ThingMgr:FindThingByID(t); if (hole == nil) then return end hole.luaclass:GetTable:BornYaoLong end)</StoryBnts.0.Script>
+    </Text>
+    <Text Name="Building_Xiongfeng_dan" sParam="Building">
+      <ThingName>Hung Phượng Chi Noãn</ThingName>
+      <Desc>Cực nhiệt lại phát ra hào quang chói sáng, nó ngay tại hấp thu linh khí cũng nếm thử phục sinh.</Desc>
+    </Text>
+    <Text Name="Building_Xiongfeng_danbroken" sParam="Building">
+      <ThingName>Hung Phượng Chi Noãn</ThingName>
+      <Desc>Linh khí khô cạn mà gián đoạn Niết Bàn hung phượng chi noãn.</Desc>
+    </Text>
+    <Text Name="Building_Zhulong_yingdan" sParam="Building">
+      <ThingName>Âm Chi Noãn</ThingName>
+      <Desc>Có đồ vật gì đang cố gắng nở ra, cần dùng đại cát phong thuỷ trấn áp.</Desc>
+    </Text>
+    <Text Name="Building_Zhulong_yangdan" sParam="Building">
+      <ThingName>Dương Chi Noãn</ThingName>
+      <Desc>Có đồ vật gì đang cố gắng nở ra, cần dùng đại hung phong thuỷ trấn áp.</Desc>
+    </Text>
+    <Text Name="Building_Zhulong_yingdan_broken" sParam="Building">
+      <ThingName>Âm Chi Noãn ( Tử Vong )</ThingName>
+      <Desc>Đã tử vong</Desc>
+    </Text>
+    <Text Name="Building_Zhulong_yangdan_broken" sParam="Building">
+      <ThingName>Dương Chi Noãn ( Tử Vong )</ThingName>
+      <Desc>Đã tử vong</Desc>
+    </Text>
+  </List>
+</Texts>

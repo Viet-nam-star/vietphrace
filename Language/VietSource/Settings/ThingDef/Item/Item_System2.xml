@@ -1,0 +1,46 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_ShangGuYiWenLu1" sParam="Item">
+      <ThingName>《 Thượng Cổ Dị Văn · Tiên Ma Chi Chiến · Quyển Nhất 》</ThingName>
+      <Desc>Ghi chép thượng cổ dị văn liên quan tới Tiên Ma chi chiến mật quyển, phía trên văn tự nhìn qua không hiểu thấu, tựa hồ được cho thêm một loại nào đó mật chú.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc bí văn</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ShangGuYiWenLu5" sParam="Item">
+      <ThingName>《 Thượng Cổ Dị Văn · Tiên Ma Chi Chiến · Quyển Ngũ 》</ThingName>
+      <Desc>Ghi chép thượng cổ dị văn liên quan tới Tiên Ma chi chiến mật quyển, phía trên văn tự nhìn qua không hiểu thấu, tựa hồ được cho thêm một loại nào đó mật chú.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc bí văn</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ShangGuYiWenLu7" sParam="Item">
+      <ThingName>《 Thượng Cổ Dị Văn · Tiên Ma Chi Chiến · Quyển Thất 》</ThingName>
+      <Desc>Ghi chép thượng cổ dị văn liên quan tới Tiên Ma chi chiến mật quyển, phía trên văn tự nhìn qua không hiểu thấu, tựa hồ được cho thêm một loại nào đó mật chú.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc bí văn</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ShangGuYiWenLu15" sParam="Item">
+      <ThingName>《 Thượng Cổ Dị Văn · Tiên Ma Chi Chiến · Quyển Thập Ngũ 》</ThingName>
+      <Desc>Ghi chép thượng cổ dị văn liên quan tới Tiên Ma chi chiến mật quyển, phía trên văn tự nhìn qua không hiểu thấu, tựa hồ được cho thêm một loại nào đó mật chú.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tìm đọc bí văn</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_TaiYiMiDian" sParam="Item">
+      <ThingName>《 Thái Nhất Bí Điển 》</ThingName>
+      <Desc>Một bản ghi chép Thái Nhất Môn lịch sử sách, trong đó ghi chép Thái Nhất Môn trăm năm trước lập phái cho tới bây giờ đủ loại đại sự, mười phần có kỷ niệm ý nghĩa. Nhưng cẩn thận nghiên cứu liền có thể phát hiện, cuốn sách này lấy năm loại thiên tài địa bảo cô đọng sợi tơ dệt thành, có vạn pháp bất xâm chi diệu, chỉ là mang ở trên người đều có thể đề cao Linh Khí Hộ Thuẫn hiệu quả, chậm lại Ngũ Hành tổn thương diệu dụng, thật không dám tin tưởng Thái Nhất Môn dạng này một cái tiểu môn phái dùng loại vật này ghi chép môn phái lịch sử, quả thực xa xỉ không tưởng nổi.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Thư Sách</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_JinXiaCanJuan" sParam="Item">
+      <ThingName>《 Kim Hạp Tàn Quyển 》</ThingName>
+      <Desc>Một bản từ ngọc tinh đầm kim trong hộp bay ra quyển trục, lúc đầu sóng linh khí yếu ớt, không chút nào thu hút. Nhưng bao khỏa trên đó kì lạ pháp ấn gây nên chú ý của ngươi, cái này pháp ấn cùng ngươi thăm dò diệt môn chi mê quá trình bên trong gặp qua cổ phác không trọn vẹn pháp ấn tựa hồ là một mạch tương thừa. Ngươi có một loại trực giác, vật này tất nhiên cùng ngươi điều tra sự tình có quan hệ rất lớn.</Desc>
+      <Item.FabaoSuffix>Quyển</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Đọc</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Tra Duyệt Thư Sách</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

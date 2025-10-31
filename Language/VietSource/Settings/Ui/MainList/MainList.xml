@@ -1,0 +1,1116 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Wall">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="Barrier">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="Barrier2">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="Door">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="WoodRoof">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="StoneRoof">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="Door_WanYao">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="YaoRoof">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="WoodRoof_SpringFestival">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="StoneRoof_SpringFestival">
+      <Type>Kết cấu</Type>
+    </Text>
+    <Text Name="Bed">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="Table">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="SmallTable">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="DoubleBed">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="WaterTank">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="Building_Tomb">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="Building_BigTomb">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="Building_ItemShelf">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="Building_ShuZhuangTai">
+      <Type>Sinh Hoạt</Type>
+    </Text>
+    <Text Name="MaterialWorkPlace">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="WorkPlace">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="PuppetPlace">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="Bonfire">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="Well">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="Kitchen">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="HandWorkTable">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="WoodShed">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="StoneMaker">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="MedicineTable">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="WeaponMaker">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="Furnace">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="MillStone">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="TailorTable">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="TextileTable">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="CalligraphyTable">
+      <Type>Công Tác</Type>
+    </Text>
+    <Text Name="BasePracticePlace">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="ExploreBackPlace">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="TrainingDummy">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_BookShelf_CangJing">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="FengShui">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="RefiningCushion">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="DanStove">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_XiaoDanLu1">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_XiaoDanLu2">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Cushion">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_MagicCushion">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="TheGate">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_SacrificialTable">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_Zhong">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Build_TheBigGate">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Build_KunLunFang">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Build_BaiManFang">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Build_WanYaoMen">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_Spring2021_1">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_BigSwordPillar">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="SmallPool">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Building_RPG_YingTianTai">
+      <Type>Môn Phái</Type>
+    </Text>
+    <Text Name="Candlestick">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern1">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern3">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern4">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern5">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern6">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="StreetLight">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="StreetLight1">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="StreetLight2">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Lantern_S1">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_DiMuJiDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_QingShaDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_HuangLongDengTai">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_LianHuaDengTai">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_XieXiDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_KuLouDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_XiongKuiDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_YaoHuoPen">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_ChangMingDeng">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_2">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_3">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_4">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_5">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_6">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_7">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_8">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_9">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_Spring2021_10">
+      <Type>Trang Sức</Type>
+      <Label>Đăng sức</Label>
+    </Text>
+    <Text Name="Building_BigTripod">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_SmallTripod">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_BigCenser">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_SmallCenser">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_BigVase">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_SmallVase">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_MoWenHuaPing">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_Screen1">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_XiePingFeng">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_BookShelf">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_ShaZhang1">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_ShaZhang2">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_JuXingXiangLu">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_HuoDing">
+      <Type>Trang Sức</Type>
+      <Label>Gia Cụ</Label>
+    </Text>
+    <Text Name="Building_JiaShan1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_JiaShan2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_PenZai1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_PenZai2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_KuLouHuaPing">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi3">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi4">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi5">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_QiShi6">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi3">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi4">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi5">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi6">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai3">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai4">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi1">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi2">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi3">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi4">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi5">
+      <Type>Trang Sức</Type>
+      <Label>Cảnh quan</Label>
+    </Text>
+    <Text Name="Building_LingShu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LingShu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LingShu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LingShu4">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LingShu5">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LingShu6">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ZiXiaoJuShu">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu4">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_TaoShu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_TaoShu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_TaoShu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu4">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu5">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_YuShu6">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu4">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu5">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_GuMu6">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu3">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_LuoTuoCao">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_CongRong1">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_CongRong2">
+      <Type>Trang Sức</Type>
+      <Label>Kỳ mộc</Label>
+    </Text>
+    <Text Name="Building_Flag1">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_Flag2">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_Flag3">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_Gu">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_ShiBei">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_Tower2">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_Tower">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_LingDiShuiChi">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_LianFaTan">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_TaiXuanBingZhu">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YanDiTai">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_TengLongZhu">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_JianYiFuDiao">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_ShuiLianTai">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_DiMuMiXue">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_QiShaJianZhu">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_QingTongFanQi">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_DiMuJiQi">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_MoMenJiQi">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_MoMenJiQi1">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian1">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian2">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian3">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_TianSheQi">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_JuXingShouGu">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_LongXingYuanPan">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YaoShouDing">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_YaoZuXingJia">
+      <Type>Trang Sức</Type>
+      <Label>Phong cảnh</Label>
+    </Text>
+    <Text Name="Building_StoneMan">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_StoneLion">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_StoneLion2">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_StoneLion3">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_Statue1">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_Statue2">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_Statue3">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_BingFengDiaoSu">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_QingTongLong">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_QingTongShouXiangLu">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_XieLongDiaoXiang">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_MoZhuaDiaoSu">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_DiMuKuiShou">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_YaoZuDiaoXiang">
+      <Type>Trang Sức</Type>
+      <Label>Điêu Tượng</Label>
+    </Text>
+    <Text Name="Building_SleeveSpace">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_SleeveSpace1">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_BaBaoGongDe_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_ShuShanJianChi_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_LingYuFeng_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_QiShaShenBei_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="Building_YaoZuYiHai_Our">
+      <Type>Kỳ quan</Type>
+    </Text>
+    <Text Name="TicTacToe">
+      <Type>Ngu Nhạc</Type>
+    </Text>
+    <Text Name="CageShelf">
+      <Type>Ngu Nhạc</Type>
+    </Text>
+    <Text Name="GoTable">
+      <Type>Ngu Nhạc</Type>
+    </Text>
+    <Text Name="GuzhengTable">
+      <Type>Ngu Nhạc</Type>
+    </Text>
+    <Text Name="Firecracker">
+      <Type>Ngu Nhạc</Type>
+    </Text>
+    <Text Name="RemoveFloor">
+      <Type>Địa Bản</Type>
+      <Display>Dỡ bỏ sàn nhà</Display>
+      <Desc>[color=#0000FF] Dỡ bỏ sàn nhà [/color]([keycode]RemoveFloor[/keycode])\n Dỡ bỏ nhân tạo sàn nhà.\n Công việc loại hình: Trúc công</Desc>
+    </Text>
+    <Text Name="Carpet1">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor30">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor31">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor32">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor33">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor1">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor2">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor3">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor4">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor5">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor6">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor7">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor8">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor9">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor10">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor11">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor12">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor13">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor14">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor15">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor16">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor17">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor18">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor19">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor20">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor21">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor22">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor23">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor24">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor25">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor26">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor27">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor28">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="Floor29">
+      <Type>Địa Bản</Type>
+    </Text>
+    <Text Name="LsDogHouse">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LsDog_Carve">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LsFox_Carve">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LsDragon_Carve">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LsPhoenix_Carve">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LingShouShitPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSEnemyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSVistorCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSEnemyBodyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSWaiBodyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSVistorBodyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSNeiBodyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSMortalBodyCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="LSMortalCarryPlace">
+      <Type>Linh sủng</Type>
+    </Text>
+    <Text Name="AreaStorage">
+      <Type>Khu Vực</Type>
+      <Display>Nhà kho</Display>
+      <Desc>Lôi kéo lấy phân chia một cái nhà kho, nhân vật sẽ đem vật phẩm vận chuyển đến khu vực bên trong cất giữ.\n Công việc loại hình: Khổ công</Desc>
+    </Text>
+    <Text Name="AreaPlant">
+      <Type>Khu Vực</Type>
+      <Display>Nông Điền</Display>
+      <Desc>Lôi kéo lấy phân chia một cái đồng ruộng, nhân vật sẽ ở đây trồng đối ứng thu hoạch.\n Công việc loại hình: Nông dân</Desc>
+    </Text>
+    <Text Name="DiscipleAreaPlant">
+      <Type>Khu Vực</Type>
+      <Display>Dược điền</Display>
+      <Desc>Lôi kéo lấy phân chia một cái dược điền, nhân vật sẽ ở đây trồng đối ứng tiên thảo linh dược.\n Công việc loại hình: Nông dân</Desc>
+    </Text>
+    <Text Name="AreaBreeding">
+      <Type>Khu Vực</Type>
+      <Display>Nuôi dưỡng khu</Display>
+      <Desc>Lôi kéo lấy phân chia một cái nuôi dưỡng khu, đã thuần dưỡng động vật phạm vi hoạt động có thể an bài đến tận đây</Desc>
+    </Text>
+    <Text Name="AreaTrade">
+      <Type>Khu Vực</Type>
+      <Display>Giao Dịch Khu</Display>
+      <Desc>Lôi kéo lấy phân chia một cái giao dịch khu</Desc>
+    </Text>
+    <Text Name="RemoveStorageArea">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra nhà kho</Display>
+      <Desc>Gỡ ra nhà kho.</Desc>
+    </Text>
+    <Text Name="RemovePlantArea">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra đồng ruộng</Display>
+      <Desc>Gỡ ra đồng ruộng.</Desc>
+    </Text>
+    <Text Name="RemoveDiscipleAreaPlant">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra dược điền</Display>
+      <Desc>Dỡ bỏ dược điền.</Desc>
+    </Text>
+    <Text Name="RemoveAreaBreeding">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra nuôi dưỡng khu</Display>
+      <Desc>Dỡ bỏ nuôi dưỡng khu.</Desc>
+    </Text>
+    <Text Name="RemoveAreaTrade">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra khu giao dịch</Display>
+      <Desc>Dỡ bỏ khu giao dịch.</Desc>
+    </Text>
+    <Text Name="AreaTang">
+      <Type>Khu Vực</Type>
+      <Display>Phân đường</Display>
+      <Desc>Lôi kéo lấy phân chia một cái phân đường khu vực, nhân vật sở thuộc phân đường khu vực sẽ có ngoài định mức tăng thêm hiệu quả.</Desc>
+    </Text>
+    <Text Name="RemoveTangArea">
+      <Type>Khu Vực</Type>
+      <Display>Gỡ ra phân đường</Display>
+      <Desc>Gỡ ra phân đường khu vực</Desc>
+    </Text>
+    <Text Name="FillSoil">
+      <Type>Khu Vực</Type>
+    </Text>
+    <Text Name="FillShallowWater">
+      <Type>Khu Vực</Type>
+    </Text>
+    <Text Name="FillFertileSoil">
+      <Type>Khu Vực</Type>
+    </Text>
+    <Text Name="BlueprintCreat">
+      <Type>Bản thiết kế</Type>
+      <Label>Toàn bộ</Label>
+      <Display>Dẫn xuất bản thiết kế</Display>
+      <Desc>Dẫn xuất kiến trúc bản thiết kế</Desc>
+    </Text>
+    <Text Name="MyBlueprintCreat">
+      <Type>Bản thiết kế</Type>
+      <Label>Ta bản thiết kế</Label>
+      <Display>Dẫn xuất bản thiết kế</Display>
+      <Desc>Dẫn xuất kiến trúc bản thiết kế</Desc>
+    </Text>
+    <Text Name="WBlueprintCreat">
+      <Type>Bản thiết kế</Type>
+      <Label>Vạn giới Thiên Cung</Label>
+      <Display>Dẫn xuất bản thiết kế</Display>
+      <Desc>Dẫn xuất kiến trúc bản thiết kế</Desc>
+    </Text>
+    <Text Name="Harvest">
+      <Display>Thu Hoạch</Display>
+      <Desc>[color=#0000FF] Thu hoạch thực vật [/color]([keycode]Harvest[/keycode])\n Thu hoạch thực vật, lấy thu hoạch được trái cây sản phẩm.\n Công việc loại hình: Nông dân</Desc>
+    </Text>
+    <Text Name="Log">
+      <Display>Khảm Phạt</Display>
+      <Desc>[color=#0000FF] Chặt cây cây cối [/color]([keycode]Log[/keycode])\n Chặt cây cây cối, lấy thu hoạch được gỗ thô.\n Công việc loại hình: Mộc khách</Desc>
+    </Text>
+    <Text Name="Mine">
+      <Display>Khai thác</Display>
+      <Desc>[color=#0000FF] Khai thác tài nguyên khoáng sản [/color]([keycode]Mine[/keycode])\n Khai thác ngọn núi khoáng mạch, lấy thu hoạch được tảng đá hoặc kim loại.\n Công việc loại hình: Nghề đục đá</Desc>
+    </Text>
+    <Text Name="Cutoff">
+      <Display>Thanh trừ</Display>
+      <Desc>[color=#0000FF] Thanh trừ khu vực [/color]([keycode]Cutoff[/keycode])\n Thanh trừ khu vực bên trong tất cả thảm thực vật những vật này.\n Công việc loại hình: Mộc khách</Desc>
+    </Text>
+    <Text Name="Dismantle">
+      <Display>Sách Trừ</Display>
+      <Desc>[color=#0000FF] Dỡ bỏ kiến trúc [/color]([keycode]Dismantle[/keycode])\n Dỡ bỏ khu vực bên trong tất cả kiến trúc.\n Công việc loại hình: Trúc công</Desc>
+    </Text>
+    <Text Name="Explore">
+      <Display>Tham Tác</Display>
+      <Desc>[color=#0000FF] Thăm dò khu vực [/color]([keycode]Explore[/keycode])\n Thăm dò một cái bị mê vụ bao trùm khu vực. Nhân vật tại thăm dò quá trình bên trong sẽ tiêu hao càng nhiều tinh lực.\n Công việc loại hình: Thợ săn</Desc>
+    </Text>
+    <Text Name="Hunting">
+      <Display>Thú Liệp</Display>
+      <Desc>[color=#0000FF] Đi săn động vật [/color]([keycode]Hunting[/keycode])\n Đánh giết cũng đồ tể động vật hoang dã.\n Công việc loại hình: Thợ săn</Desc>
+    </Text>
+    <Text Name="Melting">
+      <Display>Dung Luyện</Display>
+      <Desc>[color=#0000FF] Dung luyện vật phẩm [/color]([keycode]Melting[/keycode])\n Nội môn đệ tử sẽ nếm thử đem vật phẩm dung luyện vì linh thạch.\n Mỗi 5000 Linh khí có thể dung luyện làm một cái linh thạch. Nếu như là pháp bảo, thì pháp bảo phẩm giai càng cao, dung luyện ra linh thạch càng nhiều.</Desc>
+    </Text>
+    <Text Name="CancelCMD">
+      <Display>Hủy bỏ</Display>
+      <Desc>[color=#0000FF] Hủy bỏ mệnh lệnh [/color]([keycode]CancelCMD[/keycode])\n Hủy bỏ rơi phạm vi bên trong đã tuyên bố mệnh lệnh.</Desc>
+    </Text>
+    <Text Name="ClearPlant">
+      <Display>Thực vật</Display>
+      <Desc>[color=#0000FF] Thanh trừ thực vật [/color]\n Thanh trừ khu vực bên trong tất cả thực vật.</Desc>
+    </Text>
+    <Text Name="ClearMine ">
+      <Display>Khoáng Thạch</Display>
+      <Desc>[color=#0000FF] Thanh trừ khoáng thạch [/color]\n Thanh trừ khu vực bên trong tất cả khoáng thạch.</Desc>
+    </Text>
+    <Text Name="ClearBuilding">
+      <Display>Kiến trúc</Display>
+      <Desc>[color=#0000FF] Thanh trừ kiến trúc [/color]\n Thanh trừ khu vực bên trong tất cả kiến trúc.</Desc>
+    </Text>
+    <Text Name="ClearFloor">
+      <Display>Địa Bản</Display>
+      <Desc>[color=#0000FF] Thanh trừ sàn nhà [/color]\n Thanh trừ khu vực bên trong nhân tạo sàn nhà.</Desc>
+    </Text>
+    <Text Name="ClearItem">
+      <Display>Vật phẩm</Display>
+      <Desc>[color=#0000FF] Thanh trừ vật phẩm [/color]\n Thanh trừ khu vực bên trong tất cả vật phẩm.</Desc>
+    </Text>
+    <Text Name="Dismantle2">
+      <Display>Trùng kiến</Display>
+      <Desc>[color=#0000FF] Trùng kiến kiến trúc [/color]([keycode]Dismantle[/keycode])\n Trùng kiến khu vực bên trong tất cả phế tích.\n Công việc loại hình: Trúc công</Desc>
+    </Text>
+    <Text Name="CancelCMD2">
+      <Display>Cấm dùng</Display>
+      <Desc>[color=#0000FF] Vật phẩm cấm dùng [/color]([keycode]CancelCMD[/keycode])\n Hủy bỏ / Kích hoạt vật phẩm cấm dùng trạng thái, lấy khung tuyển điểm xuất phát vật phẩm trạng thái làm chuẩn.</Desc>
+    </Text>
+  </List>
+</Texts>

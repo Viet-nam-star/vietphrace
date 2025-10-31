@@ -1,0 +1,31 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobFreePatrol">
+      <DisplayName>Tuần La</DisplayName>
+    </Text>
+    <Text Name="JobFreeFollow">
+      <DisplayName>Cân Tùy</DisplayName>
+    </Text>
+    <Text Name="JobFollow">
+      <DisplayName>Cân Tùy</DisplayName>
+    </Text>
+    <Text Name="JobGoOutspread">
+      <DisplayName>Thượng Nhậm Chủ Trì</DisplayName>
+    </Text>
+    <Text Name="JobLeaveOutspread">
+      <DisplayName>Tá Nhậm Hồi Quy</DisplayName>
+    </Text>
+    <Text Name="JobGoOutsMember">
+      <DisplayName>Thành Vi Đệ Tử</DisplayName>
+    </Text>
+    <Text Name="JobSpringXiaoYao">
+      <DisplayName>Tiểu Yêu Tuần Du</DisplayName>
+    </Text>
+    <Text Name="JobSpringXiaoYaoEscape">
+      <DisplayName>Thụ Kinh Đào Bào</DisplayName>
+    </Text>
+    <Text Name="JobDiMuWish">
+      <DisplayName>Tiền Vãng Hứa Nguyện</DisplayName>
+    </Text>
+  </List>
+</Texts>

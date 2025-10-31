@@ -1,0 +1,69 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Boss_Zhulong">
+      <DisplayName>Chúc Long</DisplayName>
+    </Text>
+    <Text Name="Boss_ZhulongFight">
+      <DisplayName>Chúc Long</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_ShadowFight">
+      <DisplayName>Huyễn Ảnh Chiến Đấu Súc Phóng</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_YangShadow">
+      <DisplayName>Quang Chi Huyễn Ảnh</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_YinShadow">
+      <DisplayName>Ám Chi Huyễn Ảnh</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_LongPuFix">
+      <DisplayName>Long Phó Tu Chính</DisplayName>
+    </Text>
+    <Text Name="Boss_ZhuLong_Part">
+      <DisplayName>Chúc Long Bộ Vị</DisplayName>
+    </Text>
+    <Text Name="Boss_ZhulongShadow">
+      <DisplayName>Chúc Long Ảnh Tử</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_NightGod">
+      <DisplayName>Vĩnh Dạ Chi Thần</DisplayName>
+      <Desc>Mỗi 6 Giây thu hoạch được 1 Tầng [ Huyền Âm chi tức ], chỉ có dương thuộc tính ( Hỏa Mộc ) Pháp bảo cùng kỹ năng mới có thể tạo thành toàn bộ tổn thương. Thổ thuộc tính pháp bảo có thể tạo thành ít tổn thương. Âm thuộc tính pháp bảo tạo thành tổn thương sẽ bị hấp thu.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_Night">
+      <DisplayName>Huyền Âm Chi Tức</DisplayName>
+      <Desc>100 Tầng Huyền Âm chi tức sẽ phóng thích tâm ma biến hóa.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_DayGod">
+      <DisplayName>Bạch Trú Chi Thần</DisplayName>
+      <Desc>Mỗi 6 Giây thu hoạch được 1 Tầng [ Chí dương chi tức ], chỉ có âm thuộc tính ( Kim thủy ) Pháp bảo cùng kỹ năng mới có thể tạo thành toàn bộ tổn thương. Thổ thuộc tính pháp bảo có thể tạo thành ít tổn thương. Dương thuộc tính pháp bảo tạo thành tổn thương sẽ bị hấp thu.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_Day">
+      <DisplayName>Chí Dương Chi Tức</DisplayName>
+      <Desc>100 Tầng chí dương chi tức sẽ phóng thích nghiệp lực biến hóa.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_Shennian">
+      <DisplayName>Thần Niệm Chấn Đãng</DisplayName>
+      <Desc>Mỗi tầng giảm xuống 2 Điểm tâm cảnh, Chúc Long hoán đổi giai đoạn lúc lại bị thanh trừ.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_Zuinie">
+      <DisplayName>Tội Nghiệt Triền Thân</DisplayName>
+      <Desc>Mỗi tầng đề cao 2 Điểm Thiên Khiển, Chúc Long hoán đổi giai đoạn lúc lại bị thanh trừ.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_yehuocanshen">
+      <DisplayName>Nghiệp Hỏa Triền Thân</DisplayName>
+      <Desc>Thiên Khiển đề cao 1000 Điểm, kết thúc lúc vĩnh viễn giảm xuống 200 Điểm.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_yehuocanshen_end">
+      <DisplayName>Nghiệp Hỏa Triền Thân</DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong_xinlingzezao">
+      <DisplayName>Tâm Linh Già Tráo</DisplayName>
+      <Desc>Tâm cảnh giảm xuống 100 Điểm, kết thúc lúc vĩnh viễn đề cao 20 Điểm.</Desc>
+    </Text>
+    <Text Name="Boss_Zhulong_xinlingzezao_end">
+      <DisplayName>Tâm Linh Già Tráo</DisplayName>
+    </Text>
+    <Text Name="Boss_ZhulongIdleEffect">
+      <DisplayName>Chúc Long Đặc Hiệu</DisplayName>
+    </Text>
+  </List>
+</Texts>

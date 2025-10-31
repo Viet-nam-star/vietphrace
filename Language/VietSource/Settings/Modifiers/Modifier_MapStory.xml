@@ -1,0 +1,48 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Story_PracticeSpeed1">
+      <DisplayName>Đề Cao 5% Đích Tu Luyện Tốc Độ.</DisplayName>
+      <Desc>Đề Cao 5% Đích Tu Luyện Tốc Độ.</Desc>
+    </Text>
+    <Text Name="Story_LingMax1">
+      <DisplayName>Tòng Căn Bản Thượng Đề Cao 2% Linh Khí Tối Đại Trị.</DisplayName>
+      <Desc>Tòng Căn Bản Thượng Đề Cao 2% Linh Khí Tối Đại Trị.</Desc>
+    </Text>
+    <Text Name="Story_FabaoPower1">
+      <DisplayName>Tòng Căn Bản Thượng Đề Cao 5% Đích Pháp Bảo Uy Lực.</DisplayName>
+      <Desc>Tòng Căn Bản Thượng Đề Cao 5% Đích Pháp Bảo Uy Lực.</Desc>
+    </Text>
+    <Text Name="Story_LingAbsorbSpeed1">
+      <DisplayName>Tòng Căn Bản Thượng Đề Cao 10% Đích Linh Khí Hấp Thu Tốc Độ.</DisplayName>
+      <Desc>Tòng Căn Bản Thượng Đề Cao 10% Đích Linh Khí Hấp Thu Tốc Độ.</Desc>
+    </Text>
+    <Text Name="Story_WorldMapFlySpeedAddP1">
+      <DisplayName>Đề Cao 50% Đích Ngự Kiếm Phi Hành Tốc Độ.</DisplayName>
+      <Desc>Đề Cao 50% Đích Ngự Kiếm Phi Hành Tốc Độ.</Desc>
+    </Text>
+    <Text Name="Story_ShieldConversionRate1">
+      <DisplayName>Đề Cao 10% Đích Linh Khí Hộ Thuẫn Hiệu Suất.</DisplayName>
+      <Desc>Đề Cao 10% Đích Linh Khí Hộ Thuẫn Hiệu Suất.</Desc>
+    </Text>
+    <Text Name="Story_DragonBlood">
+      <DisplayName>Long Chi Huyết Mạch</DisplayName>
+      <Desc>Long chi huyết mạch thức tỉnh: Căn cốt đề cao 2 Thành; Thần thức đề cao 2 Thành; Từ trên căn bản đề cao 25% Linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="Modifier_Story_BossLong_Wish1">
+      <DisplayName>Quỹ Tặng</DisplayName>
+    </Text>
+    <Text Name="Modifier_Story_BossLong_Wish2">
+      <DisplayName>Quỹ Tặng</DisplayName>
+    </Text>
+    <Text Name="Modifier_Story_BossLong_Wish3">
+      <DisplayName>Quỹ Tặng</DisplayName>
+    </Text>
+    <Text Name="Modifier_Story_BossLong_Wish4">
+      <DisplayName>Quỹ Tặng</DisplayName>
+    </Text>
+    <Text Name="Modifier_GreenBrothel">
+      <DisplayName>Hảo Tâm Tình</DisplayName>
+      <Desc>Tại lục lâu phường giải trí về sau, có được tiếp tục 5 Nhật hảo tâm tình.</Desc>
+    </Text>
+  </List>
+</Texts>

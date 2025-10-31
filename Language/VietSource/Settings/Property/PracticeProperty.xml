@@ -1,0 +1,202 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="NpcFight_SneakValue">
+      <DisplayName>Tiềm Hành Trị</DisplayName>
+      <Desc>Tiềm hành trạng thái dưới ẩn nấp trình độ, tiềm hành giá trị càng cao, càng không dễ dàng bị phát hiện.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="PotentialOfBasepracticeAddValue">
+      <DisplayName>Tiềm Lực Gia Trị</DisplayName>
+      <Desc>Nhân vật mức tiềm lực, ảnh hưởng trúc cơ tốc độ, ảnh hưởng luyện tinh hóa khí hiệu suất.</Desc>
+    </Text>
+    <Text Name="GodPenaltyAddV">
+      <DisplayName>Thiên Khiển Gia Trị</DisplayName>
+      <Desc>Nhân vật Thiên Khiển gia trị.</Desc>
+    </Text>
+    <Text Name="MaxAccumulativeLingAddV">
+      <DisplayName>Đỉnh Lô Chi Hạn Gia Trị</DisplayName>
+      <Desc>Đỉnh lô thời hạn gia trị</Desc>
+    </Text>
+    <Text Name="BasepracticeSpeedCoefficient">
+      <DisplayName>Trúc Cơ Tốc Độ Gia Thành</DisplayName>
+      <Desc>Ngoại môn đệ tử trúc cơ tốc độ.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DeepPracticeSpeedSpecialCoefficient">
+      <DisplayName>Tu Luyện Tốc Độ Gia Thành</DisplayName>
+      <Desc>Kim Đan pháp người tu hành thu hoạch được tu vi tốc độ.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="MindStateBaseValue">
+      <DisplayName>Tâm Cảnh Đích Cơ Sở Trị</DisplayName>
+      <Desc>Nội môn đệ tử tâm cảnh cơ sở giá trị.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficient">
+      <DisplayName>Tâm Cảnh Ổn Định Trình Độ</DisplayName>
+      <Desc>Nội môn đệ tử biến hóa của tâm cảnh tốc độ.</Desc>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficientByMoods">
+      <DisplayName>Tâm Tình Ảnh Hưởng Tâm Cảnh Cải Biến Tốc Độ</DisplayName>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficientByMoods_Easy">
+      <DisplayName>Tâm Tình Ảnh Hưởng Tâm Cảnh Cải Biến Tốc Độ</DisplayName>
+    </Text>
+    <Text Name="InspirationCoefficient">
+      <DisplayName>Lĩnh Ngộ Ngộ Tính Bội Suất</DisplayName>
+      <Desc>Ngộ tính càng cao người càng dễ dàng tại trong sinh hoạt phát sinh lĩnh ngộ.</Desc>
+    </Text>
+    <Text Name="LingAbsorbSpeed">
+      <DisplayName>Linh Khí Hấp Thu Tốc Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="_SPECIAL_NOADD_NpcLingMaxValue">
+      <DisplayName>Căn Bản Linh Khí</DisplayName>
+      <Desc>Người tu hành căn bản linh khí giá trị.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcLingMaxValue">
+      <DisplayName>Linh Khí Tối Đại Trị</DisplayName>
+      <Desc>Nhân vật linh khí cực đại nhất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_SpeedAddV">
+      <DisplayName>Pháp Bảo Luyện Chế Tốc Độ Gia Trị</DisplayName>
+      <Desc>Luyện chế pháp bảo lúc, luyện chế tốc độ gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_SuccessRateAddV">
+      <DisplayName>Pháp Bảo Luyện Chế Thành Công Suất Gia Trị</DisplayName>
+      <Desc>Luyện chế pháp bảo lúc, xác suất thành công gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_LingInheritRateAddV">
+      <DisplayName>Pháp Bảo Luyện Chế Phẩm Giai Gia Thành</DisplayName>
+      <Desc>Luyện chế pháp bảo lúc, nguyên vật liệu linh khí đối pháp bảo phẩm giai tăng thêm biên độ.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_QualityAddV">
+      <DisplayName>Pháp Bảo Luyện Chế Phẩm Chất Gia Trị</DisplayName>
+      <Desc>Luyện chế pháp bảo lúc, thành phẩm phẩm chất gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_TwelveRateChance">
+      <DisplayName>Thần Khí Luyện Thành Cơ Sở Kỷ Suất</DisplayName>
+      <Desc>Thần Khí Luyện Thành Cơ Sở Kỷ Suất</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_Speed">
+      <DisplayName>Đan Dược Luyện Chế Tốc Độ</DisplayName>
+      <Desc>Luyện chế đan dược lúc, luyện đan kỹ năng mang đến luyện chế tốc độ.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SpeedAddV">
+      <DisplayName>Đan Dược Luyện Chế Tốc Độ Gia Trị</DisplayName>
+      <Desc>Luyện chế đan dược lúc, ngoài định mức luyện chế tốc độ gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SuccessRate">
+      <DisplayName>Luyện Đan Kỹ Năng Luyện Chế Thành Công Suất</DisplayName>
+      <Desc>Luyện chế đan dược lúc, luyện đan kỹ năng mang đến xác suất thành công.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SuccessRateAddV">
+      <DisplayName>Đan Dược Luyện Chế Thành Công Suất Gia Trị</DisplayName>
+      <Desc>Luyện chế đan dược lúc, ngoài định mức xác suất thành công gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_Yield">
+      <DisplayName>Luyện Đan Kỹ Năng Luyện Chế Sản Lượng Gia Thành</DisplayName>
+      <Desc>Luyện chế đan dược lúc, luyện đan kỹ năng mang đến sản lượng tăng thêm.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="DanMake_YieldAddP">
+      <DisplayName>Đan Dược Luyện Chế Sản Lượng Gia Trị</DisplayName>
+      <Desc>Luyện chế đan dược lúc, ngoài định mức sản lượng gia trị.</Desc>
+      <FunctionKind>Sản xuất thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="PracticeRateAddPFromDan">
+      <DisplayName>Bình Cảnh Đột Phá Khái Suất Gia Thành Hệ Số</DisplayName>
+      <Desc>Bình cảnh đột phá xác suất tăng thêm hệ số.</Desc>
+    </Text>
+    <Text Name="WorldMapFlySpeed">
+      <DisplayName>Lịch Luyện Phi Hành Tốc Độ</DisplayName>
+      <DisplayValue>{0:N1} Trăm dặm / Hơi thở</DisplayValue>
+      <Desc>Xuống núi lịch lãm đi đường lúc, ngự kiếm phi hành tốc độ lớn nhất.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="WorldMapFlySpeedAddP">
+      <DisplayName>Lịch Luyện Phi Hành Tốc Độ Gia Thành</DisplayName>
+      <Desc>Xuống núi lịch lãm đi đường lúc, ngự kiếm tốc độ phi hành tăng thêm.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ExperienceNeckTimeCostCoefficient">
+      <DisplayName>Lịch Luyện Hình Bình Cảnh Thì Gian Phóng Đại Hệ Số</DisplayName>
+      <Desc>Đột phá bình cảnh xuống núi lịch lãm lúc, chỗ tiêu tốn thời gian phóng đại hệ số.</Desc>
+    </Text>
+    <Text Name="NeckCountdownAddV">
+      <DisplayName>Bình Cảnh Đảo Kế Thì Thôi Trì Thì Gian</DisplayName>
+      <DisplayValue>{0:N0} Giây</DisplayValue>
+      <Desc>Bình cảnh đếm ngược trì hoãn thời gian.</Desc>
+    </Text>
+    <Text Name="EsotericaNum">
+      <DisplayName>Bí Tịch Số Lượng Hạn Chế</DisplayName>
+      <Desc>Bí tịch lớn nhất số lượng</Desc>
+    </Text>
+    <Text Name="AbilityLvAddV">
+      <DisplayName>Đạo Hành Gia Trị</DisplayName>
+      <Desc>Chân thực đạo hạnh kèm theo giá trị</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="ExperiencePrestigeAddP">
+      <DisplayName>Lịch Luyện Thanh Vọng Phóng Đại Hệ Số</DisplayName>
+      <Desc>Lịch luyện lúc, môn phái danh vọng thu hoạch lúc tăng thêm bội suất</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="ExperienceFindSpeedAddV">
+      <DisplayName>Lịch Luyện Tham Tác Tốc Độ</DisplayName>
+      <Desc>Lịch luyện lúc thăm dò vùng đất mới điểm tốc độ tăng thêm.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="NutritionToJingYuanK">
+      <DisplayName>Tinh Nguyên Hoạch Đắc Suất</DisplayName>
+      <Desc>Mỗi điểm ăn chán chê độ chuyển hóa tinh nguyên giá trị.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NutritionWaterAutoRecover">
+      <DisplayName>Ẩm Khí Hiệu Suất</DisplayName>
+      <DisplayValue>{0:N2} Điểm / Giây</DisplayValue>
+      <Desc>Từ thiên địa ở giữa trực tiếp thu hoạch năng lượng duy trì đói cùng uống nước độ năng lực.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="YaoShou_BaseLing">
+      <DisplayName>Yêu Thú Linh Khí Trị Xác Thuộc Tính</DisplayName>
+      <Desc>Yêu Thú Linh Khí Trị Xác Thuộc Tính</Desc>
+    </Text>
+    <Text Name="YaoShou_BaseAttack">
+      <DisplayName>Yêu Thú Công Kích Lực Xác Thuộc Tính</DisplayName>
+      <Desc>Yêu Thú Công Kích Lực Xác Thuộc Tính</Desc>
+    </Text>
+    <Text Name="YaoShou_BaseFabaoNum">
+      <DisplayName>Yêu Thú Pháp Bảo Số Lượng Xác Thuộc Tính</DisplayName>
+      <Desc>Yêu Thú Pháp Bảo Số Lượng Xác Thuộc Tính</Desc>
+    </Text>
+    <Text Name="GongMatch_JinAddV">
+      <DisplayName>Kim Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="GongMatch_MuAddV">
+      <DisplayName>Mộc Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="GongMatch_ShuiAddV">
+      <DisplayName>Thủy Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="GongMatch_HuoAddV">
+      <DisplayName>Hỏa Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="GongMatch_TuAddV">
+      <DisplayName>Thổ Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+    <Text Name="GongMatch_NoneAddV">
+      <DisplayName>Vô Thuộc Tính Công Pháp Thất Phối Độ Gia Thành</DisplayName>
+    </Text>
+  </List>
+</Texts>

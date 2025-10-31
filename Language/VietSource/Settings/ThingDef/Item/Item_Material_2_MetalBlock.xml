@@ -1,0 +1,42 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="MetalBlockBase" sParam="Item">
+      <Item.FabaoSuffix>Kim,Ấn,Bi,Giác,Khuê,Khuyết,Trấn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_IronBlock" sParam="Item">
+      <ThingName>Thiết Đĩnh</ThingName>
+      <Desc>Quặng sắt dung luyện thỏi kim loại, có thể dùng đến tiến hành tiến một bước chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Thiết</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_CopperBlock" sParam="Item">
+      <ThingName>Hỏa Đồng Đĩnh</ThingName>
+      <Desc>Lửa mỏ đồng dung luyện thỏi kim loại, có thể dùng đến tiến hành tiến một bước chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Hỏa Đồng</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SilverBlock" sParam="Item">
+      <ThingName>Hàn Ngọc Đĩnh</ThingName>
+      <Desc>Hàn tinh mỏ dung luyện thỏi kim loại, có thể dùng đến tiến hành tiến một bước chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Hàn Ngọc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_CopperBlock1" sParam="Item">
+      <ThingName>Hỏa Tinh Đĩnh</ThingName>
+      <Desc>Đại lượng lửa mỏ đồng lấy yêu linh máu dung luyện thành thỏi kim loại, mỗi một khối đều cần tiêu hao đại lượng thời gian dã luyện chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Hỏa Tinh</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SilverBlock1" sParam="Item">
+      <ThingName>Hàn Tinh Đĩnh</ThingName>
+      <Desc>Đại lượng hàn tinh mỏ lấy yêu linh máu dung luyện thành thỏi kim loại, mỗi một khối đều cần tiêu hao đại lượng thời gian dã luyện chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Hàn Tinh</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_DarksteelBlock" sParam="Item">
+      <ThingName>Huyền Thiết Đĩnh</ThingName>
+      <Desc>Huyền thiết mỏ dung luyện thỏi kim loại, có thể dùng đến tiến hành tiến một bước chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Huyền Thiết</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_StarEssenceBlock" sParam="Item">
+      <ThingName>Tinh Tủy Đĩnh</ThingName>
+      <Desc>Tinh tủy dung luyện thỏi kim loại, có thể dùng đến tiến hành tiến một bước chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Tinh Tủy</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

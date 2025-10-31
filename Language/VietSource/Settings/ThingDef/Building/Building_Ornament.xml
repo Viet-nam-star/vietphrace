@@ -1,0 +1,119 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="OrnamentBase" sParam="Building">
+      <Desc>Trang trí dùng kiến trúc, căn cứ chế tác vật liệu có thể ảnh hưởng chung quanh cánh đồng thuộc tính ngũ hành.</Desc>
+    </Text>
+    <Text Name="Building_StoneMan" sParam="Building">
+      <ThingName>Cự Linh Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_Flag1" sParam="Building">
+      <ThingName>Long Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_Flag2" sParam="Building">
+      <ThingName>Bát Quái Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_Flag3" sParam="Building">
+      <ThingName>Thái Cực Kỳ</ThingName>
+    </Text>
+    <Text Name="Building_StoneLion" sParam="Building">
+      <ThingName>Sư Tử Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_StoneLion2" sParam="Building">
+      <ThingName>Sư Tử Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_StoneLion3" sParam="Building">
+      <ThingName>Sư Tử Điêu Tượng</ThingName>
+    </Text>
+    <Text Name="Building_BigTripod" sParam="Building">
+      <ThingName>Đỉnh</ThingName>
+    </Text>
+    <Text Name="Building_SmallTripod" sParam="Building">
+      <ThingName>Đỉnh</ThingName>
+    </Text>
+    <Text Name="Building_BigCenser" sParam="Building">
+      <ThingName>Hương Lô</ThingName>
+    </Text>
+    <Text Name="Building_SmallCenser" sParam="Building">
+      <ThingName>Hương Lô</ThingName>
+    </Text>
+    <Text Name="Building_BigSwordPillar" sParam="Building">
+      <ThingName>Hộ Sơn Kiếm Trận</ThingName>
+      <Desc>Có thể đem vô dụng pháp bảo đầu nhập kiếm trận, tại lúc cần thiết có thể mở ra kiếm trận, chống cự địch nhân, kiếm trận chỉ có thể khóa chặt nội môn đệ tử khí tức. Pháp bảo một khi đầu nhập kiếm trận liền không cách nào lấy ra.</Desc>
+    </Text>
+    <Text Name="Building_BigVase" sParam="Building">
+      <ThingName>Hoa Bình</ThingName>
+    </Text>
+    <Text Name="Building_SmallVase" sParam="Building">
+      <ThingName>Hoa Bình</ThingName>
+    </Text>
+    <Text Name="Building_Screen1" sParam="Building">
+      <ThingName>Bình Phong</ThingName>
+    </Text>
+    <Text Name="Building_BookShelf" sParam="Building">
+      <ThingName>Trang Sức Thư Giá</ThingName>
+    </Text>
+    <Text Name="Building_ItemShelf" sParam="Building">
+      <ThingName>Trí Vật Đài</ThingName>
+      <Desc>Có thể đem chỉ định vật phẩm bày ra tại đưa vật trên đài.</Desc>
+    </Text>
+    <Text Name="Building_ShuZhuangTai" sParam="Building">
+      <ThingName>Sơ Trang Đài</ThingName>
+    </Text>
+    <Text Name="Building_Tower" sParam="Building">
+      <ThingName>Trấn Tháp</ThingName>
+    </Text>
+    <Text Name="Building_Tower2" sParam="Building">
+      <ThingName>Tháp</ThingName>
+    </Text>
+    <Text Name="Building_ShiBei" sParam="Building">
+      <ThingName>Bi</ThingName>
+    </Text>
+    <Text Name="Building_Zhong" sParam="Building">
+      <ThingName>Chung</ThingName>
+      <Desc>Một ngụm chuông lớn, có thể gõ vang lấy phát ra cảnh cáo, để tất cả ngoại môn đệ tử chạy đến phụ cận tránh né nguy hiểm, cần dùng tay hủy bỏ cảnh cáo. Cũng có thể dùng làm trang trí, căn cứ chế tác vật liệu có thể ảnh hưởng chung quanh cánh đồng thuộc tính ngũ hành.</Desc>
+    </Text>
+    <Text Name="Building_Gu" sParam="Building">
+      <ThingName>Cổ</ThingName>
+    </Text>
+    <Text Name="Building_JiaShan1" sParam="Building">
+      <ThingName>Giả Sơn - Tằng Loan</ThingName>
+    </Text>
+    <Text Name="Building_JiaShan2" sParam="Building">
+      <ThingName>Giả Sơn - Điệp Chướng</ThingName>
+    </Text>
+    <Text Name="Building_PenZai1" sParam="Building">
+      <ThingName>Bồn Tài - Thương Thúy</ThingName>
+    </Text>
+    <Text Name="Building_PenZai2" sParam="Building">
+      <ThingName>Bồn Tài - Nghênh Khách</ThingName>
+    </Text>
+    <Text Name="Building_PenZai3" sParam="Building">
+      <ThingName>Bồn Tài - Nghênh Tiên</ThingName>
+    </Text>
+    <Text Name="Building_Tower1" sParam="Building">
+      <ThingName>Lưu Kim Tháp</ThingName>
+    </Text>
+    <Text Name="Building_ShiBei1" sParam="Building">
+      <ThingName>Bá Hạ Bi</ThingName>
+    </Text>
+    <Text Name="Building_Zhong1" sParam="Building">
+      <ThingName>Bàn Long Chung</ThingName>
+    </Text>
+    <Text Name="Building_Gu1" sParam="Building">
+      <ThingName>Vân Long Cổ</ThingName>
+    </Text>
+    <Text Name="Building_BookShelf_CangJing" sParam="Building">
+      <ThingName>Tàng Kinh Các Thư Giá</ThingName>
+      <Desc>Dùng để cất giữ bí tịch giá sách, mỗi cái Tàng Kinh Các giá sách dung lượng vì 100, càng thâm thuý bí tịch, ghi vào chiếm đoạt dung lượng thì càng nhiều.</Desc>
+    </Text>
+    <Text Name="Building_StoneYiJi1" sParam="Building">
+      <ThingName>Bí Hý Huyền Bi</ThingName>
+    </Text>
+    <Text Name="Building_StoneYiJi2" sParam="Building">
+      <ThingName>Tàn Đạo Cổ Tượng</ThingName>
+    </Text>
+    <Text Name="Building_JuNengDeng" sParam="Building">
+      <ThingName>Cổ Thủy Chi Quang</ThingName>
+    </Text>
+  </List>
+</Texts>

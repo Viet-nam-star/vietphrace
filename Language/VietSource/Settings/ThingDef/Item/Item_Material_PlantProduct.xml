@@ -1,0 +1,9 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Cotton" sParam="Item">
+      <ThingName>Miên Hoa</ThingName>
+      <Desc>Một giỏ bông, là dệt vải vóc chủ yếu vật liệu. Ngoại trừ có thể thông qua trồng bông thu hoạch được bên ngoài, còn có thể thông qua lịch luyện tiến về nhỏ lương sơn thu thập.</Desc>
+      <Item.FabaoSuffix>Ti,Thằng,Tác,Lăng,Tuyến</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

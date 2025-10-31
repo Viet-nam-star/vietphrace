@@ -1,0 +1,156 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Gong_2_1">
+      <Prefix>Lay uyên</Prefix>
+      <Suffix>Thối · Tả</Suffix>
+      <Desc>Một loại lấy tiến công cuồng dã lấy xưng cơ sở bí thể, đặc biệt vận kình kỹ xảo có thể trình độ nhất định xuyên thấu Linh Khí Hộ Thuẫn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể tính công kích có thể</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể công kích tỉ lệ chính xác</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản chút ít đề cao bí thể uy lực</Levels.2.Desc>
+      <Levels.3.Title>Đệ tứ trọng</Levels.3.Title>
+      <Levels.3.Desc>Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.3.Desc>
+      <Levels.4.Title>Đệ ngũ trọng</Levels.4.Title>
+      <Levels.4.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.4.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_1_1">
+      <Prefix>Lay uyên</Prefix>
+      <Suffix>Thối · Hữu</Suffix>
+      <Desc>Một loại lấy tiến công cuồng dã lấy xưng cơ sở bí thể, đặc biệt vận kình kỹ xảo có thể trình độ nhất định xuyên thấu Linh Khí Hộ Thuẫn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể tính công kích có thể</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể công kích tỉ lệ chính xác</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản chút ít đề cao bí thể uy lực</Levels.2.Desc>
+      <Levels.3.Title>Đệ tứ trọng</Levels.3.Title>
+      <Levels.3.Desc>Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.3.Desc>
+      <Levels.4.Title>Đệ ngũ trọng</Levels.4.Title>
+      <Levels.4.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.4.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_2">
+      <Prefix>Lưỡng giới thông thánh</Prefix>
+      <Suffix>Thủ · Tả</Suffix>
+      <Desc>Mượn nhờ yêu lực rèn luyện cánh tay, làm cho có được siêu việt lẽ thường lực lượng, phương pháp này cực kỳ am hiểu xuyên thấu phòng ngự hộ thuẫn, thậm chí có thể xuyên qua lưỡng giới linh hiệu.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_2_1">
+      <Prefix>Lưỡng giới thông thánh</Prefix>
+      <Suffix>Thủ · Hữu</Suffix>
+      <Desc>Mượn nhờ yêu lực rèn luyện cánh tay, làm cho có được siêu việt lẽ thường lực lượng, phương pháp này cực kỳ am hiểu xuyên thấu phòng ngự hộ thuẫn, thậm chí có thể xuyên qua lưỡng giới linh hiệu.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_3">
+      <Prefix>Chín nhạc ngự thiên</Prefix>
+      <Suffix>Đỉnh</Suffix>
+      <Desc>Từ hai chân hấp thu đại địa chi lực, lấy thân là cầu, thẳng xâu thiên linh. Một khi luyện thành liền có được cường đại lực phá hoại.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản chút ít đề cao bí thể uy lực</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản trung lượng đề cao bí thể uy lực</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản đại lượng đề cao bí thể uy lực</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_4">
+      <Prefix>Thiên thuẫn</Prefix>
+      <Suffix>Thối · Tả</Suffix>
+      <Desc>Luyện Thể giả bên trong lưu truyền rộng rãi nhập môn bí thể, lấy bí pháp rèn luyện xương đùi, khiến cho có được siêu tuyệt sức chịu đòn, có thể mười phần nhanh nhẹn phòng ngự tiến công.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Trung lượng đề cao bí thể tính năng</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể phòng ngự xác suất thành công</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản trung lượng đề cao bí thể cứng cỏi</Levels.2.Desc>
+      <Levels.3.Title>Đệ tứ trọng</Levels.3.Title>
+      <Levels.3.Desc>Đại lượng đề cao bí thể phòng ngự xác suất thành công</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_4_1">
+      <Prefix>Thiên thuẫn</Prefix>
+      <Suffix>Thối · Hữu</Suffix>
+      <Desc>Luyện Thể giả bên trong lưu truyền rộng rãi nhập môn bí thể, lấy bí pháp rèn luyện xương đùi, khiến cho có được siêu tuyệt sức chịu đòn, có thể mười phần nhanh nhẹn phòng ngự tiến công.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Trung lượng đề cao bí thể tính năng</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể phòng ngự xác suất thành công</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản trung lượng đề cao bí thể cứng cỏi</Levels.2.Desc>
+      <Levels.3.Title>Đệ tứ trọng</Levels.3.Title>
+      <Levels.3.Desc>Đại lượng đề cao bí thể phòng ngự xác suất thành công</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_5">
+      <Prefix>Nuốt linh diệt cướp</Prefix>
+      <Suffix>Quyển</Suffix>
+      <Desc>Đem hai tay xương cốt rèn luyện vì nuốt linh chi chất, cùng quanh thân ôm hình vì vòng. Có thể phá người hộ thể linh khí, cũng có thể ngự lâm thể chi công kích.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Trên diện rộng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng suy yếu sở thuộc bí thể tiếp nhận thuộc tính ngũ hành cường độ công kích</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Trên diện rộng đề cao bí thể Linh Khí Hộ Thuẫn xuyên thấu suất \n Trung lượng suy yếu sở thuộc bí thể tiếp nhận thuộc tính ngũ hành cường độ công kích</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_6">
+      <Prefix>Rất cực bất diệt</Prefix>
+      <Suffix>Thể</Suffix>
+      <Desc>Đem toàn thân chủ yếu xương cốt rèn luyện làm một cái chỉnh thể, bị thương tổn lúc cũng lấy toàn thân gánh chịu. Tu luyện tới chỗ sâu, gần như không thể ma diệt.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản chút ít đề cao bí thể cứng cỏi</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Từ trên căn bản trung lượng đề cao bí thể cứng cỏi</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Từ trên căn bản đại lượng đề cao bí thể cứng cỏi</Levels.2.Desc>
+      <Levels.3.Title>Đệ tứ trọng</Levels.3.Title>
+      <Levels.3.Desc>Từ trên căn bản lượng lớn đề cao bí thể cứng cỏi</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_7">
+      <Prefix>Chín liệt thần</Prefix>
+      <Suffix>Huyết</Suffix>
+      <Desc>Lấy bí pháp rèn luyện trái tim, làm cho có thể sinh ra chín liệt thần máu. Dùng cái này rèn luyện nhưng có hiệu đề cao rèn luyện hiệu quả, nếu là lấy này rèn luyện cột sống, có khá thấp xác suất làm cột sống phát sinh dị biến, tiến một bước khai phát ra toàn thân xương cốt tiến hóa tiềm lực.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Tập được rèn luyện pháp: Chín liệt tôi thể pháp</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_8">
+      <Prefix>Man Thần</Prefix>
+      <Suffix>Tâm</Suffix>
+      <Desc>Đem trái tim rèn luyện phản tổ, trên diện rộng đề cao thật khí khôi phục.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Chút ít đề cao bí thể thật khí khôi phục</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Trung lượng đề cao bí thể thật khí khôi phục</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Đại lượng đề cao bí thể thật khí khôi phục</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_9">
+      <Prefix>Rất cực</Prefix>
+      <Suffix>Chiến Ý</Suffix>
+      <Desc>Lấy rèn luyện đại não, tại Luyện Thể giả tập trung ý niệm lúc có thể tiến vào rất cực chiến ý bên trong, trên diện rộng đề cao năng lực tiến công.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Giải tỏa tư thế chiến đấu: Rất cực chiến ý</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_10">
+      <Prefix>Bát Cực</Prefix>
+      <Suffix>Chi Nhãn</Suffix>
+      <Desc>Lấy bí pháp rèn luyện phần mắt, làm cho cùng thiên địa Bát Cực câu thông, nhưng nhìn rõ địch nhân hành động, trên diện rộng đề cao công kích tỉ lệ chính xác.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Lượng lớn đề cao Luyện Thể giả công kích tỉ lệ chính xác</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_11">
+      <Prefix>Nuốt tận</Prefix>
+      <Suffix>Chi Khẩu</Suffix>
+      <Desc>Làm theo Thao Thiết miệng mà thành bí thể, thi triển này bí thể nhưng trực tiếp hút vào giữa thiên địa chất dinh dưỡng bổ ích tự thân.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Thu hoạch được thần thông: Nuốt tận miệng</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

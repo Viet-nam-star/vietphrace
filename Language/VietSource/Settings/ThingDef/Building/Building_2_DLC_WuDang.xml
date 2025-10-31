@@ -1,0 +1,42 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="RedWallDownLeftS" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+      <StoryBnts.0.Name>Quan Ma</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Thử giải nên kiến trúc kiến tạo phương pháp</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallUpLeftS" sParam="Building">
+      <ThingName>Hồng Tường Chuyển Giác</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallMidUpS" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallMidRightS" sParam="Building">
+      <ThingName>Loan Khúc Hồng Tường</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallVerticalS" sParam="Building">
+      <ThingName>Hồng Tường Trung Đoạn</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallVerticalHalfS" sParam="Building">
+      <ThingName>Hồng Tường Mạt Đoan</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallHorizontalS" sParam="Building">
+      <ThingName>Hồng Tường</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallDownLeftTinyS" sParam="Building">
+      <ThingName>Hồng Tường Tiểu Chuyển Giác</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+    <Text Name="RedWallUpLeftTinyS" sParam="Building">
+      <ThingName>Hồng Tường Tiểu Chuyển Giác</ThingName>
+      <Desc>Phái Võ Đang đặc thù vách tường, khai thác đồng dạng phương pháp kiến trúc, nhưng đối quy mô tiến hành thu nhỏ, có thể làm thành gian phòng.</Desc>
+    </Text>
+  </List>
+</Texts>

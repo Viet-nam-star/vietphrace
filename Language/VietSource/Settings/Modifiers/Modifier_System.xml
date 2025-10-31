@@ -1,0 +1,388 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SysNpcPuppet">
+      <DisplayName>Khôi Lỗi</DisplayName>
+      <Desc>Đây là một bộ khôi lỗi, nó sẽ đang làm việc bên trong bị mài mòn, không cách nào chữa trị.</Desc>
+    </Text>
+    <Text Name="SysInfiPuppet">
+      <DisplayName>Lục Đạo Khôi Lỗi</DisplayName>
+      <Desc>Cỗ này khôi lỗi vì đặc thù vật liệu chế, sẽ không ở trong công việc thường ngày mài mòn. Nhưng bị công kích vẫn sẽ hư hao.</Desc>
+    </Text>
+    <Text Name="SysNewYearLink">
+      <DisplayName>Xuân Tiết Khoái Nhạc</DisplayName>
+    </Text>
+    <Text Name="SysNewYear">
+      <DisplayName>Xuân Tiết Khoái Nhạc</DisplayName>
+      <Desc>Đây là một con sẽ mang đến một năm tròn hảo vận quái vật.</Desc>
+    </Text>
+    <Text Name="SysNewYear2">
+      <DisplayName>Xuân Tiết Khoái Nhạc</DisplayName>
+      <Desc>Đây là một con sẽ mang đến một năm tròn hảo vận quái vật.</Desc>
+    </Text>
+    <Text Name="SysExploreModifier">
+      <DisplayName>Tham Tác Trung..</DisplayName>
+    </Text>
+    <Text Name="SysCallUp">
+      <DisplayName>Khiếu Tỉnh</DisplayName>
+      <Desc>Đột nhiên bị đánh thức, hoàn toàn ngủ không được.</Desc>
+    </Text>
+    <Text Name="SysDreamCantSleep">
+      <DisplayName>Thụy Bất Trứ</DisplayName>
+      <Desc>Giấc ngủ bị nguyên nhân nào đó gián đoạn, tạm thời không ngủ được.</Desc>
+    </Text>
+    <Text Name="SysDemonColdDown">
+      <DisplayName>Nhập Ma Cd</DisplayName>
+    </Text>
+    <Text Name="SysGodPractice">
+      <DisplayName>Để Kháng</DisplayName>
+      <Desc>Đả tọa chống cự cũng chậm lại thiên kiếp giáng lâm.</Desc>
+    </Text>
+    <Text Name="SysTeacherModifier">
+      <DisplayName>Thần Bí Tu Hành Giả</DisplayName>
+      <Desc>Tạm thời dừng lại, một hồi liền sẽ rời đi.</Desc>
+    </Text>
+    <Text Name="SysVistorModifier">
+      <DisplayName>Phóng Khách</DisplayName>
+      <Desc>Tạm thời dừng lại, một hồi liền sẽ rời đi.</Desc>
+    </Text>
+    <Text Name="SysGodMonsterModifier">
+      <DisplayName>Hàng Lâm</DisplayName>
+      <Desc>Tạm thời dừng lại, một hồi liền sẽ rời đi.</Desc>
+    </Text>
+    <Text Name="SysFlyingModifier">
+      <DisplayName>Phi Hành Trạng Thái..</DisplayName>
+    </Text>
+    <Text Name="SysPracticeDie">
+      <DisplayName>Đạo Cơ Dĩ Hủy</DisplayName>
+      <Desc>Đạo cơ đã hủy, vô luận như thế nào tu hành đều không tinh tiến nữa.</Desc>
+    </Text>
+    <Text Name="SysExploreEatModifier">
+      <DisplayName>Hưởng Dụng Thực Vật</DisplayName>
+    </Text>
+    <Text Name="SysFabao_Positive">
+      <DisplayName>Pháp Bảo Tương Sinh</DisplayName>
+    </Text>
+    <Text Name="SysFabao_Same">
+      <DisplayName>Pháp Bảo Tương Đồng</DisplayName>
+    </Text>
+    <Text Name="SysFabao_Negative">
+      <DisplayName>Pháp Bảo Tương Khắc</DisplayName>
+    </Text>
+    <Text Name="SysEndureHunger">
+      <DisplayName>Nại Ngạ</DisplayName>
+      <Desc>Ăn lương khô, càng thêm nhịn đói.</Desc>
+    </Text>
+    <Text Name="Illusion1">
+      <DisplayName>Huyễn Giác</DisplayName>
+      <Desc>Ăn kỳ quái cây nấm, sinh ra ảo giác. Phi thường yêu quý công việc.</Desc>
+    </Text>
+    <Text Name="Illusion2">
+      <DisplayName>Huyễn Giác</DisplayName>
+      <Desc>Ăn kỳ quái cây nấm, sinh ra ảo giác. Phi thường yêu thích chạy, cần đại lượng giải trí.</Desc>
+    </Text>
+    <Text Name="Illusion3">
+      <DisplayName>Huyễn Giác</DisplayName>
+      <Desc>Ăn kỳ quái cây nấm, sinh ra ảo giác. Thích vô cùng đi ngủ.</Desc>
+    </Text>
+    <Text Name="Illusion4">
+      <DisplayName>Huyễn Giác</DisplayName>
+      <Desc>Ăn kỳ quái cây nấm, sinh ra ảo giác. Nhìn thấy trước mắt giống như cùng không giống, tựa như vào huyễn cảnh.</Desc>
+    </Text>
+    <Text Name="NegativeTime">
+      <DisplayName>Đãi Công</DisplayName>
+      <Desc>Loại cuộc sống này thật sự là rối loạn, vô tâm làm việc.[color=#D06508]( Cảm xúc 45 Trở lên biến mất )[/color]</Desc>
+    </Text>
+    <Text Name="NegativeTime_Hearten">
+      <DisplayName>Chấn Phấn Tâm Tình</DisplayName>
+      <Desc>Sinh hoạt còn muốn tiếp tục, giữ vững tinh thần tới đi.</Desc>
+    </Text>
+    <Text Name="Dissatisfaction">
+      <DisplayName>Bất Mãn</DisplayName>
+      <Desc>Loại cuộc sống này thật là chịu đủ...</Desc>
+    </Text>
+    <Text Name="SysDoBasePractice">
+      <DisplayName>Tập Vũ Trung</DisplayName>
+    </Text>
+    <Text Name="SysTooTired">
+      <DisplayName>Lao Luy Quá Độ</DisplayName>
+    </Text>
+    <Text Name="Sys_JieNanShenyu">
+      <DisplayName>Thân Dục Kiếp</DisplayName>
+      <Desc>Cơ sở tiêu hao thêm gấp năm lần</Desc>
+    </Text>
+    <Text Name="Sys_JieNanZhenkong">
+      <DisplayName>Chân Không Kiếp</DisplayName>
+      <Desc>Mất đi tất cả thần thông</Desc>
+    </Text>
+    <Text Name="Sys_JieNanHuangu">
+      <DisplayName>Hoán Cốt Kiếp</DisplayName>
+      <Desc>Mỗi cách một đoạn thời gian xương cốt bên trên liền sẽ sinh ra tổn thương</Desc>
+    </Text>
+    <Text Name="Sys_WorkBroken">
+      <DisplayName>Ngộ</DisplayName>
+      <Desc>Đã mất đi tất cả thần thông, ở ngoại môn tiến hành lĩnh hội, nếm thử đột phá công pháp bình cảnh.</Desc>
+    </Text>
+    <Text Name="Sys_MasterHelp">
+      <DisplayName>Hộ Pháp</DisplayName>
+      <Desc>Sư phụ vì ngươi cung cấp hộ pháp, tâm cảnh của ngươi đạt được đề cao cũng bảo trì ổn định.</Desc>
+    </Text>
+    <Text Name="Sys_DrugTime">
+      <DisplayName>Dược Vật Buff</DisplayName>
+    </Text>
+    <Text Name="Sys_FabaoPowerAdd">
+      <DisplayName>Đề Cao Pháp Bảo Uy Lực</DisplayName>
+    </Text>
+    <Text Name="Sys_SkillPowerAdd">
+      <DisplayName>Đề Cao Thuật Pháp Uy Lực</DisplayName>
+    </Text>
+    <Text Name="Sys_SheildPowerAdd">
+      <DisplayName>Đề Cao Hộ Thể Cường Độ</DisplayName>
+    </Text>
+    <Text Name="SeeGod">
+      <DisplayName>Thiên Đạo Tẩy Luyện</DisplayName>
+      <Desc>Tận mắt chứng kiến phi thăng sự tình, thể xác tinh thần vì thiên đạo tẩy luyện. Trong đoạn thời gian này, tu hành sẽ làm ít công to.</Desc>
+    </Text>
+    <Text Name="BasePracticeAchievements1">
+      <DisplayName>Trúc Cơ Tiểu Thành</DisplayName>
+    </Text>
+    <Text Name="BasePracticeAchievements2">
+      <DisplayName>Trúc Cơ Hữu Thành</DisplayName>
+    </Text>
+    <Text Name="BasePracticeAchievements3">
+      <DisplayName>Trúc Cơ Thành Công</DisplayName>
+    </Text>
+    <Text Name="BasePracticeAchievements4">
+      <DisplayName>Trúc Cơ Thành Công ( Tín Ngưỡng )</DisplayName>
+    </Text>
+    <Text Name="BasePracticeAchievements5">
+      <DisplayName>Trúc Cơ Thành Công ( Thể Tu )</DisplayName>
+    </Text>
+    <Text Name="Sys_Demon">
+      <DisplayName>Ma ([Txt])</DisplayName>
+      <Desc>Bởi vì nguyên nhân nào đó nhập ma</Desc>
+    </Text>
+    <Text Name="FengShui1">
+      <DisplayName>Phúc Địa</DisplayName>
+    </Text>
+    <Text Name="FengShui2">
+      <DisplayName>Đại Cát</DisplayName>
+    </Text>
+    <Text Name="FengShui3">
+      <DisplayName>Tiểu Cát</DisplayName>
+    </Text>
+    <Text Name="FengShui4">
+      <DisplayName>Tiểu Hung</DisplayName>
+    </Text>
+    <Text Name="FengShui5">
+      <DisplayName>Đại Hung</DisplayName>
+    </Text>
+    <Text Name="FengShui6">
+      <DisplayName>Tuyệt Địa</DisplayName>
+    </Text>
+    <Text Name="Sys_AbsorbGong_5">
+      <DisplayName>Tha Hóa Tự Tại Đại Pháp</DisplayName>
+      <Desc>Nên đối tượng bị thi triển hắn hóa tự tại đại pháp, lại càng dễ thụ cảm xúc ảnh hưởng. Đương ở vào cực đoan cảm xúc lúc (160 Trở lên hoặc 40 Trở xuống ), sẽ kéo dài hướng người thi pháp cung cấp tu vi cùng lĩnh hội.</Desc>
+    </Text>
+    <Text Name="Sys_AbsorbGong_6">
+      <DisplayName>Ký Sinh</DisplayName>
+      <Desc>Nên đối tượng bị thi triển hồn thể ký sinh, mỗi ngày 0 Điểm tất cả trúc cơ giá trị sẽ bị chuyển hóa thành tu vi của đối phương. Đồng thời nhân vật bởi vậy suy yếu, năm chiều giảm xuống, toàn cục công việc hiệu suất giảm xuống.</Desc>
+    </Text>
+    <Text Name="Sys_ShenXiu_Magic_JingXin">
+      <DisplayName>Tĩnh Tâm</DisplayName>
+      <Desc>Người này tâm tình bình tĩnh rất nhiều.</Desc>
+    </Text>
+    <Text Name="Sys_DaoLv">
+      <DisplayName>Đạo Lữ Đồng Tham</DisplayName>
+      <Desc>Ta cùng đạo lữ cùng một chỗ, cảm giác tâm hữu linh tê, liền tu luyện đều trở nên mười phần hữu hiệu.</Desc>
+    </Text>
+    <Text Name="Sys_Zombie">
+      <DisplayName>Cương Thi</DisplayName>
+    </Text>
+    <Text Name="Sys_Jianglingfenshen">
+      <DisplayName>Hàng Lâm Phân Thân</DisplayName>
+      <Desc>Một vị tổ sư phân thân, nên phân thân chỉ có thể chiến đấu, một hồi liền sẽ rời đi.</Desc>
+    </Text>
+    <Text Name="Sys_Jianglingjiangdao">
+      <DisplayName>Hàng Lâm Phân Thân</DisplayName>
+      <Desc>Một vị tổ sư phân thân, nên phân thân ngay tại giảng đạo, một hồi liền sẽ rời đi.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_ZangMenDebuff">
+      <DisplayName>Tạp Niệm ( Chưởng Môn )</DisplayName>
+      <Desc>Chưởng môn bởi vì quản lý môn phái mà sinh ra gánh vác, giảm xuống tâm cảnh, tốc độ tu luyện, lĩnh hội thu hoạch tốc độ, đột phá tỉ lệ chờ tu luyện tương quan thuộc tính. Môn phái phân đường mở càng nhiều, gánh vác càng lớn. Sẽ căn cứ chưởng môn chưởng quản năng lực mà giảm miễn.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_TangZhuDebuff">
+      <DisplayName>Tạp Niệm ( Đường Chủ )</DisplayName>
+      <Desc>Đường chủ bởi vì quản lý phân đường đệ tử mà sinh ra gánh vác, giảm xuống tâm cảnh, tốc độ tu luyện, lĩnh hội thu hoạch tốc độ, đột phá tỉ lệ chờ tu luyện tương quan thuộc tính. Phân đường thuộc hạ đệ tử càng nhiều, gánh vác càng lớn. Sẽ căn cứ chưởng môn chưởng quản năng lực mà giảm miễn.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_ZangMenDebuff_Old">
+      <DisplayName>Bì Bại</DisplayName>
+      <Desc>Mặc dù từ nhiệm chưởng môn, nhưng quản lý môn phái trong lúc đó nặng nề áp lực để ngươi thời gian ngắn không cách nào giải thoát. Giảm xuống tâm cảnh, tốc độ tu luyện, lĩnh hội thu hoạch tốc độ, đột phá tỉ lệ chờ tu luyện tương quan thuộc tính.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_TangZhuDebuff_Old">
+      <DisplayName>Bì Bại</DisplayName>
+      <Desc>Mặc dù từ nhiệm đường chủ, nhưng quản lý phân đường trong lúc đó nặng nề áp lực để ngươi thời gian ngắn không cách nào giải thoát. Giảm xuống tâm cảnh, tốc độ tu luyện, lĩnh hội thu hoạch tốc độ, đột phá tỉ lệ chờ tu luyện tương quan thuộc tính.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_NoAreaBuff">
+      <DisplayName>Vô Khu Vực Gia Thành</DisplayName>
+      <Desc>Bởi vì đường chủ năng lực không đủ, nên đường khẩu đệ tử không cách nào thu hoạch được khu vực tăng thêm.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_NoAllBuff">
+      <DisplayName>Vô Thường Trú Gia Thành</DisplayName>
+      <Desc>Bởi vì đường chủ năng lực không đủ, nên đường khẩu đệ tử không cách nào thu hoạch được thường trú tăng thêm.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Nei_Dan">
+      <DisplayName>Luyện Đan Chuyên Tinh ( Nội Môn )</DisplayName>
+      <Desc>Nội môn đệ tử tại bổn đường phạm vi bên trong có thể đề cao luyện đan tốc độ, xác suất thành công, sản lượng. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Wai_Dan">
+      <DisplayName>Luyện Đan Chuyên Tinh ( Ngoại Môn )</DisplayName>
+      <Desc>Ngoại môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được chế dược, trị liệu năng lực tăng cường. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_All_Dan">
+      <DisplayName>Luyện Đan Chuyên Tinh ( Thường Trú )</DisplayName>
+      <Desc>Đề cao trung y / Luyện đan kỹ năng đẳng cấp cùng thần thức thuộc tính. Đường chủ năng lực càng mạnh, tăng thêm càng cao.( Thường trú sở trường đổi mới chu kỳ vì 1 Trời )</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Nei_Qi">
+      <DisplayName>Luyện Khí Chuyên Tinh ( Nội Môn )</DisplayName>
+      <Desc>Nội môn đệ tử tại bổn đường phạm vi bên trong có thể đề cao luyện khí tốc độ, xác suất thành công, phẩm giai, phẩm chất. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Wai_Qi">
+      <DisplayName>Luyện Khí Chuyên Tinh ( Ngoại Môn )</DisplayName>
+      <Desc>Ngoại môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được chế tác năng lực tăng cường. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_All_Qi">
+      <DisplayName>Luyện Khí Chuyên Tinh ( Thường Trú )</DisplayName>
+      <Desc>Đề cao thợ khéo / Luyện khí kỹ năng đẳng cấp cùng căn cốt thuộc tính. Đường chủ năng lực càng mạnh, tăng thêm càng cao.( Thường trú sở trường đổi mới chu kỳ vì 1 Trời )</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Nei_Zhan">
+      <DisplayName>Chiến Đấu Chuyên Tinh ( Nội Môn )</DisplayName>
+      <Desc>Nội môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được sức khôi phục, đau đớn nhẫn nại tăng cường. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Wai_Zhan">
+      <DisplayName>Chiến Đấu Chuyên Tinh ( Ngoại Môn )</DisplayName>
+      <Desc>Ngoại môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được sức khôi phục, đau đớn nhẫn nại tăng cường. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_All_Zhan">
+      <DisplayName>Chiến Đấu Chuyên Tinh ( Thường Trú )</DisplayName>
+      <Desc>Đề cao chiến đấu tương quan năng lực, chiến đấu kỹ năng đẳng cấp cùng thần thức, căn cốt thuộc tính. Đường chủ năng lực càng mạnh, tăng thêm càng cao.( Thường trú sở trường đổi mới chu kỳ vì 1 Trời )</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Nei_XiuLian">
+      <DisplayName>Tu Hành Chuyên Tinh ( Nội Môn )</DisplayName>
+      <Desc>Nội môn đệ tử tại bổn đường phạm vi bên trong có thể đề cao tâm cảnh, tốc độ tu luyện, lĩnh hội thu hoạch, đột phá xác suất. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Wai_XiuLian">
+      <DisplayName>Tu Hành Chuyên Tinh ( Ngoại Môn )</DisplayName>
+      <Desc>Ngoại môn đệ tử tại bổn đường phạm vi bên trong có thể đề cao trúc cơ tốc độ. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_All_XiuLian">
+      <DisplayName>Tu Hành Chuyên Tinh ( Thường Trú )</DisplayName>
+      <Desc>Đề cao khí cảm kỹ năng đẳng cấp cùng ngộ tính thuộc tính. Đường chủ năng lực càng mạnh, tăng thêm càng cao.( Thường trú sở trường đổi mới chu kỳ vì 1 Trời )</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Nei_WaiShi">
+      <DisplayName>Ngoại Sự Chuyên Tinh ( Nội Môn )</DisplayName>
+      <Desc>Nội môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được toàn cục hiệu suất tăng thêm. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Wai_WaiShi">
+      <DisplayName>Ngoại Sự Chuyên Tinh ( Ngoại Môn )</DisplayName>
+      <Desc>Ngoại môn đệ tử tại bổn đường phạm vi bên trong có thể đạt được toàn cục hiệu suất tăng thêm. Đường chủ năng lực càng mạnh, tăng thêm càng cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_All_WaiShi">
+      <DisplayName>Ngoại Sự Chuyên Tinh ( Thường Trú )</DisplayName>
+      <Desc>Đề cao lịch luyện tốc độ, danh vọng thu hoạch tăng thêm, lịch luyện bình cảnh tốc độ đột phá chờ thuộc tính, xử thế kỹ năng đẳng cấp cùng mị lực, cơ duyên thuộc tính. Đường chủ năng lực càng mạnh, tăng thêm càng cao.( Thường trú sở trường đổi mới chu kỳ vì 1 Trời )</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_Magic_Prophesy">
+      <DisplayName>Chu Thiên Thần Toán</DisplayName>
+      <Desc>Nên có sự kiện phát sinh trước, sẽ dự đoán cho ra nhắc nhở.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_CanNotExperience">
+      <DisplayName>Tĩnh Tu</DisplayName>
+      <Desc>Nên đệ tử mới vừa từ thời gian dài lịch luyện bên trong về núi, phải cần một khoảng thời gian tĩnh tu củng cố tu vi.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_CanNotExperienceHide">
+      <DisplayName>Bất Năng Lịch Luyện</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_TameCD">
+      <DisplayName>Uy Dưỡng Gian Cách</DisplayName>
+      <Desc>Nên động vật vừa mới bị nuôi nấng qua.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_GodMode">
+      <DisplayName>Vô Địch</DisplayName>
+      <Desc>Vô địch trạng thái</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_CantSelect">
+      <DisplayName>Bất Khả Tuyển Trung</DisplayName>
+    </Text>
+    <Text Name="Mini_Follow">
+      <DisplayName>Cân Sủng</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_Fenshenshang">
+      <DisplayName>Thương Thần</DisplayName>
+      <Desc>Thi triển phân thần chi thuật, trong một khoảng thời gian sẽ lâm vào trạng thái hư nhược.</Desc>
+    </Text>
+    <Text Name="SysConcealmentModifier">
+      <DisplayName>Ẩn Nặc</DisplayName>
+      <Desc>Che giấu khí tức, giảm xuống bị phát hiện xác suất.\n Rời đi ẩn nấp cần năm giây.</Desc>
+    </Text>
+    <Text Name="SysConcealmentRobModifier">
+      <DisplayName>Đạo Thiết</DisplayName>
+      <Desc>Bị phát hiện xác suất đề cao</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_WinterWarm">
+      <DisplayName>Đông Trùng</DisplayName>
+      <Desc>Ăn đông trùng, chịu rét năng lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_SummerHerb">
+      <DisplayName>Hạ Thảo</DisplayName>
+      <Desc>Ăn hạ cỏ, chịu nhiệt năng lực đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_SuppressGodCall">
+      <DisplayName>Áp Chế</DisplayName>
+      <Desc>Cưỡng ép áp chế thiên kiếp</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_CangJingGe">
+      <DisplayName>Tu Hành Để Uẩn</DisplayName>
+      <Desc>Nhờ vào trong phái tàng thư lượng, bản phái đệ tử tu luyện, lĩnh hội tốc độ càng nhanh.</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_ShaLu">
+      <DisplayName>Sát Lục Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_ZiQi">
+      <DisplayName>Tự Khí Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_TanLan">
+      <DisplayName>Tham Lam Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_XiangLe">
+      <DisplayName>Hưởng Nhạc Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_AoMan">
+      <DisplayName>Ngạo Mạn Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_WeiShan">
+      <DisplayName>Ngụy Thiện Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_JiaoLv">
+      <DisplayName>Tiêu Lự Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="Modifier_Sys_EnianHeart_YiYu">
+      <DisplayName>Ức Úc Chi Tâm</DisplayName>
+    </Text>
+    <Text Name="SysNewYearZhulong">
+      <DisplayName>Xuân Tiết</DisplayName>
+      <Desc>Chúc Long ngay tại xem kỹ các ngươi, một hồi liền sẽ rời đi</Desc>
+    </Text>
+    <Text Name="SysJumpingModifier">
+      <DisplayName>Phi Dược Trạng Thái..</DisplayName>
+    </Text>
+    <Text Name="Modifier_Dan_ColdDown">
+      <DisplayName>Dược Vật Hấp Thu</DisplayName>
+      <Desc>Cần thời gian nhất định hoàn toàn hấp thu các loại dược vật có dinh dưỡng, tại trong lúc này không cách nào lại thông qua dùng ăn dược vật thu hoạch được dinh dưỡng.</Desc>
+    </Text>
+    <Text Name="SysSprintModifier">
+      <DisplayName>Trùng Thứ</DisplayName>
+    </Text>
+    <Text Name="System_CGModifier">
+      <DisplayName>Đặc Thù Biến Thân</DisplayName>
+    </Text>
+  </List>
+</Texts>

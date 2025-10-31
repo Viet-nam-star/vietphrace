@@ -1,0 +1,59 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Esoterica_MiBao_1">
+      <DisplayName>Tru Tiên Kiếm Điển: Tàn Quyển Nhất</DisplayName>
+      <Desc>Thượng Cổ thời đại truyền lại kiếm đạo bí sách, trên đó ghi chép có cổ đại tiên nhân vì phỏng chế sát hại hãm tuyệt bốn tiên kiếm mà làm thăm dò.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Tru Tiên Kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_2">
+      <DisplayName>Tru Tiên Kiếm Điển: Tàn Quyển Nhị</DisplayName>
+      <Desc>Thượng Cổ thời đại truyền lại kiếm đạo bí sách, trên đó ghi chép có cổ đại tiên nhân vì phỏng chế sát hại hãm tuyệt bốn tiên kiếm mà làm thăm dò.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Lục Tiên Kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_3">
+      <DisplayName>Tru Tiên Kiếm Điển: Tàn Quyển Tam</DisplayName>
+      <Desc>Thượng Cổ thời đại truyền lại kiếm đạo bí sách, trên đó ghi chép có cổ đại tiên nhân vì phỏng chế sát hại hãm tuyệt bốn tiên kiếm mà làm thăm dò.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Hãm Tiên Kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_4">
+      <DisplayName>Tru Tiên Kiếm Điển: Tàn Quyển Tứ</DisplayName>
+      <Desc>Thượng Cổ thời đại truyền lại kiếm đạo bí sách, trên đó ghi chép có cổ đại tiên nhân vì phỏng chế sát hại hãm tuyệt bốn tiên kiếm mà làm thăm dò.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Tuyệt Tiên Kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_5">
+      <DisplayName>Bách Độc Chân Kinh Tàn Quyển</DisplayName>
+      <Desc>Thượng cổ phương nam Ma giáo trấn phái bảo điển đạo thống chỗ giám, đáng tiếc đại bộ phận nội dung sớm đã di thất, chỉ có tàn quyển lưu truyền. Này sách ghi chép có ba loại Ma Môn chí bảo phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Ngũ độc Tru Tiên Kiếm \n Thay mặt thân châu \n Mười Nhị Sát Thần Ma linh cát [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_6">
+      <DisplayName>Quảng Thành Thiên Thư Tàn Quyển</DisplayName>
+      <Desc>Nghe đồn Quảng Thành Tử thành đạo lúc lưu lại y bát đạo thống, đáng tiếc đại bộ phận nội dung sớm đã di thất, chỉ có tàn quyển lưu truyền. Này sách ghi chép có hai kiện Quảng Thành bí bảo phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Cửu thiên Nguyên Dương thước \n Ngũ khí lôi phù [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_7">
+      <DisplayName>Lưỡng Giới Thập Phương Đại Tàng Bảo Lục Tàn Quyển</DisplayName>
+      <Desc>Vốn là phật môn vô thượng kinh điển, bây giờ chỉ có tàn quyển truyền thế, trong đó chỉ có mấy môn bí bảo phương pháp luyện chế y nguyên hoàn chỉnh.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Nguyên Thần Tâm Kiếm \n Kim Liên thần tọa \n Thanh Liên Bảo Sắc Kỳ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_8">
+      <DisplayName>Tu La Huyết Hà Bảo Lục Tàn Quyển</DisplayName>
+      <Desc>Tu La giới lưu truyền mà ra bí sách, trong đó ghi chép rất nhiều ma đạo bí bảo phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thiên Lang đinh \n Thiên ma Hóa Huyết thần đao \n Uống Hồn Châu [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_9">
+      <DisplayName>Tinh Hà Di Lục</DisplayName>
+      <Desc>Đến từ dị giới sách, sáng tác người đã không thể thi. Trong đó ghi chép có thật nhiều truyền thống tu hành giới trước đây chưa từng gặp chi bí bảo.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Hấp tinh thần toa \n Nuốt Linh Thần cắt [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_10">
+      <DisplayName>Dao Trì Ngọc Thư</DisplayName>
+      <Desc>Nghe đồn chính là Tây Vương Mẫu truyền lại, trong đó ghi chép có thiên địa Ngũ Phương Kỳ một trong phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Tố Sắc Vân Giới Kỳ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_11">
+      <DisplayName>Chân Vũ Đãng Ma Bí Bảo Lục</DisplayName>
+      <Desc>Nghe đồn chính là Thiên Đình Chân Vũ đại đế truyền lại, trong đó ghi chép có thiên địa Ngũ Phương Kỳ một trong phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Chân Vũ tạo điêu cờ [/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

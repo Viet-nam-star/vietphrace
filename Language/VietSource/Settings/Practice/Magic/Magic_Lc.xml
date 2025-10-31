@@ -1,0 +1,70 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="MakeLingSoil">
+      <DisplayName>Tạo Hóa Linh Thổ</DisplayName>
+      <Desc>Lấy tự thân trưởng thành cùng dinh dưỡng làm đại giới, đem một phiến khu vực hóa thành linh thổ.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="MakeFatSoil">
+      <DisplayName>Tạo Hóa Ốc Thổ</DisplayName>
+      <Desc>Lấy tự thân trưởng thành cùng dinh dưỡng làm đại giới, đem một phiến khu vực hóa thành đất màu mỡ.</Desc>
+      <TargetDesc>Mời lựa chọn một khối đất trống</TargetDesc>
+    </Text>
+    <Text Name="LcBrokeHeartLock">
+      <DisplayName>Tát Kiều</DisplayName>
+      <Desc>Tiêu hao linh trí cảm giác một khách tới thăm hoặc ngoại nhân nội tâm, hướng nũng nịu, đả động đối phương, đột phá tâm phòng.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="LcClearHanyu">
+      <DisplayName>Hàn Ngục Hấp Trừ</DisplayName>
+      <Desc>Làm giao long đồng loại, hấp thu giao long lưu lại lạnh ngục, có thể từ đó thu hoạch đại lượng dinh dưỡng.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="LcStopColdWave">
+      <DisplayName>Chước Nhiệt Khí Tức</DisplayName>
+      <Desc>Sử dụng thể nội Phượng Hoàng chi lực, phóng xuất ra nóng rực khí tức, từ đó thanh trừ lẫm đông.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="LcStopHeatWave">
+      <DisplayName>Lãnh Liệt Khí Tức</DisplayName>
+      <Desc>Sử dụng thể nội giao long chi lực, phóng xuất ra khí tức lãnh liệt, từ đó thanh trừ nóng bức.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="LcBaipiao">
+      <DisplayName>Tát Kiều</DisplayName>
+      <Desc>Tiêu hao bộ phận linh trí, phỏng đoán hành thương nội tâm, hướng nũng nịu, lấy chiếm được đối phương hảo cảm. Có lẽ thương nhân không hề giống trong tưởng tượng như vậy lãnh huyết đâu?</Desc>
+      <TargetDesc>Mời lựa chọn một cái hành thương</TargetDesc>
+    </Text>
+    <Text Name="LcSeeUnknown">
+      <DisplayName>Hỏa Nhãn Kim Tình</DisplayName>
+      <Desc>Ban cho một nội môn đệ tử Hỏa Nhãn Kim Tinh năng lực, khiến cho đang đấu giá trông được phá một chút vật phẩm chân diện mục.</Desc>
+      <TargetDesc>Mời lựa chọn một mục tiêu</TargetDesc>
+    </Text>
+    <Text Name="LcOutspreadAttractive">
+      <DisplayName>Tường Vân Thụy Thú</DisplayName>
+      <Desc>Phái tiến về một cái đại diện điểm, lấy tự thân trưởng thành cùng thuộc tính là đại giới hướng trăm họ Triển bày ra tường thụy, từ đó gia tăng bên ta lực hấp dẫn.</Desc>
+      <sParam2>Tường thụy</sParam2>
+    </Text>
+    <Text Name="LcOutspreadStability">
+      <DisplayName>Uy Chấn Tứ Phương</DisplayName>
+      <Desc>Phái tiến về một cái đại diện điểm, lấy tự thân trưởng thành cùng thuộc tính là đại giới hướng trăm họ Triển bày ra thần uy, từ đó gia tăng nơi đó ổn định độ.</Desc>
+      <sParam2>Thần uy</sParam2>
+    </Text>
+    <Text Name="Magic_YG_RealPower">
+      <DisplayName>Nguyên Thân Chân Lực ( Lực )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao ngự khí uy lực, bí thể uy lực. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealRecover">
+      <DisplayName>Nguyên Thân Chân Lực ( Uẩn )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao thân thể sức khôi phục, pháp bảo linh khí hồi phục tốc độ, bí thể thật khí tốc độ khôi phục. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealWisdom">
+      <DisplayName>Nguyên Thân Chân Lực ( Trí )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao uy lực pháp thuật, bí thể công kích tỉ lệ chính xác, phòng ngự xác suất thành công, Linh Khí Hộ Thuẫn xuyên thấu suất, pháp bảo trấn áp xác suất. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealShield">
+      <DisplayName>Nguyên Thân Chân Lực ( Hộ )</DisplayName>
+      <Desc>Kịch liệt thiêu đốt sinh mệnh bản nguyên, thôi phát yêu tộc nguyên thân lực lượng, trên diện rộng đề cao Linh Khí Hộ Thuẫn cùng bí thể cứng cỏi. Lần nữa phóng thích kỹ năng sẽ đình chỉ này hiệu quả.</Desc>
+    </Text>
+  </List>
+</Texts>

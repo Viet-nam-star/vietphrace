@@ -1,0 +1,22 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Bear_1">
+      <Prefix>Hồn thiên khí</Prefix>
+      <Suffix>Phủ</Suffix>
+      <Desc>Thượng cổ gấu yêu huyết mạch bên trong lưu truyền hạ bí thể, lấy thiên kiếp chi lực rèn luyện tim phổi, một khi luyện thành liền có thể cuồn cuộn không dứt sinh ra thật khí.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Trung lượng đề cao bí thể thật khí khôi phục</Levels.0.Desc>
+      <Levels.1.Title>Đệ nhị trọng</Levels.1.Title>
+      <Levels.1.Desc>Đại lượng đề cao bí thể thật khí khôi phục</Levels.1.Desc>
+      <Levels.2.Title>Đệ tam trọng</Levels.2.Title>
+      <Levels.2.Desc>Lượng lớn đề cao bí thể thật khí khôi phục</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Bear_2">
+      <Prefix>Kình thiên toái diệt</Prefix>
+      <Suffix>Trảo</Suffix>
+      <Desc>Thượng cổ gấu yêu huyết mạch bên trong lưu truyền hạ bí thể, lấy thiên kiếp bên trong phá diệt chi lực rèn luyện song trảo, có toái diệt Vạn Tượng uy lực.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Từ trên căn bản lượng lớn đề cao bí thể uy lực</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

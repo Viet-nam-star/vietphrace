@@ -1,0 +1,248 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SYS_LOST">
+      <DisplayName>Mô Tổ Đâu Thất</DisplayName>
+      <Desc>Thất lạc chi vật, không có người nhận biết cái này.\n( Mô tổ mất đi ).</Desc>
+    </Text>
+    <Text Name="RebornSelf">
+      <DisplayName>Huyền Tẫn Trọng Sinh</DisplayName>
+      <Desc>Thái Nhất Môn độc môn bí pháp, lấy Huyền Tẫn Châu làm dẫn, tự hủy tu vi, đốt hết Kim Đan, nghịch chuyển tạo hóa, trở lại phàm thai.</Desc>
+    </Text>
+    <Text Name="JieHuiDaoPowerUp">
+      <DisplayName>Đạo Thối Chi Pháp</DisplayName>
+      <Desc>Đối một cái vật phẩm sử dụng, tiêu hao kiếp tro một cái, có tỉ lệ đề cao vật phẩm giai cấp 1 Giai.</Desc>
+    </Text>
+    <Text Name="SoulCrystalYouPowerUp">
+      <DisplayName>U Thối Chi Pháp</DisplayName>
+      <Desc>Đối một cái vật phẩm sử dụng, tiêu hao u phách một cái, có tỉ lệ đề cao vật phẩm giai cấp 1 Giai.</Desc>
+    </Text>
+    <Text Name="SoulCrystalLingPowerUp">
+      <DisplayName>Linh Thối Chi Pháp</DisplayName>
+      <Desc>Đối một cái vật phẩm sử dụng, tiêu hao linh phách một cái, có tỉ lệ đề cao vật phẩm linh khí dung nạp suất ( Nếu như là pháp bảo thì sẽ đề cao linh khí dung lượng ).</Desc>
+    </Text>
+    <Text Name="MakeSoulCrystal">
+      <DisplayName>Ngưng Phách Quyết</DisplayName>
+      <Desc>Đối không tu vi nhân vật, di lưu bên trong nhân vật hoặc tinh quái sử dụng, thu lấy phách. Đối cùng một đơn vị chỉ có thể sử dụng một lần.</Desc>
+    </Text>
+    <Text Name="MakePuppet">
+      <DisplayName>Ngự Linh Thuật</DisplayName>
+      <Desc>Đối thân thể phóng thích, đem tỉnh lại. Bị tỉnh lại thân thể có thể gánh chịu đơn giản một chút khổ lực lao động, tố chất cùng thân thể khi còn sống cảnh giới có quan hệ.\n[color=#D06508] Mỗi cái người tu hành chỉ có thể thao túng một cái khôi lỗi [/color]</Desc>
+    </Text>
+    <Text Name="BuidPuppet">
+      <DisplayName>Phú Linh Thuật</DisplayName>
+      <Desc>Đối khôi lỗi phóng thích, giao phó linh tính. Phú linh khôi lỗi có thể gánh chịu đơn giản một chút khổ lực lao động, tố chất cùng khôi lỗi chế tác phẩm giai có quan hệ.\n[color=#D06508] Mỗi cái người tu hành chỉ có thể thao túng một cái khôi lỗi [/color]</Desc>
+    </Text>
+    <Text Name="SeachSoul">
+      <DisplayName>Sưu Hồn Đại Pháp</DisplayName>
+      <Desc>Đối di lưu bên trong nhân vật sử dụng, có nhất định xác suất đạt được công pháp của hắn bí tịch hoặc là những tri thức khác. Tại hung thần chi địa thi triển sẽ đề cao thu hoạch tin tức xác suất.</Desc>
+    </Text>
+    <Text Name="ClosedDoor">
+      <DisplayName>Nhập Định</DisplayName>
+      <Desc>Tiến vào định cảnh bên trong tu luyện, sẽ nhanh chóng tiêu hao tuổi thọ cùng tinh nguyên. Có thể nhanh chóng thu hoạch được tu vi, cũng tăng lên linh khí cực đại nhất.</Desc>
+    </Text>
+    <Text Name="ClosedDoor_Gong1">
+      <DisplayName>Thủy Kính Quan Tâm Định</DisplayName>
+      <Desc>Thái hòa mười sáu động thiên chỗ ghi chép nhập định bí pháp, tại Nguyên Thần định cảnh bên trong quan tưởng Thủy kính, tiến vào định bên trong chi định, nhanh chóng tiêu hao thọ nguyên luyện hóa tinh nguyên. Tại cái này một trạng thái dưới, người tu hành Nguyên Thần tiến vào trống không chi cảnh, suy nghĩ đứng im, bởi vậy tu vi sẽ không tăng lên.</Desc>
+    </Text>
+    <Text Name="ClosedDoor_Gong4">
+      <DisplayName>Ngọc Thanh Định Cảnh</DisplayName>
+      <Desc>Ngọc Thanh tiên pháp chỗ ghi chép nhập định bí pháp, có thể lấy Nguyên Thần ngao du thiên địa sơ khai Nguyên Thủy chi cảnh, so sánh gia truyền nhập định chi pháp mà nói hiệu suất cao hơn, tiêu hao thọ nguyên càng ít.</Desc>
+    </Text>
+    <Text Name="AbsorbLing_Aoe">
+      <DisplayName>Linh Tức Quyết</DisplayName>
+      <Desc>Tiến về địa điểm chỉ định hấp thu hoàn cảnh bên trong linh khí</Desc>
+    </Text>
+    <Text Name="AbsorbLing_Live">
+      <DisplayName>Minh Linh Chân Pháp</DisplayName>
+      <Desc>Đối không tu vi vật sống phóng thích, tiêu hao mục tiêu tuổi thọ, bổ sung linh khí của mình.</Desc>
+    </Text>
+    <Text Name="AbsorbLing_Body">
+      <DisplayName>Thiên Yêu Hóa Huyết Thuật</DisplayName>
+      <Desc>Luyện hóa một cái thi thể, đem huyết nhục luyện hóa, bổ sung linh khí của mình.</Desc>
+    </Text>
+    <Text Name="AbsorbLing_Thing">
+      <DisplayName>Thác Thể Đồng Sơn Quyết</DisplayName>
+      <Desc>Đối tràng cảnh bên trong kiến trúc, thực vật, khoáng vật phóng thích, có thể hấp thụ linh khí trong đó. Mục tiêu linh khí càng nhiều, tự thân linh khí hạn mức cao nhất càng nhiều, hấp thu tốc độ càng nhanh.</Desc>
+    </Text>
+    <Text Name="AbsorbLing_Item">
+      <DisplayName>Hấp Tinh Chưởng</DisplayName>
+      <Desc>Đối một cái vật phẩm phóng ra, hấp thụ nó linh khí cho mình dùng.</Desc>
+    </Text>
+    <Text Name="Healing_Damage">
+      <DisplayName>Hóa Thương Thuật</DisplayName>
+      <Desc>Vận công thay một mục tiêu trị liệu nhận nội môn tổn thương. Hiệu quả trị liệu cùng thi thuật giả linh khí nhiều ít có quan hệ.</Desc>
+    </Text>
+    <Text Name="BuildBody">
+      <DisplayName>Tái Tạo Thuật</DisplayName>
+      <Desc>Đối một mục tiêu tiến hành gãy chi tái sinh, đúc lại hắn mất đi tất cả bộ vị.</Desc>
+    </Text>
+    <Text Name="RobBodyLow">
+      <DisplayName>Âm Thần Đoạt Xá</DisplayName>
+      <Desc>Cấp thấp đoạt xá phương thức, cướp đoạt một cái không tu vi vật sống thân thể. Nhưng sẽ tổn thất rất nhiều khổ tu, cũng bởi vậy hồn phách không cùng.</Desc>
+    </Text>
+    <Text Name="RobBodyHigh">
+      <DisplayName>Dương Thần Đoạt Xá</DisplayName>
+      <Desc>Cao cấp đoạt xá phương thức, hoàn toàn cướp đoạt một cái không tu vi vật sống thân thể, nhưng sẽ tổn thất rất nhiều khổ tu.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_1">
+      <DisplayName>Đỉnh Lô Hấp Chân Thuật</DisplayName>
+      <Desc>Hấp thụ một cái không tu vi vật sống tuổi thọ, cũng gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu thể chất càng cao, hiệu quả càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_1_Gong9">
+      <DisplayName>Nguyên Ương Quy Tức Pháp</DisplayName>
+      <Desc>Lợi dụng luân hồi chi lực thôi động đỉnh lô hút thật pháp quyết, có thể càng hiệu suất cao hơn hấp thụ một cái không tu vi vật sống tuổi thọ, cũng gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu thể chất càng cao, hiệu quả càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_2">
+      <DisplayName>Phong Nguyệt Huyễn Cảnh</DisplayName>
+      <Desc>Lợi dụng huyễn cảnh mê hoặc một cái không tu vi hình người khác phái, tại huyễn cảnh bên trong cướp đoạt tuổi thọ, gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu mị lực càng cao, hiệu quả càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_2_Gong7">
+      <DisplayName>Như Ý Huyễn Cảnh</DisplayName>
+      <Desc>Lợi dụng huyễn cảnh mê hoặc một cái không tu vi hình người khác phái, tại huyễn cảnh bên trong cướp đoạt tuổi thọ, gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu mị lực càng cao, hiệu quả càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_3">
+      <DisplayName>Nhiếp Thần Ngự Quỷ Đại Pháp</DisplayName>
+      <Desc>Cướp đoạt một cái không tu vi vật sống hồn phách, đem luyện hóa đến gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu ngộ tính càng cao, hiệu quả càng mạnh..</Desc>
+    </Text>
+    <Text Name="AbsorbGong_3_Gong11">
+      <DisplayName>Cửu U Luyện Thần</DisplayName>
+      <Desc>Lấy Cửu U chi lực luyện hóa một cái không tu vi sinh vật hồn phách, dùng cái này gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu ngộ tính càng cao, hiệu quả càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_4">
+      <DisplayName>Luyện Hồn</DisplayName>
+      <Desc>Đối một cái không tu vi hình người vật sống thi triển luyện hồn cực hình, khiến cho cảm thụ to lớn thống khổ. Cũng từ đó thu hoạch được niềm vui thú.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_5">
+      <DisplayName>Tha Hóa Tự Tại Đại Pháp</DisplayName>
+      <Desc>Đối một cái không tu vi hình người vật sống thi pháp, đương chỗ mục tiêu tại cực đoan cảm xúc lúc (160 Trở lên hoặc 40 Trở xuống ), liền có thể từ đó thu hoạch được lĩnh hội cùng tu vi. Thần thông một khi phóng thích liền sẽ tiếp tục tác dụng, mục tiêu cảm xúc càng cực đoan, thần thông hiệu quả liền càng mạnh.\n Mỗi đối một mục tiêu thi triển, tự thân tâm tình cùng tâm cảnh cơ sở giá trị liền sẽ giảm xuống một chút, mục tiêu thì lại bởi vậy trở nên lại càng dễ kích động dễ giận. Đối đã phóng thích mục tiêu lần nữa phóng thích, có thể thu hồi thần thông.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_6">
+      <DisplayName>Hồn Thể Ký Sinh</DisplayName>
+      <Desc>Tập được thần thông: Hồn thể ký sinh \n Đối một cái không tu vi hình người vật sống thi pháp, đem tự thân một sợi Nguyên Thần ký sinh tại trên đó, mỗi ngày 0 Điểm tướng ký sinh đối tượng trúc cơ giá trị toàn bộ chuyển hóa thành tự thân chờ giá trị tu vi cùng lĩnh hội.\n Mỗi ký sinh một đơn vị, tự thân lại bởi vì phân hồn mà tổn hại thần trí, mục tiêu thì sẽ bởi vì bị ký sinh mà suy yếu. Đối đã phóng thích mục tiêu lần nữa phóng thích, có thể thu hồi thần thông.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_7">
+      <DisplayName>Hiến Tế</DisplayName>
+      <Desc>Đem một không tu vi hình người vật sống hiến tế cho ma hồn, ma hồn sẽ ngẫu nhiên cướp đoạt tế phẩm một số cái khí quan, cũng phản hồi cho ngươi đại lượng tu vi cùng lĩnh hội. Mục tiêu năm chiều thuộc tính càng mạnh, hiến tế hiệu quả liền càng mạnh.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_8">
+      <DisplayName>Thanh Tâm Chú</DisplayName>
+      <Desc>Thi triển pháp thuật, cho một không tu vi hình người vật sống gia tăng một cái hảo tâm tình.</Desc>
+    </Text>
+    <Text Name="PlantGrowUp">
+      <DisplayName>Ngự Mộc Quyết</DisplayName>
+      <Desc>Đem tự thân nguyên khí ngưng tụ, quán chú đến mục tiêu thực vật bên trong, đem sinh trưởng tốc độ trên diện rộng đề cao, tiếp tục 1 Trời. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch. Phương pháp này cực tổn thương nguyên khí, dùng cẩn thận.</Desc>
+    </Text>
+    <Text Name="PlantGrowUp_Gong1">
+      <DisplayName>Thiên Lâm Quyết</DisplayName>
+      <Desc>Dẫn động thiên địa sinh sôi chi khí, quán chú đến mục tiêu thực vật bên trong, đem sinh trưởng tốc độ chút ít đề cao, tiếp tục 7 Trời. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch.</Desc>
+    </Text>
+    <Text Name="PlantGrowUp_Gong9">
+      <DisplayName>Vạn Mộc Hồi Xuân</DisplayName>
+      <Desc>Lấy tinh thuần Mộc thuộc tính linh khí kích phát cây toàn bộ sinh cơ, có thể tại trong một ngày trên diện rộng đề cao sinh trưởng tốc độ. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_9_1">
+      <DisplayName>Thiên Tâm Chính Pháp</DisplayName>
+      <Desc>Tiêu hao mười năm tuổi thọ, thời gian ngắn đề cao năng lực bản thân lại khôi phục linh khí giá trị.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_9_2">
+      <DisplayName>Thiên Ma Giải Thể Đại Pháp</DisplayName>
+      <Desc>Tiêu hao mười năm tuổi thọ, thời gian ngắn đề cao năng lực bản thân lại khôi phục linh khí giá trị.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_9_3">
+      <DisplayName>Bạo Phát Chi Lực</DisplayName>
+      <Desc>Tiêu hao mười năm tuổi thọ, thời gian ngắn đề cao năng lực bản thân lại khôi phục linh khí giá trị.</Desc>
+    </Text>
+    <Text Name="AbsorbGong_10">
+      <DisplayName>Tuệ Kiếm Trảm Niệm</DisplayName>
+      <Desc>Đối một không tu vi sinh vật thi triển pháp thuật, gỡ ra mục tiêu toàn bộ ngắn hạn cảm xúc.</Desc>
+    </Text>
+    <Text Name="LingStoneMake">
+      <DisplayName>Luyện Chế Linh Thạch</DisplayName>
+      <Desc>Đem linh khí ngưng kết thành linh thạch, mỗi 5000 Linh khí một cái. Nên hành vi sẽ một mực chấp hành, thẳng đến đình chỉ hoặc là linh khí không đủ.</Desc>
+    </Text>
+    <Text Name="LingCrystalMake">
+      <DisplayName>Luyện Chế Linh Tinh</DisplayName>
+      <Desc>Đem linh khí ngưng kết thành Linh Tinh.</Desc>
+    </Text>
+    <Text Name="PrayForRain">
+      <DisplayName>Cầu Vũ Thuật</DisplayName>
+      <Desc>Lợi dụng thần thông cầu được một trận mưa, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForSun">
+      <DisplayName>Khu Vân Quyết</DisplayName>
+      <Desc>Lợi dụng thần thông làm trời tạnh, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForRain_FeiHorse">
+      <DisplayName>Cầu Vũ Thuật ( Phỉ )</DisplayName>
+      <Desc>Thôi phát phỉ thiên phú, cầu được một trận mưa.</Desc>
+    </Text>
+    <Text Name="PrayForSun_LuShuHorse">
+      <DisplayName>Khu Vân Quyết ( Lộc Thục )</DisplayName>
+      <Desc>Thôi phát Lộc Thục thiên phú, làm trời tạnh.</Desc>
+    </Text>
+    <Text Name="PrayForRainstorm">
+      <DisplayName>Bạo Vũ Thuật</DisplayName>
+      <Desc>Tại mùa đông mùa hạ, lợi dụng thần thông cầu được một trận mưa to, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForZhenShuiJieJie_Gong1">
+      <DisplayName>Cửu Âm Chân Thủy Giới</DisplayName>
+      <Desc>Lấy đại pháp lực tại phương này khu vực bày ra chân thủy kết giới, làm tràng cảnh nhiệt độ trên diện rộng hạ xuống, tất cả bên ta nhân vật tự nhiên sức khôi phục, linh khí tốc độ khôi phục trên diện rộng đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.</Desc>
+    </Text>
+    <Text Name="PrayForFohn">
+      <DisplayName>Phần Phong Thuật</DisplayName>
+      <Desc>Tại mùa hạ mùa thu, lợi dụng thần thông triệu hoán gió phơn giáng lâm, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForZhenHuoJieJie_Gong10">
+      <DisplayName>Cửu Dương Thần Hỏa Giới</DisplayName>
+      <Desc>Lấy đại pháp lực tại phương này khu vực bày ra Cửu Dương thần hỏa chi giới, làm tràng cảnh nhiệt độ trên diện rộng lên cao, tất cả bên ta nhân vật uy lực pháp thuật trên diện rộng đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.</Desc>
+    </Text>
+    <Text Name="PrayForDustStorm">
+      <DisplayName>Trần Bạo Thuật</DisplayName>
+      <Desc>Tại mùa đông mùa xuân, lợi dụng thần thông cầu được một trận bão cát, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForMiasma">
+      <DisplayName>Độc Chướng Thuật</DisplayName>
+      <Desc>Tại mùa xuân mùa hạ, lợi dụng thần thông cầu được một mảnh chướng khí, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForLightningStorm">
+      <DisplayName>Lôi Bạo Thuật</DisplayName>
+      <Desc>Tại mùa hạ mùa thu, lợi dụng thần thông cầu được một trận lôi bạo, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.</Desc>
+    </Text>
+    <Text Name="PrayForBeiDouJianJie_Gong8">
+      <DisplayName>Bắc Đấu Kiếm Giới</DisplayName>
+      <Desc>Lấy đại pháp lực tại phương này khu vực bày ra Bắc Đẩu kiếm giới, làm tràng cảnh bên trong tất cả bên ta nhân vật pháp bảo uy lực lớn bức đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.</Desc>
+    </Text>
+    <Text Name="Healing_Physique">
+      <DisplayName>Phạt Mao Tẩy Tủy</DisplayName>
+      <Desc>Tiêu hao một giáp thọ nguyên cùng đại lượng linh khí, vì một không tu vi sinh vật phạt mao tẩy tủy, khiến cho hắn căn cốt đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành căn cốt. Mục tiêu cả đời chỉ có thể bị thi triển một lần.</Desc>
+    </Text>
+    <Text Name="Healing_Intelligence">
+      <DisplayName>Thể Hồ Quán Đỉnh</DisplayName>
+      <Desc>Tiêu hao một giáp thọ nguyên cùng đại lượng linh khí, vì một không tu vi sinh vật thể hồ quán đỉnh, khiến cho hắn ngộ tính đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành ngộ tính. Mục tiêu cả đời chỉ có thể bị thi triển một lần.</Desc>
+    </Text>
+    <Text Name="Healing_Charisma">
+      <DisplayName>Tái Tạo Hình Thần</DisplayName>
+      <Desc>Tiêu hao một giáp thọ nguyên cùng đại lượng linh khí, vì một không tu vi sinh vật tái tạo hình thần, khiến cho hắn mị lực đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành mị lực. Mục tiêu cả đời chỉ có thể bị thi triển một lần.</Desc>
+    </Text>
+    <Text Name="Healing_Perception">
+      <DisplayName>Khai Thiên Nhãn</DisplayName>
+      <Desc>Tiêu hao một giáp thọ nguyên cùng đại lượng linh khí, vì một không tu vi sinh vật mở thiên nhãn, khiến cho hắn thần thức đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành thần biết. Mục tiêu cả đời chỉ có thể bị thi triển một lần.</Desc>
+    </Text>
+    <Text Name="Magic_Plant_Pee">
+      <DisplayName>Kiêu Quán Thuật</DisplayName>
+      <Desc>Đổ vào thực vật khiến cho phi tốc sinh trưởng đến thành thục. Không cách nào dùng tay sử dụng, chỉ có thể thông qua linh sủng hành vi phóng thích.</Desc>
+    </Text>
+    <Text Name="Magic_Healing_LingShou">
+      <DisplayName>Hóa Thương Thuật</DisplayName>
+      <Desc>Trị liệu một đệ tử nội môn tổn thương. Không cách nào dùng tay sử dụng, chỉ có thể thông qua linh sủng hành vi phóng thích.</Desc>
+    </Text>
+    <Text Name="Magic_Healing_Hot">
+      <DisplayName>Lương Phong Thuật</DisplayName>
+      <Desc>Trị liệu một đệ tử bị cảm nắng. Không cách nào dùng tay sử dụng, chỉ có thể thông qua linh sủng hành vi phóng thích.</Desc>
+    </Text>
+    <Text Name="Magic_Healing_Freeze">
+      <DisplayName>Lô Ôn Thuật</DisplayName>
+      <Desc>Trị liệu một đệ tử đông thương. Không cách nào dùng tay sử dụng, chỉ có thể thông qua linh sủng hành vi phóng thích.</Desc>
+    </Text>
+  </List>
+</Texts>

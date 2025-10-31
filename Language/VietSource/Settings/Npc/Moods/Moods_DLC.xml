@@ -1,0 +1,29 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Mood_BigFish">
+      <DisplayName>Điếu Đáo Liễu Đại Ngư</DisplayName>
+      <Desc>Vừa mới điều đến cá lớn, tâm tình thư sướng.</Desc>
+      <StoryDesc>Câu được cá lớn, cảm giác tâm tình rất tốt.</StoryDesc>
+    </Text>
+    <Text Name="Mood_BigBigFish">
+      <DisplayName>Điếu Đáo Liễu Cự Hình Ngư</DisplayName>
+      <Desc>Vừa mới điều đến cự hình cá, tâm tình thư sướng.</Desc>
+      <StoryDesc>Câu được cự hình cá, cảm giác tâm tình tốt cực kỳ.</StoryDesc>
+    </Text>
+    <Text Name="Mood_BeFished">
+      <DisplayName>Bị Điếu Thượng Lai Liễu</DisplayName>
+      <Desc>Trúng kế, bị câu được đi lên</Desc>
+      <StoryDesc>Bị câu lên bờ, có chút sinh khí.</StoryDesc>
+    </Text>
+    <Text Name="Mood_FishSmell">
+      <DisplayName>Ác Xú</DisplayName>
+      <Desc>Ăn ác văn điệp, toàn thân hôi thối</Desc>
+      <StoryDesc>Ăn ác văn điệp, toàn thân hôi thối.</StoryDesc>
+    </Text>
+    <Text Name="Mood_FishGood">
+      <DisplayName>Hồi Vị</DisplayName>
+      <Desc>Ăn ngon ánh trăng cá, tâm tình thư sướng</Desc>
+      <StoryDesc>Ăn ngon ánh trăng cá, tâm tình thư sướng.</StoryDesc>
+    </Text>
+  </List>
+</Texts>

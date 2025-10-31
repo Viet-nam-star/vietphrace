@@ -1,0 +1,138 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="NpcFight_BaseHitChance">
+      <DisplayName>Chiến Đấu Mệnh Trung</DisplayName>
+      <Desc>Ngoại môn công kích trúng đích địch nhân tỉ lệ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_BaseDodgeChance">
+      <DisplayName>Chiến Đấu Thiểm Tị</DisplayName>
+      <Desc>Luyện Thể giả trực tiếp né tránh công kích tỉ lệ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoNum">
+      <DisplayName>Pháp Bảo Số Lượng</DisplayName>
+      <Desc>Nhân vật có thể mang theo pháp bảo số lượng.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoLingRecoverK">
+      <DisplayName>Pháp Bảo Hồi Linh Bội Suất</DisplayName>
+      <Desc>Pháp bảo từ nhân vật trên thân hấp thụ linh khí hồi linh bội suất.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoPowerAddP">
+      <DisplayName>Pháp Bảo Uy Lực Gia Thành</DisplayName>
+      <Desc>Pháp bảo tạo thành tổn thương năng lực.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoLingRecoverAddP">
+      <DisplayName>Pháp Bảo Linh Khí Khôi Phục Tốc Độ Gia Thành</DisplayName>
+      <Desc>Pháp bảo khôi phục linh khí tốc độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoCoolDownAddP">
+      <DisplayName>Pháp Bảo Công Kích Gian Cách Gia Thành</DisplayName>
+      <Desc>Pháp bảo phát động công kích nhỏ nhất khoảng cách.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoMaxLingAddP">
+      <DisplayName>Pháp Bảo Linh Khí Tối Đại Trị Gia Thành</DisplayName>
+      <Desc>Pháp bảo dung nạp linh khí cực đại nhất.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoRepelDistanceAddV">
+      <DisplayName>Pháp Bảo Kích Thối Cự Ly Gia Thành</DisplayName>
+      <Desc>Pháp bảo cùng cái khác pháp bảo tranh đấu lúc, đem đánh lui khoảng cách.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoFlySpeedAddP">
+      <DisplayName>Pháp Bảo Phi Hành Tốc Độ Gia Thành</DisplayName>
+      <Desc>Khống chế pháp bảo tốc độ phi hành.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoTurnSpeedAddP">
+      <DisplayName>Pháp Bảo Chuyển Hướng Tốc Độ Gia Thành</DisplayName>
+      <Desc>Khống chế pháp bảo chuyển biến tốc độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoRepelResistanceAddV">
+      <DisplayName>Pháp Bảo Kích Thối Cự Ly Kháng Tính</DisplayName>
+      <Desc>Pháp bảo cùng cái khác pháp bảo tranh đấu lúc, chống cự đánh lui năng lực.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_FabaoTrailingLengthAddP">
+      <DisplayName>Pháp Bảo Tha Vĩ Trường Độ Gia Thành</DisplayName>
+      <Desc>Pháp bảo lúc phi hành, kéo đuôi chiều dài.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_SpellPowerAddP">
+      <DisplayName>Thuật Pháp Uy Lực Gia Thành</DisplayName>
+      <Desc>Phóng thích tổn thương hoặc khôi phục loại thuật pháp lúc, thuật pháp hiệu quả lớn nhỏ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_SpellLingCostAddP">
+      <DisplayName>Thuật Pháp Linh Khí Tiêu Háo Gia Thành</DisplayName>
+      <Desc>Phóng thích thuật pháp lúc, tiêu hao linh khí.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_SpellCastTimeAddP">
+      <DisplayName>Thuật Pháp Ngâm Xướng Thì Gian Gia Thành</DisplayName>
+      <Desc>Phóng thích thuật pháp lúc chuẩn bị sở thuộc thời gian dài ngắn.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_SpellCoolDownAddP">
+      <DisplayName>Thuật Pháp Lãnh Khước Thì Gian Gia Thành</DisplayName>
+    </Text>
+    <Text Name="NpcFight_FightSkillSoul">
+      <DisplayName>Thuật Pháp Nguyên Linh</DisplayName>
+      <Desc>Thuật pháp chi đạo đăng phong tạo cực người mới có thể cô đọng mà ra. Đem bám vào đến pháp thuật bên trên, pháp thuật liền sẽ trong chiến đấu tự động phóng thích.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldConversionRate">
+      <DisplayName>Hộ Thuẫn Cường Độ Gia Trị</DisplayName>
+      <DisplayValue>{0:N3} Điểm thương tổn / Linh khí</DisplayValue>
+      <Desc>Gặp lúc công kích, Linh Khí Hộ Thuẫn mỗi điểm linh khí ngăn cản tổn thương gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldConversionRateAddP">
+      <DisplayName>Hộ Thuẫn Cường Độ Gia Thành</DisplayName>
+      <Desc>Gặp lúc công kích, Linh Khí Hộ Thuẫn mỗi điểm linh khí ngăn cản tổn thương tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ZhenKeyPointNum">
+      <DisplayName>Trận Pháp Quy Mô</DisplayName>
+      <Desc>Người này làm trận trụ cột lúc, có thể khống chế trận pháp quy mô. Trận pháp nhân số càng nhiều, quy mô càng lớn.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ZhenEnginePower">
+      <DisplayName>Trận Pháp Phụ Hà Năng Lực</DisplayName>
+      <Desc>Người này làm trận trụ cột lúc, có thể gánh chịu trận pháp phụ tải. Trận pháp càng phức tạp, phụ tải càng cao.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldResistanceToJin">
+      <DisplayName>Kim Thuộc Tính Thương Hại Giảm Miễn</DisplayName>
+      <Desc>Người tu hành gặp Kim thuộc tính tổn thương lúc giảm miễn trình độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldResistanceToMu">
+      <DisplayName>Mộc Thuộc Tính Thương Hại Giảm Miễn</DisplayName>
+      <Desc>Người tu hành gặp Mộc thuộc tính tổn thương lúc giảm miễn trình độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldResistanceToShui">
+      <DisplayName>Thủy Thuộc Tính Thương Hại Giảm Miễn</DisplayName>
+      <Desc>Người tu hành gặp Thủy thuộc tính tổn thương lúc giảm miễn trình độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldResistanceToHuo">
+      <DisplayName>Hỏa Thuộc Tính Thương Hại Giảm Miễn</DisplayName>
+      <Desc>Người tu hành gặp Hỏa thuộc tính tổn thương lúc giảm miễn trình độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="NpcFight_ShieldResistanceToTu">
+      <DisplayName>Thổ Thuộc Tính Thương Hại Giảm Miễn</DisplayName>
+      <Desc>Người tu hành gặp Thổ thuộc tính tổn thương lúc giảm miễn trình độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+  </List>
+</Texts>

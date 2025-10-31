@@ -1,0 +1,26 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Ginseng" sParam="Plant">
+      <ThingName>Nhân Tham</ThingName>
+      <Desc>Trân quý dược liệu, vô cùng có dược dụng giá trị, có thể đại bổ nguyên khí, có thể tại [temperature]-30[/temperature] Đến [temperature]40[/temperature] Phạm vi bên trong sinh trưởng. Cần sinh trưởng tại có nhất định linh khí địa phương.</Desc>
+    </Text>
+    <Text Name="GanodermaLucidum" sParam="Plant">
+      <ThingName>Chi Thảo</ThingName>
+      <Desc>Trân quý dược liệu, vô cùng có dược dụng giá trị, có thể đại bổ nguyên khí, có thể tại [temperature]10[/temperature] Đến [temperature]40[/temperature] Phạm vi bên trong sinh trưởng. Cần sinh trưởng tại có nhất định linh khí địa phương.</Desc>
+    </Text>
+    <Text Name="Mint" sParam="Plant">
+      <ThingName>Thanh Tâm Thảo</ThingName>
+      <Desc>Phổ biến dược liệu, dược tính thanh lương, có thể để cho người ta an thần ninh khí, có thể tại [temperature]-30[/temperature] Đến [temperature]40[/temperature] Phạm vi bên trong sinh trưởng. Cần sinh trưởng tại có nhất định linh khí địa phương.</Desc>
+    </Text>
+    <Text Name="MagicHerb" sParam="Plant">
+      <ThingName>Linh Tiên Thảo</ThingName>
+      <Desc>Giàu có linh lực dược thảo, lúc đầu mười phần hiếm thấy, có thể tại [temperature]-30[/temperature] Đến [temperature]40[/temperature] Phạm vi bên trong sinh trưởng. Cần sinh trưởng tại có nhất định linh khí địa phương. Trung Nguyên luyện đan phong Y Tiên ngoài động phủ, có đầy khắp núi đồi linh tiên cỏ sinh trưởng.</Desc>
+    </Text>
+    <Text Name="WarmHerb" sParam="Plant">
+      <ThingName>Đông Trùng Hạ Thảo</ThingName>
+      <Desc>Hình thái hay thay đổi cỏ, chỉ ở đông hạ có thể thành thục, cũng bị thế nhân xưng là bách biến cỏ. Sau khi phục dụng có thể tạm thời đề cao cực đoan hoàn cảnh thích ứng năng lực.</Desc>
+      <StoryBnts.0.Name>Thải Trích</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử dùng pháp lực ngắt lấy.</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

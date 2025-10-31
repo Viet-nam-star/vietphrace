@@ -1,0 +1,573 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong1_LvUpEsoterica_1">
+      <DisplayName>Thiên Lâm Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Trời lâm quyết \n Dẫn động thiên địa sinh sôi chi khí, quán chú đến mục tiêu thực vật bên trong, đem sinh trưởng tốc độ chút ít đề cao, tiếp tục 7 Trời. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_2">
+      <DisplayName>Thiên Nhất Chân Pháp</DisplayName>
+      <Desc>Lấy pháp lực dẫn động thiên địa linh khí, vì tất cả phe bạn khôi phục đại lượng linh khí, nhưng là điều tức thời gian thật dài.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Thiên Nhất chân pháp [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_3">
+      <DisplayName>Thủy Kính Quan Tâm Định</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Thủy kính xem tâm định \n Thái hòa mười sáu động thiên chỗ ghi chép nhập định bí pháp, tại Nguyên Thần định cảnh bên trong quan tưởng Thủy kính, tiến vào định bên trong chi định, nhanh chóng tiêu hao thọ nguyên luyện hóa tinh nguyên. Tại cái này một trạng thái dưới, người tu hành Nguyên Thần tiến vào trống không chi cảnh, suy nghĩ đứng im, bởi vậy tu vi sẽ không tăng lên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_4">
+      <DisplayName>Đồng Phong Quyết</DisplayName>
+      <Desc>Nghiên tập này thuật có thể ngự phong đồng điệu, nhân kiếm hợp nhất, triệt để hóa nhập trong gió, cự phúc đề cao lịch luyện tốc độ phi hành.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Cự phúc đề cao lịch luyện tốc độ phi hành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_5">
+      <DisplayName>Quy Hải Quyết</DisplayName>
+      <Desc>Chân nguyên như biển, vạn mạch về lưu, tu tập phương pháp này có thể trên diện rộng đề cao nhân vật khí cảm.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao khí cảm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_6">
+      <DisplayName>Cửu Âm Chân Thủy Giới</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Cửu Âm chân thủy giới \n Lấy đại pháp lực tại phương này khu vực bày ra chân thủy kết giới, làm tràng cảnh nhiệt độ trên diện rộng hạ xuống, tất cả bên ta nhân vật tự nhiên sức khôi phục, linh khí tốc độ khôi phục trên diện rộng đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_7">
+      <DisplayName>Cương Sát Hợp Lưu</DisplayName>
+      <Desc>Đem giữa thiên địa cương khí sát khí luyện hóa vào trong nguyên thần bí pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao uy lực pháp thuật \n Đề cao linh khí cực đại nhất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_8">
+      <DisplayName>Cương Sát Hợp Lưu</DisplayName>
+      <Desc>Đem giữa thiên địa cương khí sát khí luyện hóa vào trong nguyên thần bí pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao uy lực pháp thuật \n Trên diện rộng đề cao linh khí cực đại nhất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong1_LvUpEsoterica_9">
+      <DisplayName>Phong Thủy Ngưng Luyện</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phong thuỷ cô đọng \n  Tiêu hao bản nguyên tinh huyết vì một kiện vật phẩm giao phó phong thuỷ trấn vật thuộc tính. Nhưng mà chưa tuế nguyệt cô đọng, sử dụng phương pháp này tạo ra trấn vật hiệu quả yếu kém, lại vĩnh viễn không có khả năng tạo ra thông linh trấn vật.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_1">
+      <DisplayName>Thiên Xu Kiếm Ý</DisplayName>
+      <Desc>Thu thập Thiên Xu tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_2">
+      <DisplayName>Thiên Tuyền Kiếm Ý</DisplayName>
+      <Desc>Thu thập Thiên Toàn tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_3">
+      <DisplayName>Thiên Cơ Kiếm Ý</DisplayName>
+      <Desc>Thu thập Thiên Cơ tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_4">
+      <DisplayName>Thiên Quyền Kiếm Ý</DisplayName>
+      <Desc>Thu thập Thiên Quyền tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_5">
+      <DisplayName>Ngọc Hành Kiếm Ý</DisplayName>
+      <Desc>Thu thập Ngọc Hành tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_6">
+      <DisplayName>Khai Dương Kiếm Ý</DisplayName>
+      <Desc>Thu thập Khai Dương tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_7">
+      <DisplayName>Dao Quang Kiếm Ý</DisplayName>
+      <Desc>Thu thập diêu quang tinh chi lực cho mình dùng, đem hóa thành lăng nhiên kiếm ý, đột phá kiếm đạo cực hạn.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 1 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_8">
+      <DisplayName>Xá Tâm Chú</DisplayName>
+      <Desc>Nghịch chuyển cướp tâm chi lực, gần một bước tăng lên năm chiều.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao năm chiều 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_9">
+      <DisplayName>Bắc Đấu Kiếm Giới</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Bắc Đẩu kiếm giới \n Lấy đại pháp lực tại phương này khu vực bày ra Bắc Đẩu kiếm giới, làm tràng cảnh bên trong tất cả bên ta nhân vật pháp bảo uy lực lớn bức đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_10">
+      <DisplayName>Bắc Đấu Tuyệt Thức - Bắc Cực Kiếm</DisplayName>
+      <Desc>Bắc Đẩu động tâm kiếp pháp tối cao bí quyết, uy lực tuyệt luân.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao pháp bảo uy lực \n Tập được bí thuật: Bắc Cực kiếm sát [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_11">
+      <DisplayName>Bắc Đấu Tuyệt Thức - Quy Nhất Kiếm</DisplayName>
+      <Desc>Bắc Đẩu động tâm kiếp pháp tối cao bí quyết, uy lực tuyệt luân.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Pháp bảo số lượng thêm một [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_12">
+      <DisplayName>Bí Bảo: Thiên Xu Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Thiên Xu kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thiên Xu kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_13">
+      <DisplayName>Bí Bảo: Thiên Tuyền Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Thiên Toàn kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thiên Toàn kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_14">
+      <DisplayName>Bí Bảo: Thiên Cơ Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Thiên Cơ kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thiên Cơ kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_15">
+      <DisplayName>Bí Bảo: Thiên Quyền Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Thiên Quyền kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thiên Quyền kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_16">
+      <DisplayName>Bí Bảo: Ngọc Hành Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Ngọc Hành kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Ngọc Hành kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_17">
+      <DisplayName>Bí Bảo: Khai Dương Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Khai Dương kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Khai Dương kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong8_LvUpEsoterica_18">
+      <DisplayName>Bí Bảo: Dao Quang Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Diêu quang kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Diêu quang kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_1">
+      <DisplayName>Vạn Mộc Hồi Xuân</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Vạn mộc hồi xuân \n Lấy tinh thuần Mộc thuộc tính linh khí kích phát cây toàn bộ sinh cơ, có thể tại trong một ngày trên diện rộng đề cao sinh trưởng tốc độ. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_2">
+      <DisplayName>Lục Đạo Luân Hồi Đan</DisplayName>
+      <Desc>Lấy luân hồi chi lực luyện chế thần đan, phục dụng có thể trở lại phàm nhân chi thân, tái tạo thân thể, cũng giữ lại toàn bộ lĩnh hội.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Lục Đạo Luân Hồi đan [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_3">
+      <DisplayName>Nguyên Ương Quy Tức Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Nguyên ương về hơi thở pháp \n Lợi dụng luân hồi chi lực thôi động đỉnh lô hút thật pháp quyết, có thể càng hiệu suất cao hơn hấp thụ một cái không tu vi vật sống tuổi thọ, cũng gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu thể chất càng cao, hiệu quả càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_4">
+      <DisplayName>Bất Muội Chân Linh</DisplayName>
+      <Desc>Ngưng tụ vạn thế ký ức, đến không trái lương tâm cảnh. Tu tập phương pháp này có thể dùng tâm cảnh tươi sáng, vĩnh viễn không lui chuyển, cũng trên diện rộng đề cao pháp thuật điều tức thời gian cùng phóng thích tốc độ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao tâm cảnh đến max trị số \n Tăng lên rất nhiều pháp thuật tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_5">
+      <DisplayName>Nghịch Chuyển Luân Hồi · Bí</DisplayName>
+      <Desc>Triệt để thấm nhuần luân hồi chi bí, vận dụng luân hồi chi lực, cực lớn khôi phục linh khí thấp nhất phe bạn nhân vật chi linh khí.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Luân hồi nghịch chuyển · Bí [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_6">
+      <DisplayName>Thiên Nhân Chi Thể · Nhị Giai</DisplayName>
+      <Desc>Đem thân thể chuyển hóa thành thiên nhân chi thể, trên diện rộng đề cao tuổi thọ cùng tự nhiên sức khôi phục.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tuổi thọ \n Trên diện rộng đề cao tự nhiên sức khôi phục \n Đề cao uy lực pháp thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_7">
+      <DisplayName>Chân Ngô Chi Thể · Nhị Giai</DisplayName>
+      <Desc>Đem tự thân thân thể mượn lục đạo thần diệu cô đọng hoàn mỹ, thích hợp nhanh chóng đột phá cảnh giới sau, căn cơ bất ổn người học tập, nhưng từ trên căn bản trên diện rộng đề cao linh khí cực đại nhất, đền bù căn cơ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Từ trên căn bản cự phúc đề cao linh khí cực đại nhất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_8">
+      <DisplayName>Tu La Chi Thể · Nhị Giai</DisplayName>
+      <Desc>Mượn tu la đạo chi thần diệu đem thân thể chuyển hóa thành Tu La chi thể, trên diện rộng đề cao năng lực chiến đấu.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao chiến đấu kỹ năng 20 Cấp \n Trên diện rộng đề cao pháp bảo uy lực \n Trên diện rộng đề cao uy lực pháp thuật \n Trên diện rộng đề cao Linh Khí Hộ Thuẫn hiệu quả [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_9">
+      <DisplayName>Thiên Nhân Chi Thể · Tam Giai</DisplayName>
+      <Desc>Đem thân thể chuyển hóa thành thiên nhân chi thể, trên diện rộng đề cao uy lực pháp thuật.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao uy lực pháp thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_10">
+      <DisplayName>Chân Ngô Chi Thể · Tam Giai</DisplayName>
+      <Desc>Đem tự thân thân thể mượn lục đạo thần diệu cô đọng hoàn mỹ, thích hợp nhanh chóng đột phá cảnh giới sau, căn cơ bất ổn người học tập, nhưng từ trên căn bản trên diện rộng đề cao linh khí cực đại nhất, đền bù căn cơ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Từ trên căn bản vô cùng lớn bức đề cao linh khí cực đại nhất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong9_LvUpEsoterica_11">
+      <DisplayName>Tu La Chi Thể · Tam Giai</DisplayName>
+      <Desc>Mượn tu la đạo chi thần diệu đem thân thể chuyển hóa thành Tu La chi thể, trên diện rộng đề cao năng lực chiến đấu.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ chiến đấu chân ý, đột phá chiến đấu kỹ năng cực hạn 5 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_1">
+      <DisplayName>Ngũ Nội Uẩn Hỏa</DisplayName>
+      <Desc>Ngưng tụ Bính Hỏa chi lực rèn luyện ngũ tạng, đề cao tạng khí công năng, có thể đề cao năm chiều, cũng trên diện rộng đề cao tinh nguyên chuyển hóa suất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao năm chiều nửa này nửa kia thành \n Trên diện rộng đề cao tinh nguyên chuyển hóa suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_2">
+      <DisplayName>Ngũ Nội Uẩn Hỏa</DisplayName>
+      <Desc>Ngưng tụ Bính Hỏa chi lực rèn luyện ngũ tạng, đề cao tạng khí công năng, nhưng trên diện rộng đề cao năm chiều, cũng cự phúc đề cao tinh nguyên chuyển hóa suất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao năm chiều các 1 Thành \n Cự phúc đề cao tinh nguyên chuyển hóa suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_3">
+      <DisplayName>Phần Nhật Chân Pháp</DisplayName>
+      <Desc>Mượn nhờ giữa thiên địa chí dương chi lực, làm uy lực pháp thuật trên diện rộng tăng cường.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Đốt nhật chân pháp [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_4">
+      <DisplayName>Cửu Dương Thần Hỏa Giới</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Cửu Dương thần hỏa giới \n Lấy đại pháp lực tại phương này khu vực bày ra Cửu Dương thần hỏa chi giới, làm tràng cảnh nhiệt độ trên diện rộng lên cao, tất cả bên ta nhân vật uy lực pháp thuật trên diện rộng đề cao. Cùng một thời gian chỉ có thể tồn tại một cái kết giới.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_5">
+      <DisplayName>Tâm Viêm</DisplayName>
+      <Desc>Nhóm lửa tâm niệm chi hỏa, trên phạm vi lớn giảm xuống thi pháp khoảng cách cùng thi pháp tiêu hao.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Từ trên căn bản giảm xuống pháp thuật linh khí tiêu hao [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_6">
+      <DisplayName>Hỏa Chân Chi Thể</DisplayName>
+      <Desc>Mượn nhờ thiên địa chân hỏa chuyển hóa thành lửa thật chi thể.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao cực hạn nhiệt độ \n Thu hoạch được nhất định nội môn tổn thương tự lành năng lực \n Trên diện rộng đề cao uy lực pháp thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong10_LvUpEsoterica_7">
+      <DisplayName>Thiên Hỏa Đồng Nhân</DisplayName>
+      <Desc>Thiên hỏa đồng nhân, thiên hạ đại đồng. Tu tập phương pháp này nhưng trên diện rộng đề cao cơ duyên.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao cơ duyên 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_1">
+      <DisplayName>Thiếu Âm Đoán Thể</DisplayName>
+      <Desc>Lấy thiếu âm chi khí rèn luyện thân thể. Như là thân nam nhi tu luyện, giới tính sẽ phát sinh nghịch chuyển.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Chuyển hóa thành thiếu âm chi thể \n Từ trên căn bản đề cao linh khí cực đại nhất \n Từ trên căn bản đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_2">
+      <DisplayName>Huyền Âm Đoán Thể</DisplayName>
+      <Desc>Lấy Huyền Âm chi khí rèn luyện thân thể. Như là thân nam nhi tu luyện, giới tính sẽ phát sinh nghịch chuyển.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Chuyển hóa thành Huyền Âm chi thể \n Từ trên căn bản đề cao linh khí cực đại nhất \n Lĩnh ngộ ngự khí chân ý, đột phá ngự khí kỹ năng cực hạn 3 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_3">
+      <DisplayName>Thuấn Hình Pháp</DisplayName>
+      <Desc>Súc Địa Thành Thốn, coi là thần hành.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao lịch luyện tốc độ phi hành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_4">
+      <DisplayName>Cửu U Luyện Thần</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Cửu U luyện thần \n Lấy Cửu U chi lực luyện hóa một cái không tu vi sinh vật hồn phách, dùng cái này gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu ngộ tính càng cao, hiệu quả càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_5">
+      <DisplayName>Thái Hư Thần Thuẫn</DisplayName>
+      <Desc>Giảng thuật mượn nhờ khôn nguyên chi lực cô đọng Linh Khí Hộ Thuẫn bí sách.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tăng lên trên diện rộng Linh Khí Hộ Thuẫn hiệu quả \n Tập được bí thuật: Thái hư thần thuẫn [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_6">
+      <DisplayName>Thiếu Âm Quyết</DisplayName>
+      <Desc>Truyền thừa từ U Minh kiếm pháp, lấy thiếu âm chi tức ngưng tụ kiếm ý, có thể cực lớn đề cao phi kiếm đánh lui năng lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao pháp bảo đánh lui năng lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_7">
+      <DisplayName>Huyền Âm Quyết</DisplayName>
+      <Desc>Truyền thừa từ U Minh kiếm pháp, lấy Huyền Âm chi tức ngưng tụ kiếm ý, là mình khống chế pháp bảo số lượng gia tăng.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Pháp bảo số lượng thêm một [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_8">
+      <DisplayName>U Ngục Quyết</DisplayName>
+      <Desc>Truyền thừa từ U Minh kiếm pháp, thông qua tu tập phương pháp này có thể lĩnh ngộ ngự khí chân ý, làm ngự khí kỹ năng cực hạn trên diện rộng đề cao.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Lĩnh ngộ ngự khí chân ý, đột phá ngự khí kỹ năng cực hạn 7 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_9">
+      <DisplayName>Khôn Nguyên Chân Khí</DisplayName>
+      <Desc>Luyện hóa một sợi tiên thiên khôn nguyên chi khí, trên diện rộng đề cao linh khí cực đại nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao linh khí cực đại nhất 30000 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_10">
+      <DisplayName>Khôn Nguyên Chân Khí</DisplayName>
+      <Desc>Luyện hóa một sợi tiên thiên khôn nguyên chi khí, trên diện rộng đề cao linh khí cực đại nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao linh khí cực đại nhất 60000 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_11">
+      <DisplayName>Khôn Nguyên Chân Khí</DisplayName>
+      <Desc>Luyện hóa một sợi tiên thiên khôn nguyên chi khí, trên diện rộng đề cao linh khí cực đại nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao linh khí cực đại nhất 120000 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_12">
+      <DisplayName>Nhất Kiếm</DisplayName>
+      <Desc>U Minh tuyệt kiếm, một lần xuất kiếm chỉ có một kích.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Từ trên căn bản trên diện rộng đề cao pháp bảo uy lực \n Cự phúc giảm xuống pháp bảo linh khí cực đại nhất \n Cự phúc giảm xuống pháp bảo linh khí tốc độ khôi phục \n Chỉ có thể khống chế một cái pháp bảo [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong11_LvUpEsoterica_13">
+      <DisplayName>Bí Bảo: Nhất Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Một kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Một kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_1">
+      <DisplayName>Bách Luyện Quyết</DisplayName>
+      <Desc>Đan Hà Sơn nhập môn công khóa, nhưng lặp đi lặp lại tu luyện rèn luyện thân thể, nện vững chắc cơ sở.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao thần thức nửa thành \n Đề cao căn cốt nửa thành \n Nhỏ bức đề cao linh khí cực đại nhất \n Nhỏ bức đề cao pháp bảo luyện chế thành công suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_2">
+      <DisplayName>Bách Luyện Quyết</DisplayName>
+      <Desc>Đan Hà Sơn nhập môn công khóa, nhưng lặp đi lặp lại tu luyện rèn luyện thân thể, nện vững chắc cơ sở.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao thần thức nửa thành \n Đề cao căn cốt nửa thành \n Nhỏ bức đề cao linh khí cực đại nhất \n Nhỏ bức đề cao pháp bảo luyện chế thành công suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_4">
+      <DisplayName>Bách Luyện Quyết</DisplayName>
+      <Desc>Đan Hà Sơn nhập môn công khóa, nhưng lặp đi lặp lại tu luyện rèn luyện thân thể, nện vững chắc cơ sở.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao thần thức 1 Thành \n Đề cao căn cốt 1 Thành \n Đề cao linh khí cực đại nhất \n Đề cao pháp bảo luyện chế thành công suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_5">
+      <DisplayName>Thượng Thanh Chân Khí</DisplayName>
+      <Desc>Hái tiên thiên thanh khí cô đọng thành thượng thanh chân khí. Có thể tăng lên khí cảm.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao khí cảm 5 Cấp [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_6">
+      <DisplayName>Thần Hỏa Hợp Nhất · Lôi Trạch</DisplayName>
+      <Desc>Lấy Nguyên Thần hợp lôi trạch chi hỏa, thần hỏa hợp nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao uy lực pháp thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_7">
+      <DisplayName>Thần Hỏa Hợp Nhất · Thượng Thanh</DisplayName>
+      <Desc>Lấy Nguyên Thần khép lại thanh tiên thiên thật diễm, thần hỏa hợp nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thần khí luyện thành tỉ lệ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong2_LvUpEsoterica_8">
+      <DisplayName>Thần Hỏa Hợp Nhất · Tâm Diễm</DisplayName>
+      <Desc>Lấy Nguyên Thần hợp ý diễm, thần hỏa hợp nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao linh khí cực đại nhất \n Đề cao ngộ tính 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_1">
+      <DisplayName>Sát Ý</DisplayName>
+      <Desc>Thất Sát Kiếm quyết chi nhập môn, cô đọng thuần túy sát ý, có thể từ trên căn bản đề cao pháp bảo uy lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao tâm cảnh \n Từ trên căn bản đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_2">
+      <DisplayName>Sát Ý</DisplayName>
+      <Desc>Thất Sát Kiếm quyết chi nhập môn, cô đọng thuần túy sát ý, có thể từ trên căn bản đề cao pháp bảo uy lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao tâm cảnh \n Từ trên căn bản đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_3">
+      <DisplayName>Ngự Kiếm Thuật</DisplayName>
+      <Desc>Thất Sát Kiếm quyết ghi chép ngự khí nhập môn chi thuật, này pháp ngự vật có thể dùng khí mạch trầm sâu.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tăng lên pháp bảo hồi linh bội suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_4">
+      <DisplayName>Ngự Kiếm Thuật</DisplayName>
+      <Desc>Thất Sát Kiếm quyết ghi chép ngự khí nhập môn chi thuật, này pháp ngự vật có thể dùng khí mạch trầm sâu.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tăng lên pháp bảo hồi linh bội suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_5">
+      <DisplayName>Kiếm Linh</DisplayName>
+      <Desc>Lấy ma lưu kiếm ý ngưng tụ kiếm linh, có thể tăng lên ngự khí số lượng. Cũng coi đây là dẫn, phân hoá một đầu Nguyên Thần phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Pháp bảo số lượng thêm một \n Gia tăng một đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_6">
+      <DisplayName>Cực Kiếm · Nhị</DisplayName>
+      <Desc>Lấy kiếm duy nhất, bỏ kiếm không có gì, phương pháp này có thể tăng lên trên diện rộng pháp bảo uy lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_7">
+      <DisplayName>Ngã Kiếm · Nhị</DisplayName>
+      <Desc>Lấy Nguyên Thần hợp kiếm tuyệt thế kiếm pháp bí quyết, phương pháp này có thể tăng lên trên diện rộng pháp bảo uy lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_8">
+      <DisplayName>Cực Kiếm · Tam</DisplayName>
+      <Desc>Lấy kiếm duy nhất, bỏ kiếm không có gì, tu đến cực hạn có thể đề cao khống chế pháp bảo số lượng.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Pháp bảo số lượng thêm một [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_9">
+      <DisplayName>Ngã Kiếm · Tam</DisplayName>
+      <Desc>Lấy Nguyên Thần hợp kiếm tuyệt thế kiếm pháp bí quyết, tu đến cực hạn có thể đề cao khống chế pháp bảo số lượng.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Pháp bảo số lượng thêm một [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong3_LvUpEsoterica_10">
+      <DisplayName>Bí Bảo: Bách Linh Trảm Tiên Kiếm</DisplayName>
+      <Desc>Ghi chép bí bảo: Bách linh trảm tiên kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Bách linh trảm tiên kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_1">
+      <DisplayName>Nguyên Từ Diệt Tuyệt Thần Quang</DisplayName>
+      <Desc>Ngưng tụ lực lượng nguyên từ hóa thành thần quang bắn ra, mặc dù cực kỳ hao tổn linh khí, nhưng điều tức cấp tốc uy lực kinh người.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Nguyên từ Tịch Diệt Thần Quang [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_2">
+      <DisplayName>Ngọc Thanh Định Cảnh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Ngọc Thanh định cảnh \n Ngọc Thanh tiên pháp chỗ ghi chép nhập định bí pháp, có thể lấy Nguyên Thần ngao du thiên địa sơ khai Nguyên Thủy chi cảnh, so sánh gia truyền nhập định chi pháp mà nói hiệu suất cao hơn, tiêu hao thọ nguyên càng ít.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_3">
+      <DisplayName>Vạn Pháp Quy Tàng</DisplayName>
+      <Desc>Đem tự thân sở học dung hội quán thông, lấy trộm thiên cơ. Có thể tại không ảnh hưởng thực lực tình huống dưới, giảm xuống tự thân đạo hạnh.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Giảm xuống đạo hạnh 15 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_4">
+      <DisplayName>Vạn Pháp Quy Tàng</DisplayName>
+      <Desc>Đem tự thân sở học dung hội quán thông, lấy trộm thiên cơ. Có thể tại không ảnh hưởng thực lực tình huống dưới, giảm xuống tự thân đạo hạnh.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Giảm xuống đạo hạnh 20 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_5">
+      <DisplayName>Vạn Pháp Quy Tàng</DisplayName>
+      <Desc>Đem tự thân sở học dung hội quán thông, lấy trộm thiên cơ. Có thể tại không ảnh hưởng thực lực tình huống dưới, giảm xuống tự thân đạo hạnh.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Giảm xuống đạo hạnh 30 Điểm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_6">
+      <DisplayName>Canh Kim Nguyên Thần · Viên Mãn</DisplayName>
+      <Desc>Cô đọng Canh Kim Nguyên Thần, đề cao thần thức, trên diện rộng đề cao ngự khí uy lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao thần thức 1 Thành \n Trên diện rộng đề cao ngự khí uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_7">
+      <DisplayName>Giáp Mộc Nguyên Thần · Viên Mãn</DisplayName>
+      <Desc>Cô đọng Giáp Mộc Nguyên Thần, đề cao căn cốt, trên diện rộng đề cao tuổi thọ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao căn cốt 1 Thành \n Trên diện rộng đề cao tuổi thọ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_8">
+      <DisplayName>Nhâm Thủy Nguyên Thần · Viên Mãn</DisplayName>
+      <Desc>Cô đọng nhâm Thủy nguyên thần, đề cao mị lực, đề cao linh khí cực đại nhất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao mị lực 1 Thành \n Trên diện rộng đề cao linh khí cực đại nhất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_9">
+      <DisplayName>Bính Hỏa Nguyên Thần · Viên Mãn</DisplayName>
+      <Desc>Cô đọng Bính Hỏa Nguyên Thần, đề cao ngộ tính, đề cao uy lực pháp thuật.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao ngộ tính 1 Thành \n Trên diện rộng đề cao uy lực pháp thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_10">
+      <DisplayName>Mậu Thổ Nguyên Thần · Viên Mãn</DisplayName>
+      <Desc>Cô đọng Mậu Thổ Nguyên Thần, đề cao cơ duyên, đề cao Linh Khí Hộ Thuẫn cường độ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao cơ duyên 1 Thành \n Trên diện rộng đề cao Linh Khí Hộ Thuẫn hiệu quả [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong4_LvUpEsoterica_11">
+      <DisplayName>Bí Bảo: Mậu Kỷ Hạnh Hoàng Kỳ</DisplayName>
+      <Desc>Ngọc Hư Nguyên Thủy Thiên Tôn chấp chưởng thiên địa Ngũ Phương Kỳ chi Mậu Kỷ Hạnh Hoàng Kỳ. Đạo thống truyền nhân lấy đặc thù lục lọi ra phỏng chế chi pháp, ghi chép nơi này.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: Mậu Kỷ Hạnh Hoàng Kỳ \n[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_1">
+      <DisplayName>Hình Dung Phản Chiếu</DisplayName>
+      <Desc>Cô đọng trọc thân thể sau thâu thiên hoán nhật, đem hình dung phản chiếu, cũng nhờ vào đó tăng lên tiềm lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Nhỏ bức đề cao tiềm lực \n Đề cao mị lực 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_2">
+      <DisplayName>Ngũ Cảm Phản Chiếu</DisplayName>
+      <Desc>Cô đọng trọc thân thể sau thâu thiên hoán nhật, đem ngũ giác phản chiếu, cũng nhờ vào đó tăng lên tiềm lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Nhỏ bức đề cao tiềm lực \n Đề cao thần thức 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_3">
+      <DisplayName>Thần Trí Phản Chiếu</DisplayName>
+      <Desc>Cô đọng trọc thân thể sau thâu thiên hoán nhật, đem thần trí phản chiếu, cũng nhờ vào đó tăng lên tiềm lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Nhỏ bức đề cao tiềm lực \n Đề cao ngộ tính 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_4">
+      <DisplayName>Khí Vận Phản Chiếu</DisplayName>
+      <Desc>Cô đọng trọc thân thể sau thâu thiên hoán nhật, đem khí vận phản chiếu, cũng nhờ vào đó tăng lên tiềm lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Nhỏ bức đề cao tiềm lực \n Đề cao cơ duyên 2 Thành [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_5">
+      <DisplayName>Trọc Chi Khu</DisplayName>
+      <Desc>Bốn trở lại về sau, mượn nhờ thâu thiên chi lực, triệt để cô đọng trọc thân thể.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao linh khí cực đại nhất \n Trên diện rộng đề cao uống khí hiệu suất \n Trên diện rộng đề cao đồ ăn tiêu hao tốc độ \n Trên diện rộng đề cao tiềm lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_6">
+      <DisplayName>Ngưng Huyết Thần Thuẫn</DisplayName>
+      <Desc>Thời kỳ Thượng Cổ người tu hành từ vô tận chiến đấu bên trong tổng kết ra kỹ xảo, có thể thời gian ngắn đem tinh huyết dung nhập hộ thể cương khí bên trong, tăng lên cường độ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Ngưng Huyết thần thuẫn [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_7">
+      <DisplayName>Hoán Nhật</DisplayName>
+      <Desc>Thâu thiên sau đó hoán nhật, giảm xuống thọ nguyên trôi qua tốc độ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Giảm xuống thọ nguyên trôi qua tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong5_LvUpEsoterica_8">
+      <DisplayName>Bí Bảo: Thâu Thiên Thất Tuyệt Châm</DisplayName>
+      <Desc>Ghi chép bí bảo: Thâu thiên thất tuyệt châm phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thâu thiên thất tuyệt châm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_1">
+      <DisplayName>Tân Thể Quyết</DisplayName>
+      <Desc>Đem còn sót lại dược lực hoàn chỉnh luyện hóa, nhục thể như rực rỡ hẳn lên, có thể đề cao linh khí cực đại nhất, cũng đề cao uống khí hiệu suất.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao linh khí cực đại nhất \n Đề cao uống khí hiệu suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_2">
+      <DisplayName>Vô Lậu Chi Thân</DisplayName>
+      <Desc>Thái thượng môn hạ đối người thân túi da nghiên cứu chi tinh túy, tu tập có thể đề cao tự nhiên sức khôi phục, giảm xuống tuổi thọ trôi qua tốc độ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Giảm xuống tuổi thọ trôi qua tốc độ \n Trên diện rộng đề cao tự nhiên sức khôi phục [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_3">
+      <DisplayName>Đạo Tâm</DisplayName>
+      <Desc>Đạo giáo chí cao tâm pháp, tu trì đạo đức chi niệm, đến thanh tịnh chi tâm. Sau khi tu luyện thành có thể bảo vệ tâm cảnh thanh minh.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tâm cảnh cơ sở giá trị [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_4">
+      <DisplayName>Luyện Thân Pháp - Tốc</DisplayName>
+      <Desc>Thái thượng môn hạ bí pháp, lấy thân là đan, lấy nhanh luyện chi pháp tôi chi, lấy kích phát tiềm lực. Bất quá lấy thân là đan luyện hóa mười phần hung hiểm, sẽ tiêu hao sinh mệnh, gia tốc thọ nguyên trôi qua.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tiềm lực \n Đề cao thọ nguyên trôi qua tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_5">
+      <DisplayName>Luyện Thân Pháp - Tinh</DisplayName>
+      <Desc>Thái thượng môn hạ bí pháp, lấy thân là đan, lấy tinh luyện chi pháp tôi chi, lấy kích phát tiềm lực. Bất quá lấy thân là đan luyện hóa mười phần hung hiểm, sẽ tiêu hao sinh mệnh, gia tốc thọ nguyên trôi qua.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tiềm lực \n Đề cao thọ nguyên trôi qua tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_6">
+      <DisplayName>Luyện Thân Pháp - Thần</DisplayName>
+      <Desc>Thái thượng môn hạ bí pháp, lấy thân là đan, lấy thần luyện chi pháp tôi chi, lấy kích phát tiềm lực. Bất quá lấy thân là đan luyện hóa mười phần hung hiểm, sẽ tiêu hao sinh mệnh, gia tốc thọ nguyên trôi qua.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tiềm lực \n Đề cao thọ nguyên trôi qua tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_7">
+      <DisplayName>Bí Bảo: Thần Nông Đỉnh</DisplayName>
+      <Desc>Ghi chép bí bảo: Thần Nông đỉnh phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thần Nông đỉnh [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong6_LvUpEsoterica_8">
+      <DisplayName>Bí Bảo: Ly Địa Diễm Quang Kỳ</DisplayName>
+      <Desc>Thái thượng chấp chưởng thiên địa Ngũ Phương Kỳ chi Ly Địa Diễm Quang Kỳ. Đạo thống truyền nhân lấy đặc thù lục lọi ra phỏng chế chi pháp, ghi chép nơi này.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Ly Địa Diễm Quang Kỳ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_1">
+      <DisplayName>Tâm Trai</DisplayName>
+      <Desc>Tâm trai chi pháp lấy kiềm chế ý niệm, cử động lần này có thể đề cao tâm tình cơ sở giá trị, gia tăng tốc độ tu luyện.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao tâm tình cơ sở giá trị \n Đề cao tốc độ tu luyện [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_2">
+      <DisplayName>Tâm Trai</DisplayName>
+      <Desc>Tâm trai chi pháp lấy kiềm chế ý niệm, cử động lần này có thể đề cao tâm tình cơ sở giá trị, gia tăng tốc độ tu luyện.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Đề cao tâm tình cơ sở giá trị \n Đề cao tốc độ tu luyện [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_3">
+      <DisplayName>Như Ý Huyễn Cảnh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Như ý huyễn cảnh \n Lợi dụng huyễn cảnh mê hoặc một cái không tu vi đồng loại khác phái, tại huyễn cảnh bên trong cướp đoạt tuổi thọ, gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu mị lực càng cao, hiệu quả càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_4">
+      <DisplayName>Trường Sinh Quyết</DisplayName>
+      <Desc>Truyền lại từ thượng cổ Tiên gia kỳ thư, có thể khai phá thân thể kỳ huyệt chi tiềm lực, cực lớn kéo dài tuổi thọ, đề cao tiềm lực.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao tiềm lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_5">
+      <DisplayName>Thái Thượng Vong Tình</DisplayName>
+      <Desc>Xem vạn tình, sau đó vong tình. Lấy vong tình chi tâm duyệt nhân gian, vạn sự có đủ.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Toàn diện đề cao các hạng năng lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_6">
+      <DisplayName>Trảm Niệm Kiếm</DisplayName>
+      <Desc>Thái thượng vong tình đạo tối cao tâm pháp, Tuệ Kiếm trảm đạo, nhìn thấy chân ngã. Dùng phương pháp này cô đọng không có gì không thể trảm vô thượng kiếm ý, có thể từ trong tâm linh chém giết nhỏ yếu nhất địch nhân.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được bí thuật: Trảm niệm kiếm [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong7_LvUpEsoterica_7">
+      <DisplayName>Bí Bảo: Thanh Ninh Phi Vũ</DisplayName>
+      <Desc>Ghi chép bí bảo: Thanh tĩnh phi vũ phương pháp luyện chế.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Bí bảo: \n Thanh tĩnh phi vũ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_1">
+      <DisplayName>Thần Kiếm Phù</DisplayName>
+      <Desc>Có thể toàn diện tăng lên ngự kiếm năng lực phù chú, nhất định phải aether nguyên năm phù mây lục tu ra chân khí mới có thể vẽ ra.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Thần kiếm phù \n Linh kiếm phù \n Thánh kiếm phù</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_2">
+      <DisplayName>Thiên Giáp Phù</DisplayName>
+      <Desc>Có thể toàn diện tăng lên hộ ngự năng lực phù chú, nhất định phải aether nguyên năm phù mây lục tu ra chân khí mới có thể vẽ ra.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Thiên Huyền phù \n Kim giáp phù \n Mộc giáp phù \n Nước giáp phù \n Lửa giáp phù \n Thổ giáp phù</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_3">
+      <DisplayName>Thần Chú Phù</DisplayName>
+      <Desc>Có thể toàn diện tăng lên thuật pháp năng lực phù chú, nhất định phải aether nguyên năm phù mây lục tu ra chân khí mới có thể vẽ ra.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Thần chú phù \n Linh chú phù \n Thánh chú phù</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_4">
+      <DisplayName>Già Thiên Phù</DisplayName>
+      <Desc>Này phù có quỷ thần chi diệu, có thể trình độ nhất định che tránh thiên đạo.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Che trời phù \n Thật lặn phù</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_5">
+      <DisplayName>Đông Mộc Phân Thần Thư</DisplayName>
+      <Desc>Phương đông Mộc Thần cung truyền lại phân thần bí pháp, tu đến cực hạn có thể trảm mười đạo phân thần, huyền diệu vô song.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng hai đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_6">
+      <DisplayName>Đông Mộc Phân Thần Thư</DisplayName>
+      <Desc>Phương đông Mộc Thần cung truyền lại phân thần bí pháp, tu đến cực hạn có thể trảm mười đạo phân thần, huyền diệu vô song.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng ba đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Gong12_LvUpEsoterica_7">
+      <DisplayName>Đông Mộc Phân Thần Thư</DisplayName>
+      <Desc>Phương đông Mộc Thần cung truyền lại phân thần bí pháp, tu đến cực hạn có thể trảm mười đạo phân thần, huyền diệu vô song.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng bốn đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

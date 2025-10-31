@@ -1,0 +1,67 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="TrousersBase" sParam="Item">
+      <Item.FabaoSuffix>Y,Giáp,Ngự,Sam</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SummerTrousers" sParam="Item">
+      <ThingName>Bạc Hạ Thường</ThingName>
+      <Desc>Tương đối thông khí quần áo, cũng có thể rất nhỏ chống lạnh.</Desc>
+    </Text>
+    <Text Name="Item_SilkTrousers" sParam="Item">
+      <ThingName>Thanh Lương Hạ Thường</ThingName>
+      <Desc>Nhẹ nhàng khoan khoái rộng rãi quần áo, mặc vào sẽ cảm thấy rất mát mẻ.</Desc>
+    </Text>
+    <Text Name="Item_PracticeTrousers" sParam="Item">
+      <ThingName>Tu Hành Hạ Thường</ThingName>
+      <Desc>Môn phái chế thức quần áo, tương đối giữ ấm, nhưng là không quá thông khí.</Desc>
+    </Text>
+    <Text Name="Item_FormalTrousers" sParam="Item">
+      <ThingName>Hưu Nhàn Hạ Thường</ThingName>
+      <Desc>Rất thường ngày quần áo, tương đối giữ ấm, nhưng là không quá thông khí.</Desc>
+    </Text>
+    <Text Name="Item_WinterTrousers" sParam="Item">
+      <ThingName>Hậu Chế Hạ Thường</ThingName>
+      <Desc>Chế tác dày đặc, mười phần giữ ấm.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers1" sParam="Item">
+      <ThingName>Long Lân Hạ Thường</ThingName>
+      <Desc>Lấy vảy rồng bện pháp y, xuyên có thể đề cao hộ thể kỹ năng đẳng cấp, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers2" sParam="Item">
+      <ThingName>Âm Hoàn Hạ Thường</ThingName>
+      <Desc>Ngưng tụ thuần âm chi lực pháp y, xuyên có thể đề cao thuật pháp kỹ năng đẳng cấp, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers3" sParam="Item">
+      <ThingName>Tẫn Diệt Hạ Thường</ThingName>
+      <Desc>Ngưng tụ Thuần Dương chi lực pháp y, xuyên có thể đề cao ngự khí kỹ năng đẳng cấp, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers4" sParam="Item">
+      <ThingName>Tế Thiên Hạ Thường</ThingName>
+      <Desc>Có thể che đậy thiên cơ pháp y, xuyên có thể giảm xuống đạo hạnh, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers5" sParam="Item">
+      <ThingName>Dương Hoa Hạ Thường</ThingName>
+      <Desc>Có kèm theo tích ma lực pháp y, xuyên có thể khu trừ tâm ma, đề cao tâm cảnh, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers6" sParam="Item">
+      <ThingName>Nhật Viêm Hạ Thường</ThingName>
+      <Desc>Ngưng tụ Thuần Dương chi lực pháp y, xuyên có thể đề cao ngự khí kỹ năng đẳng cấp, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers7" sParam="Item">
+      <ThingName>Hỏa Hoán Hạ Thường</ThingName>
+      <Desc>Lấy dị thú ánh lửa chuột chi da may pháp y, xuyên có thể đề cao hộ thể kỹ năng đẳng cấp, cũng hữu hiệu giảm xuống Hỏa thuộc tính tổn thương, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers8" sParam="Item">
+      <ThingName>Huyền Hải Lưu Tiên Quần</ThingName>
+      <Desc>Có thể che đậy thiên cơ pháp y, xuyên có thể giảm xuống đạo hạnh, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers9" sParam="Item">
+      <ThingName>U Huyền Hạ Thường</ThingName>
+      <Desc>Ngưng tụ thuần âm chi lực pháp y, xuyên có thể đề cao thuật pháp kỹ năng đẳng cấp, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers10" sParam="Item">
+      <ThingName>Thanh Hạc Hạ Thường</ThingName>
+      <Desc>Có kèm theo tích ma lực pháp y, xuyên có thể khu trừ tâm ma, đề cao tâm cảnh, cũng có thể dùng người cưỡi gió mà đi, mười phần huyền diệu.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,79 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobPracticeFeeling">
+      <DisplayName>Cảm Ngộ</DisplayName>
+    </Text>
+    <Text Name="JobPractice">
+      <DisplayName>Tu Luyện</DisplayName>
+    </Text>
+    <Text Name="JobBrokenNeck">
+      <DisplayName>Đột Phá</DisplayName>
+    </Text>
+    <Text Name="JobPracticeSkill">
+      <DisplayName>Luyện Tập</DisplayName>
+    </Text>
+    <Text Name="JobReceiveApprentice">
+      <DisplayName>Thu Đồ</DisplayName>
+    </Text>
+    <Text Name="JobBuildBody">
+      <DisplayName>Chú Thể</DisplayName>
+    </Text>
+    <Text Name="JobRobBody">
+      <DisplayName>Đoạt Xá</DisplayName>
+    </Text>
+    <Text Name="JobAbsorbLing">
+      <DisplayName>Hấp Linh</DisplayName>
+    </Text>
+    <Text Name="JobRefiningFabao">
+      <DisplayName>Luyện Chế Pháp Bảo</DisplayName>
+    </Text>
+    <Text Name="JobPaintCharm">
+      <DisplayName>Hội Chế Phù Chú</DisplayName>
+    </Text>
+    <Text Name="JobTeachHim">
+      <DisplayName>Truyện Thụ Bí Tịch</DisplayName>
+    </Text>
+    <Text Name="JobLeave2Explore">
+      <DisplayName>Lịch Luyện</DisplayName>
+    </Text>
+    <Text Name="JobMasterHelp">
+      <DisplayName>Hộ Pháp</DisplayName>
+    </Text>
+    <Text Name="JobFeelEsoterica">
+      <DisplayName>Tham Ngộ Bí Tịch</DisplayName>
+    </Text>
+    <Text Name="JobAbsorbGong">
+      <DisplayName>Hoạch Thủ Tu Vi</DisplayName>
+    </Text>
+    <Text Name="JobMelting">
+      <DisplayName>Dung Luyện</DisplayName>
+    </Text>
+    <Text Name="JobEatPracticeFood">
+      <DisplayName>Phục Dụng</DisplayName>
+    </Text>
+    <Text Name="JobJiangdao">
+      <DisplayName>Giảng Đạo</DisplayName>
+    </Text>
+    <Text Name="JobMagicNormal">
+      <DisplayName>Thần Thông Thông Dụng</DisplayName>
+    </Text>
+    <Text Name="JobGodPractice">
+      <DisplayName>Bình Hành</DisplayName>
+    </Text>
+    <Text Name="JobCangJingGe">
+      <DisplayName>Tàng Kinh Các</DisplayName>
+    </Text>
+    <Text Name="JobGodPractice_Renunciation">
+      <DisplayName>Khắc Kỷ</DisplayName>
+    </Text>
+    <Text Name="JobBodyPractice">
+      <DisplayName>Thối Thể</DisplayName>
+    </Text>
+    <Text Name="JobToHumanThunder">
+      <DisplayName>Hóa Hình Thiên Kiếp</DisplayName>
+    </Text>
+    <Text Name="JobBodyTuna">
+      <DisplayName>Thổ Nạp Chi Pháp</DisplayName>
+    </Text>
+  </List>
+</Texts>

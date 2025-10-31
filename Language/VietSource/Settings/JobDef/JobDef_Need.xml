@@ -1,0 +1,43 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobAnimalEatFood">
+      <DisplayName>Cật Đông Tây</DisplayName>
+    </Text>
+    <Text Name="JobBAnimalFree">
+      <DisplayName>Di Động</DisplayName>
+    </Text>
+    <Text Name="JobBAnimalGiveBirth">
+      <DisplayName>Sinh Dục</DisplayName>
+    </Text>
+    <Text Name="JobBirthIt">
+      <DisplayName>Phu Đản</DisplayName>
+    </Text>
+    <Text Name="JobEatFood">
+      <DisplayName>Cật Đông Tây</DisplayName>
+    </Text>
+    <Text Name="JobDrinkWater">
+      <DisplayName>Hát Thủy</DisplayName>
+    </Text>
+    <Text Name="JobTakeRest">
+      <DisplayName>Thụy Giác</DisplayName>
+    </Text>
+    <Text Name="JobLookAtSky">
+      <DisplayName>Khán Thiên</DisplayName>
+    </Text>
+    <Text Name="JobFree">
+      <DisplayName>Nhàn Cuống</DisplayName>
+    </Text>
+    <Text Name="JobRunAway">
+      <DisplayName>Đào Bào</DisplayName>
+    </Text>
+    <Text Name="JobPlayWithBuilding">
+      <DisplayName>Ngu Nhạc</DisplayName>
+    </Text>
+    <Text Name="JobBasePractice">
+      <DisplayName>Trúc Cơ</DisplayName>
+    </Text>
+    <Text Name="JobIdle">
+      <DisplayName>Phát Ngốc</DisplayName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,8 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Plant_Bamboo" sParam="Plant">
+      <ThingName>Trúc Tử</ThingName>
+      <Desc>Một loại phổ biến thực vật, sinh trưởng tương đối nhanh, có thể dùng để chế tác đặc biệt kiến trúc cùng vật phẩm, thành thục sau gốc rễ sẽ mọc ra có thể ăn dùng măng.</Desc>
+    </Text>
+  </List>
+</Texts>

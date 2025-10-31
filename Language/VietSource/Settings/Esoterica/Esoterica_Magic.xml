@@ -1,0 +1,237 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Magic_FenShenZhiShu">
+      <DisplayName>Phân Thần Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phân thần chi thuật \n  Vận chuyển bản mệnh Nguyên Thần, cưỡng ép đem phân liệt, lấy thu hoạch được ngoài định mức một đầu phân thần. Ở trong quá trình này sẽ tổn thất lớn nhất linh khí hạn mức cao nhất, cũng nhanh chóng già yếu. Vận dụng phân thần chi thuật số lần càng nhiều, trả ra đại giới cũng càng lớn.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_FengshuiItemOpen">
+      <DisplayName>Phong Thủy Giám Định</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phong thuỷ giám định \n  Tiêu hao linh thạch, kích phát phong thuỷ trấn vật, lấy phân biệt đặc tính.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_GanLingShu">
+      <DisplayName>Cam Lâm Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Cam Lâm thuật \n  Tại một phiến khu vực bên trong triệu hoán một mảnh Cam Lâm, có thể dập tắt hỏa diễm, cũng hơi đề cao thực vật sinh trưởng tốc độ.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_KongZhi1">
+      <DisplayName>Linh Tê Chú</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Linh tê chú \n  Lấy thần niệm giao cảm đối phương thần niệm, nếm thử thuyết phục đối phương gia nhập bên ta trận doanh. Tự thân đạo hạnh càng cao, song phương cảnh giới cùng cảm giác chênh lệch càng lớn, càng dễ dàng thành công, nếu như song phương chênh lệch quá lớn, thì có khả năng bị đảo ngược khống chế. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Đối cùng một cái mục tiêu chỉ có thể sử dụng một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_KongZhi2">
+      <DisplayName>Tâm Ấn Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tâm ấn quyết \n  Lấy tâm tương ấn, sinh ra cộng minh, lấy thuyết phục đối phương gia nhập bên ta trận doanh. Tự thân đạo hạnh càng cao, song phương chênh lệch cảnh giới càng lớn, càng dễ dàng thành công, nếu như song phương chênh lệch quá lớn, thì có khả năng bị đảo ngược khống chế. Nếu như song phương có tương tự xuất sinh triều đại đặc tính hoặc quan hệ thân thích, thì đề cao mạnh xác suất thành công. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mười phần hung hiểm, một khi thất bại, mục tiêu tử vong, tự thân cũng sẽ thụ tổn thương.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_KongZhi3">
+      <DisplayName>Thiên Ma Vũ</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thiên Ma Vũ \n  Thi triển Thiên Ma Vũ, đem mục tiêu chuyển hóa đến bên ta trận doanh, nếu như song phương chênh lệch quá lớn, thì có khả năng bị đảo ngược khống chế. Theo thời gian trôi qua, mục tiêu thanh tỉnh khả năng dần dần đề cao. Song phương cảnh giới cùng mị lực chênh lệch càng lớn, thanh tỉnh tỉ lệ càng thấp. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mỗi lần thi triển đều sẽ tổn thương mục tiêu thần chí.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_KongZhi4">
+      <DisplayName>Ngũ Ấn Khắc Thần</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Năm ấn khắc thần \n  Lấy bá đạo pháp thuật cưỡng ép tẩy não, đem mục tiêu chuyển hóa đến bên ta trận doanh một đoạn thời gian, nếu như song phương chênh lệch quá lớn, thì có khả năng bị đảo ngược khống chế. Song phương cảnh giới cùng ngộ tính chênh lệch càng lớn, tiếp tục thời gian càng dài. Nếu như mục tiêu có tu vi, thì mục tiêu nhất định phải ở vào trạng thái hôn mê. Phương pháp này mỗi lần thi triển đều sẽ cực lớn kéo dài tiếp tục thời gian, nhưng là sẽ đối mục tiêu thần thức sinh ra không thể nghịch chuyển tổn hại.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_BuildMine">
+      <DisplayName>Nguyên Khôn Diệu Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tạo núi thuật \n  Tiêu hao đại lượng linh lực, đem chôn chỗ sâu khoáng sản rút ra mặt đất.\n Tập được thần thông: Mở hồ thuật \n  Thi triển thần thông, đem một phiến khu vực cải tạo vì nước cạn.\n Tập được thần thông: Tạo lục thuật \n  Thi triển thần thông, đem một phiến khu vực cải tạo vì thổ địa.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_BuildMine_KaiHu">
+      <DisplayName>Khai Hồ Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Mở hồ thuật \n  Thi triển thần thông, đem một phiến khu vực cải tạo vì nước cạn.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_BuildMine_ZaoLu">
+      <DisplayName>Tạo Lục Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tạo lục thuật \n  Thi triển thần thông, đem một phiến khu vực cải tạo vì thổ địa.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_RebornSelf">
+      <DisplayName>Huyền Tẫn Trọng Sinh Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Huyền Tẫn trùng sinh đan \n Tập được thần thông: Huyền Tẫn trùng sinh pháp \n Thái Nhất Môn độc môn bí pháp, lấy Huyền Tẫn Châu làm dẫn, tự hủy tu vi, đốt hết Kim Đan, nghịch chuyển tạo hóa, trở lại phàm thai.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_JieHuiDaoPowerUp">
+      <DisplayName>Đạo Thối Chi Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Đạo tôi chi pháp \n Đối một cái vật phẩm sử dụng, tiêu hao kiếp tro một cái, có tỉ lệ đề cao vật phẩm giai cấp 1 Giai.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_SoulCrystalYouPowerUp">
+      <DisplayName>U Thối Chi Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: U tôi chi pháp \n Đối một cái vật phẩm sử dụng, tiêu hao u phách một cái, có tỉ lệ đề cao vật phẩm giai cấp 1 Giai.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_SoulCrystalLingPowerUp">
+      <DisplayName>Linh Thối Chi Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Linh tôi chi pháp \n Đối một cái vật phẩm sử dụng, tiêu hao linh phách một cái, có tỉ lệ đề cao vật phẩm linh khí dung nạp suất ( Nếu như là pháp bảo thì sẽ đề cao linh khí dung lượng ).[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_MakeSoulCrystal">
+      <DisplayName>Ngưng Phách Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Ngưng phách quyết \n Đối không tu vi nhân vật, di lưu bên trong nhân vật hoặc tinh quái sử dụng, thu lấy phách. Đối cùng một đơn vị chỉ có thể sử dụng một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_MakePuppet">
+      <DisplayName>Ngự Linh Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Ngự linh thuật \n Đối thân thể phóng thích, đem tỉnh lại. Bị tỉnh lại thân thể có thể gánh chịu đơn giản một chút khổ lực lao động, tố chất cùng thân thể khi còn sống cảnh giới có quan hệ.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_BuidPuppet">
+      <DisplayName>Phú Linh Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phú linh thuật \n Đối khôi lỗi phóng thích, giao phó linh tính. Phú linh khôi lỗi có thể gánh chịu đơn giản một chút khổ lực lao động, tố chất cùng khôi lỗi chế tác phẩm giai có quan hệ.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="SeachSoul">
+      <DisplayName>Sưu Hồn Đại Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Sưu Hồn Đại Pháp \n Đối di lưu bên trong nhân vật sử dụng, có nhất định xác suất đạt được công pháp của hắn bí tịch hoặc là những tri thức khác. Tại hung thần chi địa thi triển sẽ đề cao thu hoạch tin tức xác suất.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_ClosedDoor_1">
+      <DisplayName>Nhập Định Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Nhập định \n Tiến vào định cảnh bên trong tu luyện, sẽ nhanh chóng tiêu hao tuổi thọ cùng tinh nguyên. Có thể nhanh chóng thu hoạch được tu vi, cũng tăng lên linh khí cực đại nhất.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbLing_Aoe_1">
+      <DisplayName>Linh Tức Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Linh hơi thở quyết \n Tiến về địa điểm chỉ định hấp thu hoàn cảnh bên trong linh khí.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbLing_Live_1">
+      <DisplayName>Minh Linh Chân Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Minh Linh chân pháp \n Đối không tu vi vật sống phóng thích, tiêu hao mục tiêu tuổi thọ, gia tăng linh khí của mình.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbLing_Body_1">
+      <DisplayName>Thiên Yêu Hóa Huyết Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thiên yêu hóa huyết thuật \n Luyện hóa một bộ thân thể, chuyển thành tự thân linh khí, thân thể khi còn sống cảnh giới càng cao, thu hoạch được linh khí càng nhiều.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbLing_Thing_1">
+      <DisplayName>Thác Thể Đồng Sơn Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Nắm thể cùng núi quyết \n Đối tràng cảnh bên trong kiến trúc, thực vật, khoáng vật phóng thích, có thể hấp thụ linh khí trong đó. Mục tiêu linh khí càng nhiều, tự thân linh khí hạn mức cao nhất càng nhiều, hấp thu tốc độ càng nhanh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbLing_Item_1">
+      <DisplayName>Hấp Tinh Chưởng</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Hấp tinh chưởng \n Có thể hấp thu vật phẩm bên trong ẩn chứa linh khí.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Healing_Damage_1">
+      <DisplayName>Hóa Thương Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Hóa tổn thương thuật \n Vận công thay một mục tiêu trị liệu nhận nội môn tổn thương.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_BuildBody_1">
+      <DisplayName>Tái Tạo Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tái tạo thuật \n Đối một mục tiêu tiến hành gãy chi tái sinh, đúc lại hắn mất đi tất cả bộ vị.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_RobBodyLow_1">
+      <DisplayName>Âm Thần Đoạt Xá</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Âm thần đoạt xá \n Cấp thấp đoạt xá phương thức, cướp đoạt một cái không tu vi vật sống thân thể. Nhưng sẽ tổn thất rất nhiều khổ tu, cũng bởi vậy hồn phách không hợp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_RobBodyHigh_1">
+      <DisplayName>Dương Thần Đoạt Xá</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Dương thần đoạt xá \n Cao cấp đoạt xá phương thức, hoàn toàn cướp đoạt một cái không tu vi vật sống thân thể, nhưng sẽ tổn thất rất nhiều khổ tu.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_1_1">
+      <DisplayName>Đỉnh Lô Hấp Chân Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Đỉnh lô hút thật thuật \n Hấp thụ một cái không tu vi vật sống tuổi thọ, cũng gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu thể chất càng cao, hiệu quả càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_2_1">
+      <DisplayName>Phong Nguyệt Huyễn Cảnh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phong nguyệt huyễn cảnh \n Lợi dụng huyễn cảnh mê hoặc một cái không tu vi đồng loại khác phái, tại huyễn cảnh bên trong cướp đoạt tuổi thọ, gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu mị lực càng cao, hiệu quả càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_3_1">
+      <DisplayName>Nhiếp Thần Ngự Quỷ Đại Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Nhiếp thần ngự quỷ đại pháp \n Cướp đoạt một cái không tu vi sinh vật hồn phách, đem luyện hóa đến gia tăng tự thân tu vi, cũng đồng thời thu hoạch lĩnh hội. Mục tiêu ngộ tính càng cao, hiệu quả càng mạnh..[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_4_1">
+      <DisplayName>Thiên Ma Hóa Thân Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Ma hóa \n Đem tự thân ý thức câu thông Ma Giới, thu hoạch được vượt qua thường nhân tu hành tốc độ. Nhưng cùng lúc đó, hồn phách cả ngày bị ma hỏa đốt cháy, vĩnh viễn không thà hơi thở, chỉ có thể thông qua tra tấn vật sống tới lấy lòng ma niệm, dùng cái này đạt được cơ hội thở dốc.\n Tập được thần thông: Luyện hồn \n Đối một cái không tu vi đồng loại thi triển luyện hồn cực hình, khiến cho cảm thụ to lớn thống khổ. Cũng từ đó thu hoạch được niềm vui thú.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_5_1">
+      <DisplayName>Tha Hóa Tự Tại Đại Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Hắn hóa tự tại đại pháp \n Đối một cái không tu vi đồng loại thi pháp, đương chỗ mục tiêu tại cực đoan cảm xúc lúc (160 Trở lên hoặc 40 Trở xuống ), liền có thể từ đó thu hoạch được lĩnh hội cùng tu vi. Thần thông một khi phóng thích liền sẽ tiếp tục tác dụng, mục tiêu cảm xúc càng cực đoan, thần thông hiệu quả liền càng mạnh.\n Mỗi đối một mục tiêu thi triển, tự thân tâm tình cùng tâm cảnh cơ sở giá trị liền sẽ giảm xuống một chút, mục tiêu thì lại bởi vậy trở nên lại càng dễ kích động dễ giận. Đối đã phóng thích mục tiêu lần nữa phóng thích, có thể thu hồi thần thông.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_6_1">
+      <DisplayName>Hồn Thể Ký Sinh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Hồn thể ký sinh \n Đối một cái không tu vi đồng loại thi pháp, đem tự thân một sợi Nguyên Thần ký sinh tại trên đó, mỗi ngày 0 Điểm tướng ký sinh đối tượng trúc cơ giá trị toàn bộ chuyển hóa thành tự thân chờ giá trị tu vi cùng lĩnh hội.\n Mỗi ký sinh một đơn vị, tự thân lại bởi vì phân hồn mà tổn hại thần trí, mục tiêu thì sẽ bởi vì bị ký sinh mà suy yếu. Đối đã phóng thích mục tiêu lần nữa phóng thích, có thể thu hồi thần thông.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_7_1">
+      <DisplayName>Hiến Tế</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Hiến tế \n Đem một không tu vi đồng loại hiến tế cho ma hồn, ma hồn sẽ ngẫu nhiên cướp đoạt tế phẩm một số cái khí quan, cũng phản hồi cho ngươi đại lượng tu vi cùng lĩnh hội. Mục tiêu năm chiều thuộc tính càng mạnh, hiến tế hiệu quả liền càng mạnh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_8_1">
+      <DisplayName>Thanh Tâm Chú</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thanh tâm chú \n Thi triển pháp thuật, cho một không tu vi đồng loại gia tăng một cái hảo tâm tình.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PlantGrowUp_1">
+      <DisplayName>Ngự Mộc Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Ngự mộc quyết \n Đem tự thân nguyên khí ngưng tụ, quán chú đến mục tiêu thực vật bên trong, đem sinh trưởng tốc độ trên diện rộng đề cao, tiếp tục 1 Trời. Mục tiêu thực vật phẩm giai càng cao, hiệu quả càng chênh lệch. Phương pháp này cực tổn thương nguyên khí, dùng cẩn thận.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_9_1">
+      <DisplayName>Thiên Tâm Chính Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thiên Tâm chính pháp \n Tiêu hao tuổi thọ, thời gian ngắn đề cao năng lực bản thân lại khôi phục linh khí giá trị.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_9_2">
+      <DisplayName>Thiên Ma Giải Thể Đại Pháp</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thiên Ma Giải Thể đại pháp \n Tiêu hao tuổi thọ, thời gian ngắn đề cao năng lực bản thân lại khôi phục linh khí giá trị.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_AbsorbGong_10_1">
+      <DisplayName>Tuệ Kiếm Trảm Niệm</DisplayName>
+      <Desc>Lấy vong tình chi tâm lượt trảm tạp niệm, tu tập phương pháp này có thể tập được thần thông Tuệ Kiếm trảm niệm, lại có thể tạp niệm làm dẫn, phân hoá một đầu Nguyên Thần phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tuệ Kiếm trảm niệm \n Đối một không tu vi sinh vật thi triển pháp thuật, gỡ ra mục tiêu toàn bộ ngắn hạn cảm xúc.\n\n Gia tăng một đầu Nguyên Thần phân thần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_LingStoneMake_1">
+      <DisplayName>Luyện Chế Linh Thạch Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Luyện chế linh thạch \n Đem linh khí ngưng kết thành linh thạch.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_LingCrystalMake_1">
+      <DisplayName>Luyện Chế Linh Tinh Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Luyện chế Linh Tinh \n Đem linh khí ngưng kết thành Linh Tinh.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Prophesy_1">
+      <DisplayName>Chu Thiên Thần Toán</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Chu thiên thần toán \n Nếm thử dự đoán môn phái sở tại địa mấy ngày sắp tới chuyện có thể xảy ra.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Prophesy_MapStory_1">
+      <DisplayName>Đại Diễn Thần Toán</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Đại Diễn thần toán \n Nếm thử dự đoán cái nào đó địa điểm tương lai chuyện có thể xảy ra.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_LiuRenShensuan">
+      <DisplayName>Lục Nhâm Thần Toán</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Lục nhâm thần toán \n Lựa chọn một vai, nếm thử thu hoạch hành tung. Đạo hạnh càng cao, hiểu rõ tin tức càng nhiều, thu hoạch hành tung xác suất thành công càng cao.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForRain_1">
+      <DisplayName>Cầu Vũ Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Cầu mưa thuật \n Lợi dụng thần thông cầu được một trận mưa, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForSun_1">
+      <DisplayName>Khu Vân Quyết</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Khu vân quyết \n Lợi dụng thần thông làm trời tạnh, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForRainstorm">
+      <DisplayName>Bạo Vũ Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Bạo vũ thuật \n Tại mùa đông mùa hạ, lợi dụng thần thông triệu hoán một trận mưa to, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForFohn">
+      <DisplayName>Phần Phong Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Gió phơn thuật \n Tại mùa hạ mùa thu, lợi dụng thần thông triệu hoán một trận gió phơn, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForDustStorm">
+      <DisplayName>Trần Bạo Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Bão cát thuật \n Tại mùa đông mùa xuân, lợi dụng thần thông triệu hoán một trận bão cát, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForMiasma">
+      <DisplayName>Độc Chướng Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Độc chướng thuật \n Tại mùa xuân mùa hạ, lợi dụng thần thông triệu hoán một mảnh chướng khí, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForLightningStorm">
+      <DisplayName>Lôi Bạo Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Lôi bạo thuật \n Tại mùa hạ mùa thu, lợi dụng thần thông triệu hoán một trận lôi bạo, nhưng là cử động lần này có làm số trời, sẽ hao tổn thọ nguyên.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_PrayForWeather">
+      <DisplayName>Kỳ Thiên Kinh</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Khu vân quyết \n Tập được thần thông: Bạo vũ thuật \n Tập được thần thông: Gió phơn thuật \n Tập được thần thông: Bão cát thuật \n Tập được thần thông: Độc chướng thuật \n Tập được thần thông: Lôi bạo thuật [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Healing_Physique_1">
+      <DisplayName>Phạt Mao Tẩy Tủy Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phạt mao tẩy tủy \n Đối một không tu vi sinh vật phạt mao tẩy tủy, khiến cho hắn căn cốt đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành căn cốt. Mục tiêu cả đời chỉ có thể bị thi triển một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Healing_Intelligence_1">
+      <DisplayName>Thể Hồ Quán Đỉnh Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Thể hồ quán đỉnh \n Đối một không tu vi sinh vật thể hồ quán đỉnh, khiến cho hắn ngộ tính đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành ngộ tính. Mục tiêu cả đời chỉ có thể bị thi triển một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Healing_Charisma_1">
+      <DisplayName>Tái Tạo Hình Thần Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Tái tạo hình thần \n Đối một không tu vi sinh vật tái tạo hình thần, khiến cho hắn mị lực đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành mị lực. Mục tiêu cả đời chỉ có thể bị thi triển một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_Healing_Perception_1">
+      <DisplayName>Khai Thiên Nhãn Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Mở thiên nhãn \n Đối một không tu vi sinh vật mở thiên nhãn, khiến cho hắn thần thức đạt được gia tăng, ban đầu giá trị càng thấp hiệu quả lại càng tốt, ít nhất sẽ đề cao 2 Thành thần biết. Mục tiêu cả đời chỉ có thể bị thi triển một lần.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Magic_FenShenZhiShu_1">
+      <DisplayName>Phân Thần Chi Thuật</DisplayName>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Phân thần chi thuật \n Có thể thu hoạch được phân thần.[/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

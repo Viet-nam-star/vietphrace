@@ -1,0 +1,76 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="LingShouShitPlace" sParam="Building">
+      <ThingName>Linh Sủng Bài Tiết Điểm</ThingName>
+      <Desc>Chỉ định một cái địa điểm, cung cấp linh sủng bài tiết dùng.</Desc>
+    </Text>
+    <Text Name="LSEnemyCarryPlace" sParam="Building">
+      <ThingName>Địch Nhân Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê địch nhân vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSWaiCarryPlace" sParam="Building">
+      <ThingName>Ngoại Môn Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê ngoại môn vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSNeiCarryPlace" sParam="Building">
+      <ThingName>Nội Môn Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê nội môn vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSVistorCarryPlace" sParam="Building">
+      <ThingName>Phóng Khách Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê khách tới thăm vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSIncomingCarryPlace" sParam="Building">
+      <ThingName>Lai Giả Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê khách tới vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSEnemyBodyCarryPlace" sParam="Building">
+      <ThingName>Địch Nhân Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem thi thể của địch nhân vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSWaiBodyCarryPlace" sParam="Building">
+      <ThingName>Ngoại Môn Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem ngoại môn thi thể vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSNeiBodyCarryPlace" sParam="Building">
+      <ThingName>Nội Môn Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem nội môn thi thể vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSVistorBodyCarryPlace" sParam="Building">
+      <ThingName>Phóng Khách Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem khách tới thăm thi thể vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSIncomingBodyCarryPlace" sParam="Building">
+      <ThingName>Lai Khách Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem khách tới thi thể vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSMortalBodyCarryPlace" sParam="Building">
+      <ThingName>Mạch Sinh Phàm Nhân Thi Thể Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem phàm nhân thi thể vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LSMortalCarryPlace" sParam="Building">
+      <ThingName>Mạch Sinh Phàm Nhân Bàn Vận Điểm</ThingName>
+      <Desc>Linh sủng thông qua vận chuyển hành vi có thể đem hôn mê phàm nhân vận chuyển đến tận đây. Sẽ không đem đống người chồng, đồng thời sẽ ưu tiên chọn lựa khoảng cách linh sủng gần nhất điểm.</Desc>
+    </Text>
+    <Text Name="LsDogHouse" sParam="Building">
+      <ThingName>Linh Sủng Đích Sào</ThingName>
+      <Desc>Linh sủng tổ, linh sủng sẽ ở đây đi ngủ.</Desc>
+    </Text>
+    <Text Name="LsDog_Carve" sParam="Building">
+      <ThingName>Thần Khuyển Điêu Tượng</ThingName>
+      <Desc>Thần khuyển pho tượng. Có thể dùng để phục sinh hoặc triệu hoán thần khuyển.</Desc>
+    </Text>
+    <Text Name="LsFox_Carve" sParam="Building">
+      <ThingName>Linh Hồ Điêu Tượng</ThingName>
+      <Desc>Linh Hồ pho tượng. Có thể dùng để phục sinh hoặc triệu hoán Linh Hồ.</Desc>
+    </Text>
+    <Text Name="LsDragon_Carve" sParam="Building">
+      <ThingName>Phù Long Điêu Tượng</ThingName>
+      <Desc>Phù khắc hình rồng giống. Có thể dùng để phục sinh hoặc triệu hoán phù rồng.</Desc>
+    </Text>
+    <Text Name="LsPhoenix_Carve" sParam="Building">
+      <ThingName>Huyền Phượng Điêu Tượng</ThingName>
+      <Desc>Huyền Phượng pho tượng, có thể dùng để phục sinh hoặc triệu hoán Huyền Phượng.</Desc>
+    </Text>
+  </List>
+</Texts>

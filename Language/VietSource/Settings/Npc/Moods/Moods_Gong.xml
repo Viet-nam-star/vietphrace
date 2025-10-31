@@ -1,0 +1,154 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BottleNeck1">
+      <DisplayName>Đột Phá Bình Cảnh</DisplayName>
+      <Desc>Rốt cục đột phá, tu vi tiến thêm một bước.</Desc>
+      <StoryDesc>Đang chìm ngâm ở đột phá bình cảnh trong vui sướng</StoryDesc>
+    </Text>
+    <Text Name="BottleNeck2">
+      <DisplayName>Phá Quan Thất Bại</DisplayName>
+      <Desc>Ngô...... Tu đạo gian nan......</Desc>
+      <StoryDesc>Chính là bởi vì đột phá thất bại mà âm thầm nghĩ lại</StoryDesc>
+    </Text>
+    <Text Name="BottleNeck3">
+      <DisplayName>Tiên Lộ Mê Mang......</DisplayName>
+      <Desc>Dừng lại tại cảnh giới này rất lâu...... Phá quan vô vọng</Desc>
+      <StoryDesc>Chính là bởi vì kẹt tại bình cảnh bên trong hồi lâu mà mặt mũi tràn đầy nôn nóng</StoryDesc>
+    </Text>
+    <Text Name="BottleNeck4">
+      <DisplayName>Chung Vu Đột Phá</DisplayName>
+      <Desc>Thời gian không phụ người hữu tâm, rốt cục đột phá bình cảnh này!</Desc>
+      <StoryDesc>Chính là bởi vì rốt cục đột phá ngưng lại hồi lâu bình cảnh mà cuồng hỉ</StoryDesc>
+    </Text>
+    <Text Name="BottleNeck5">
+      <DisplayName>Tiên Lộ Động Dao</DisplayName>
+      <Desc>Dừng lại tại cảnh giới này rất lâu...... Phá quan vô vọng</Desc>
+      <StoryDesc>Chính là bởi vì kẹt tại bình cảnh bên trong hồi lâu mà mặt mũi tràn đầy nôn nóng</StoryDesc>
+    </Text>
+    <Text Name="ThunderDisaster1">
+      <DisplayName>Lôi Kiếp Lâm Đầu</DisplayName>
+      <Desc>Cảm nhận được thiên kiếp khí tức.</Desc>
+      <StoryDesc>Nguyên nhân chính là đứng trước thiên kiếp mà có vẻ hơi lo lắng bất an</StoryDesc>
+    </Text>
+    <Text Name="ThunderDisaster2">
+      <DisplayName>Độ Kiếp Thành Công!</DisplayName>
+      <Desc>Hiểm lại càng hiểm, cuối cùng lại qua một tai.</Desc>
+      <StoryDesc>Nguyên nhân chính là độ kiếp thành công mà nụ cười đầy mặt</StoryDesc>
+    </Text>
+    <Text Name="ThunderDisaster3">
+      <DisplayName>Đạo Cơ Dĩ Hủy</DisplayName>
+      <Desc>Thiên kiếp hung hiểm, đạo cơ đã hủy, phi thăng vô vọng.</Desc>
+      <StoryDesc>Nguyên nhân chính là độ kiếp độ kiếp thất bại, đạo cơ bị hủy mà lòng như tro nguội</StoryDesc>
+    </Text>
+    <Text Name="Dan1">
+      <DisplayName>Địa Tiên Tại Vọng</DisplayName>
+      <Desc>Địa Tiên cảnh giới đang ở trước mắt, trường sinh có hi vọng!</Desc>
+      <StoryDesc>Nguyên nhân chính là Địa Tiên cảnh giới đang nhìn mà phấn chấn</StoryDesc>
+    </Text>
+    <Text Name="Dan2">
+      <DisplayName>Thành Vi Địa Tiên</DisplayName>
+      <Desc>Kết thành Kim Đan, trở thành Địa Tiên, đây chỉ là ta trên con đường tu tiên bước đầu tiên!</Desc>
+      <StoryDesc>Chính là bởi vì thành công kết thành Kim Đan mà thở một hơi dài nhẹ nhõm</StoryDesc>
+    </Text>
+    <Text Name="Dan3">
+      <DisplayName>Thượng Phẩm Kim Đan</DisplayName>
+      <Desc>Kết thành thượng phẩm Chân Đan, tương lai tiên đồ thành tựu vô lượng!</Desc>
+      <StoryDesc>Chính là bởi vì kết thành thượng phẩm Kim Đan mà tự ngạo</StoryDesc>
+    </Text>
+    <Text Name="Dan4">
+      <DisplayName>Trung Phẩm Kim Đan</DisplayName>
+      <Desc>Kết Đan trung phẩm, đã là trong trăm có một.</Desc>
+      <StoryDesc>Chính là bởi vì kết thành trung phẩm Kim Đan mà thỏa mãn</StoryDesc>
+    </Text>
+    <Text Name="StageUp">
+      <DisplayName>Cảnh Giới Đề Thăng</DisplayName>
+      <Desc>Tu hành hồi lâu, cuối cùng lại đột phá một cảnh giới!</Desc>
+      <StoryDesc>Chính là bởi vì đột phá một cảnh giới mà tràn ngập vui sướng</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind1">
+      <DisplayName>Tâm Cảnh Băng Hội</DisplayName>
+      <Desc>Ngàn vạn suy nghĩ hỗn loạn, tâm tính sập!</Desc>
+      <StoryDesc>Nguyên nhân chính là tâm cảnh lộn xộn mà sụp đổ</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind2">
+      <DisplayName>Tâm Cảnh Bất Ổn</DisplayName>
+      <Desc>Tâm phiền ý loạn, không cách nào ổn định lại tâm thần......</Desc>
+      <StoryDesc>Nguyên nhân chính là suy nghĩ tràn lan mà mặt mũi tràn đầy nóng nảy giận</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind3">
+      <DisplayName>Tâm Cảnh Trung Chính</DisplayName>
+      <Desc>Tâm bình tĩnh, không tốt không xấu.</Desc>
+      <StoryDesc>Trong lòng đang ngồi cảm thán một câu hết thảy như thường</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind4">
+      <DisplayName>Tâm Cảnh Viên Nhuận</DisplayName>
+      <Desc>Tâm như trăng sáng, ý như thuỷ triều.</Desc>
+      <StoryDesc>Chính là bởi vì tâm cảnh mượt mà mà thần sắc ôn nhuận</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind5">
+      <DisplayName>Tâm Cảnh Thông Minh</DisplayName>
+      <Desc>Tâm giống như gương sáng, thông thấu thanh minh.</Desc>
+      <StoryDesc>Chính là bởi vì tâm cảnh tươi sáng mà thần khí lạnh nhạt</StoryDesc>
+    </Text>
+    <Text Name="FrameOfMind6">
+      <DisplayName>Tâm Cảnh Vô Hạ</DisplayName>
+      <Desc>Tâm niệm như có như không, tinh khiết vô ngần, thấm nhuần bản tâm.</Desc>
+      <StoryDesc>Chính là bởi vì tâm cảnh hoàn mỹ mà tràn ngập xuất trần khí tức</StoryDesc>
+    </Text>
+    <Text Name="TravelExperience">
+      <DisplayName>Tưởng Xuất Khứ Tẩu Tẩu</DisplayName>
+      <Desc>Rất lâu không có xuống núi lịch lãm, có chút động bụi nghĩ.</Desc>
+      <StoryDesc>Nguyên nhân chính là rất lâu không có xuống núi lịch lãm mà động bụi nghĩ</StoryDesc>
+    </Text>
+    <Text Name="SitCrosslegged1">
+      <DisplayName>Tại Địa Diện Đả Tọa</DisplayName>
+      <Desc>Nếu có thể có cái thoải mái một chút chỗ tu luyện liền tốt......</Desc>
+      <StoryDesc>Nguyên nhân chính là trên mặt đất đả tọa mà khập khiễng</StoryDesc>
+    </Text>
+    <Text Name="SitCrosslegged2">
+      <DisplayName>Thư Thích Đích Tu Hành</DisplayName>
+      <Desc>Loại này tu hành làm ít công to ~</Desc>
+      <StoryDesc>Nguyên nhân chính là thoải mái dễ chịu tu hành công trình mà thấp giọng tán thưởng</StoryDesc>
+    </Text>
+    <Text Name="PracticeLing1">
+      <DisplayName>Linh Khí Nùng Liệt</DisplayName>
+      <Desc>Nơi đây linh khí nồng đậm, chính là tu hành chi bảo.</Desc>
+      <StoryDesc>Nguyên nhân chính là tại linh khí nồng đậm chỗ tu hành mà thoải mái không thôi</StoryDesc>
+    </Text>
+    <Text Name="PracticeLing2">
+      <DisplayName>Linh Khí Sung Túc</DisplayName>
+      <Desc>Nơi đây linh khí sung túc, là cái không tệ chỗ tu hành.</Desc>
+      <StoryDesc>Nguyên nhân chính là tại linh khí sung túc chỗ tu hành mà hài lòng gật đầu</StoryDesc>
+    </Text>
+    <Text Name="PracticeLing3">
+      <DisplayName>Linh Khí Bất Túc</DisplayName>
+      <Desc>Nơi đây linh khí thiếu thốn, nơi này tu hành chấp nhận chút.</Desc>
+      <StoryDesc>Nguyên nhân chính là tại linh khí không đủ chỗ tu hành mà nhíu mày</StoryDesc>
+    </Text>
+    <Text Name="PracticeLing4">
+      <DisplayName>Linh Khí Bần Tích</DisplayName>
+      <Desc>Nơi đây linh khí cằn cỗi, thực sự không thích hợp tu hành.</Desc>
+      <StoryDesc>Nguyên nhân chính là tại linh khí cằn cỗi chỗ tu hành mà sinh lòng bất mãn</StoryDesc>
+    </Text>
+    <Text Name="PracticeElement1">
+      <DisplayName>Ngũ Hành Hoàn Mỹ</DisplayName>
+      <Desc>Nơi đây Ngũ Hành cùng công pháp của ta hoàn mỹ xứng đôi, nơi này tu hành thật sự là thoải mái.</Desc>
+      <StoryDesc>Nguyên nhân chính là tu hành địa Ngũ Hành hoàn mỹ mà cảm thấy như cá gặp nước</StoryDesc>
+    </Text>
+    <Text Name="PracticeElement2">
+      <DisplayName>Ngũ Hành Dung Hiệp</DisplayName>
+      <Desc>Nơi đây Ngũ Hành Chi Khí cùng công pháp của ta điều hòa hòa hợp, xem như cái không tệ tu hành nơi chốn.</Desc>
+      <StoryDesc>Nguyên nhân chính là tu hành địa Ngũ Hành hòa hợp mà cảm thấy thoải mái</StoryDesc>
+    </Text>
+    <Text Name="PracticeElement3">
+      <DisplayName>Ngũ Hành Bài Xích</DisplayName>
+      <Desc>Nơi đây Ngũ Hành cùng ta tu luyện công pháp tương xung, nơi này đả tọa khí tức bất ổn.</Desc>
+      <StoryDesc>Nguyên nhân chính là tu hành địa Ngũ Hành bài xích mà cảm thấy phập phồng không yên</StoryDesc>
+    </Text>
+    <Text Name="PracticeElement4">
+      <DisplayName>Ngũ Hành Tương Khắc</DisplayName>
+      <Desc>Nơi đây Ngũ Hành cùng ta tương khắc, không nên ở lâu.</Desc>
+      <StoryDesc>Nguyên nhân chính là tu hành địa Ngũ Hành bài xích mà cảm thấy tâm ma bất ngờ bộc phát</StoryDesc>
+    </Text>
+  </List>
+</Texts>

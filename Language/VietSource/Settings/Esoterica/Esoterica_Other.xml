@@ -1,0 +1,124 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Esoterica_SYS_LOST">
+      <DisplayName>Mô Tổ Đâu Thất</DisplayName>
+      <Desc>Thất lạc chi vật, không có người nhận biết cái này.\n( Mô tổ mất đi )</Desc>
+      <EffectDesc>Vô</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LunHui1">
+      <DisplayName>Dã Cầu Quyền</DisplayName>
+      <Desc>Đến từ hiện đại thần bí bí tịch, có thay đổi thể chất diệu dụng.</Desc>
+      <EffectDesc>Đề cao thần thức 1 Thành \n Đề cao ngộ tính 1 Thành \n Đề cao cơ duyên 1 Thành</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LunHui2">
+      <DisplayName>Xuân Hồi Đại Địa</DisplayName>
+      <Desc>Đến từ hiện đại thần kỳ bí tịch, có thể đem linh khí hội tụ đầu, để cho người ta tư duy linh động, đề cao ngộ tính. Thuận tiện......</Desc>
+      <EffectDesc>Đề cao thần thức 1 Thành \n Đề cao ngộ tính 1 Thành</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LunHui3">
+      <DisplayName>Bạo Phát Chi Lực</DisplayName>
+      <Desc>Độc Cô tinh độc môn tuyệt kỹ, có thể đột nhiên bộc phát ra lực lượng cường đại.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: Lực bộc phát \n Độc Cô tinh độc môn tuyệt kỹ, có thể đột nhiên bộc phát ra lực lượng cường đại.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LunHui4">
+      <DisplayName>Côn Lôn Tiên Pháp</DisplayName>
+      <Desc>Côn Luân không biết tên tiên nhân truyền thụ bí pháp, có thể đề cao ngộ tính cùng căn cốt</Desc>
+      <EffectDesc>Đề cao ngộ tính 1 Thành \n Đề cao căn cốt 1 Thành</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LunHui5">
+      <DisplayName>Thân Thân Phù</DisplayName>
+      <Desc>Để cho người ta cảm thấy bình an vui vẻ phù chú.</Desc>
+      <EffectDesc>Giải tỏa Phù đồ: \n Thân thân phù</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_DanXia1">
+      <DisplayName>Tùng Ảnh Thiên Hà</DisplayName>
+      <Desc>Từ Đan Hà Sơn tuyệt bích đan hà chi cảnh sắc bên trong lĩnh ngộ ra kỳ thuật, có thể đề cao pháp thuật tổn thương.</Desc>
+      <EffectDesc>Đề cao pháp thuật tổn thương</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_DanXia2">
+      <DisplayName>Tử Hà Đan Tiêu</DisplayName>
+      <Desc>Từ Đan Hà Sơn tuyệt bích đan hà chi cảnh sắc bên trong lĩnh ngộ ra tâm pháp, trường kỳ tu trì có thể điều tiết tâm cảnh, vững chắc nguyên khí.</Desc>
+      <EffectDesc>Đề cao tâm cảnh \n Gia tăng tuổi thọ</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_DengXian1">
+      <DisplayName>Đông Hoa Bí Điển - Tử Vi Kiếm</DisplayName>
+      <Desc>Đông Hoa đế quân sáng tạo chi tuyệt thế kiếm pháp, lấy Nguyên Thần hái Tử Vi Đế Tinh Hoàng Cực chi ý dung nhập kiếm khí, tồi khô lạp hủ không gì không phá. Này sách còn ghi chép có Đông Hoa đế quân sáng tạo đạo môn bí bảo, Thái Ất phân quang kiếm phương pháp luyện chế.</Desc>
+      <EffectDesc>Đề cao pháp bảo uy lực \n Tập được Bí bảo: \n Thái Ất phân quang kiếm</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_JiuHua">
+      <DisplayName>Long Phượng Bảo Điển</DisplayName>
+      <Desc>Thượng cổ đại năng phân tích long phượng thể nội khí mạch vận hành đường đi mà lĩnh ngộ bí pháp. Học thành phương pháp này có thể đem phàm nhân nhục thân chuyển hóa thành long phượng chi thể, toàn diện đề cao tố chất thân thể.</Desc>
+      <EffectDesc>Đề cao thần thức 1 Thành \n Đề cao căn cốt 1 Thành \n Đề cao mị lực 1 Thành \n Đề cao ngộ tính 1 Thành \n Gia tăng tuổi thọ</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_LongHu1">
+      <DisplayName>Bôn Lưu Kiếm Ý</DisplayName>
+      <Desc>Xem Long Hổ sơn bay thác chảy bạch hồng liệt thạch chi cảnh lĩnh ngộ kiếm ý, dung nhập kiếm pháp bên trong có thể dùng pháp bảo lực trùng kích tăng nhiều.</Desc>
+      <EffectDesc>Tăng cường pháp bảo lực trùng kích</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_LongHu2">
+      <DisplayName>Phi Lưu Tâm Pháp</DisplayName>
+      <Desc>Xem Long Hổ sơn bay thác chảy bay lưu kéo dài không dứt mà lĩnh ngộ thuật thổ nạp, có thể đề cao linh khí tốc độ khôi phục.</Desc>
+      <EffectDesc>Đề cao linh khí tốc độ khôi phục</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_ChiLianYuan">
+      <DisplayName>Khôn Ly Luyện Bảo Pháp</DisplayName>
+      <Desc>Cổ tiên Nam Cung Hồng thuật luyện khí bí truyền, dùng cái này thuật luyện bảo, có thể cực lớn đề cao luyện chế thành công suất.\n[color=#D06508] Dùng cái này cảm tạ bản trò chơi vị thứ nhất độ kiếp thành công người chơi: Quỳnh lâu [/color]</Desc>
+      <EffectDesc>Trên diện rộng đề cao pháp bảo luyện chế thành công suất</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_ChiLianYuan1">
+      <DisplayName>Bí Truyện Nam Cung Độ Ách Bảo Lục</DisplayName>
+      <Desc>Cổ tiên Nam Cung Hồng trước khi phi thăng tổng kết ra một bộ bí pháp, tu luyện về sau có thể thâu thiên hoán nhật, đề cao người tu hành chi tu hành căn cơ.\n[color=#D06508] Dùng cái này cảm tạ bản trò chơi vị thứ nhất độ kiếp thành công người chơi: Quỳnh lâu [/color]</Desc>
+      <EffectDesc>Đề cao thần thức 1 Thành \n Đề cao ngộ tính 1 Thành</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_XuanKong">
+      <DisplayName>Thiên Cơ Hóa Vận Pháp</DisplayName>
+      <Desc>Cổ tiên Viên như tuyết với thiên kiếp trung lĩnh ngộ ra thâu thiên chuyển vận nghịch thiên bí pháp, có thể lượng lớn đề cao cơ duyên.\n[color=#D06508] Dùng cái này kỷ niệm bản trò chơi vị thứ nhất lấy dưới nhất phẩm tư chất nghịch thiên cải mệnh, Kết Đan nhất phẩm cuối cùng phi thăng người chơi: Kỳ thật không phải ta [/color]</Desc>
+      <EffectDesc>Đề cao cơ duyên 2 Thành</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_ShanHeJue">
+      <DisplayName>Sơn Hà Quyết</DisplayName>
+      <Desc>Thiên cực lão tổ tòng long mạch vận chuyển bên trong lĩnh ngộ bí pháp, trong đó ghi chép có mượn nhờ tạo hóa ngọc tử tái tạo sơn hà đủ loại diệu pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được thần thông: \n  Mở hồ thuật \n  Tạo lục thuật \n  Tạo hóa linh thổ \n  Tạo hóa Linh Trì \n  Tạo hóa đất màu mỡ \n Tập được đan phương: \n  Linh nguyên loại \n  Tạo hóa ngọc cát \n Giải tỏa kiến trúc: \n  Tạo hóa ngọc trì [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_LongDan">
+      <DisplayName>Long Hồn Chân Linh Pháp</DisplayName>
+      <Desc>Từ giao long mảnh vỡ kí ức bên trong lĩnh ngộ ra bí pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Long hồn chân linh đan \n Từ trên căn bản trên diện rộng đề cao pháp bảo uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_FengDan">
+      <DisplayName>Phượng Hồn Chân Linh Pháp</DisplayName>
+      <Desc>Từ hung phượng mảnh vỡ kí ức bên trong lĩnh ngộ ra bí pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Phượng hồn chân linh đan \n Từ trên căn bản trên diện rộng đề cao thuật pháp uy lực [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_ZhuLongDan">
+      <DisplayName>Âm Dương Chân Linh Pháp</DisplayName>
+      <Desc>Từ Chúc Long mảnh vỡ kí ức bên trong lĩnh ngộ ra bí pháp.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Âm dương chân linh đan \n Tập được Bí bảo: \n Tim rồng âm dương khuê \n Từ trên căn bản trên diện rộng đề cao hộ thuẫn cường độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_FenShen1">
+      <DisplayName>Nhất Khí Hóa Tam Thanh</DisplayName>
+      <Desc>Thượng cổ đạo môn luyện thần bí pháp, sớm đã thất truyền. Tu luyện này thuật có thể dùng Nguyên Thần phân hoá, sinh ra ba đầu phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng ba đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_FenShen2">
+      <DisplayName>Tam Thi Phân Thần Pháp: Thiện Ngã Chi Trảm</DisplayName>
+      <Desc>Thượng Cổ tu sĩ lấy trảm Tam Thi thành đạo chi pháp làm bản gốc mà sáng chế phân thần bí thuật. Tu tập này sách có thể tự thân thiện niệm làm dẫn, phân ra một đầu Nguyên Thần phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng một đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_FenShen3">
+      <DisplayName>Tam Thi Phân Thần Pháp: Ác Ngã Chi Trảm</DisplayName>
+      <Desc>Thượng Cổ tu sĩ lấy trảm Tam Thi thành đạo chi pháp làm bản gốc mà sáng chế phân thần bí thuật. Tu tập này sách có thể tự thân ác niệm làm dẫn, phân ra một đầu Nguyên Thần phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng một đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_FenShen4">
+      <DisplayName>Tam Thi Phân Thần Pháp: Bản Ngã Chi Trảm</DisplayName>
+      <Desc>Thượng Cổ tu sĩ lấy trảm Tam Thi thành đạo chi pháp làm bản gốc mà sáng chế phân thần bí thuật. Tu tập này sách có thể bản ngã chi niệm làm dẫn, phân ra một đầu Nguyên Thần phân thần.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Gia tăng một đầu Nguyên Thần phân thần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Other_Esoterica_YanHuangTongShi">
+      <DisplayName>Viêm Hoàng Thông Sử</DisplayName>
+      <Desc>Viêm Hoàng nước năm ngàn năm thông sử, trong đó ghi chép có bề bộn mà tinh thâm nội dung, trong đó rất nhiều tư tưởng đối với tu hành cũng rất có dẫn dắt.</Desc>
+      <EffectDesc>Đề cao ngộ tính 2 Thành \n Đề cao khí cảm 5 Điểm</EffectDesc>
+    </Text>
+  </List>
+</Texts>

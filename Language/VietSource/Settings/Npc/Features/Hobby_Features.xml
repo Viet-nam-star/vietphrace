@@ -1,0 +1,28 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Reader">
+      <DisplayName>Độc Thư Nhân</DisplayName>
+      <Desc>Người này nhận qua tốt đẹp giáo dục, có thể hiểu rất dễ không lưu loát nội dung.</Desc>
+    </Text>
+    <Text Name="Craftsman">
+      <DisplayName>Thủ Nghệ Nhân</DisplayName>
+      <Desc>Người này am hiểu động thủ, [IT] Làm đồ vật lại nhanh lại tốt.</Desc>
+    </Text>
+    <Text Name="CraftsmanEX">
+      <DisplayName>Cương Phổ Lạp Ái Hảo Giả</DisplayName>
+      <Desc>Người này trầm mê thép Pula, cũng bởi vậy thu hoạch được một đôi xảo thủ, [IT] Làm đồ vật lại nhanh lại tốt.</Desc>
+    </Text>
+    <Text Name="Artist">
+      <DisplayName>Nghệ Thuật Gia</DisplayName>
+      <Desc>Người này có được phong phú tình cảm cùng mẫn cảm nội tâm, [IT] Trời sinh có được siêu nhân sức tưởng tượng.</Desc>
+    </Text>
+    <Text Name="Warrior">
+      <DisplayName>Chiến Sĩ</DisplayName>
+      <Desc>Người này là trời sinh chiến sĩ, [IT] Có thể nhẫn nại thống khổ, cũng thời khắc bảo trì bình tĩnh tỉnh táo.</Desc>
+    </Text>
+    <Text Name="DeepPotential">
+      <DisplayName>Tuệ Căn</DisplayName>
+      <Desc>Người này trời sinh tuệ căn, so người khác lại càng dễ tu luyện.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,30 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Building_Geothermy" sParam="Building">
+      <ThingName>Địa Phế Chi Khẩu</ThingName>
+      <Desc>Một đạo nối thẳng địa phế kẽ nứt, có khí tức nóng bỏng phát ra.</Desc>
+    </Text>
+    <Text Name="Building_ColdHole" sParam="Building">
+      <ThingName>Huyền Băng Đan Lô</ThingName>
+      <Desc>Thượng cổ đại năng luyện chế nghịch thiên đan dược, tao ngộ thiên kiếp mà hủy đan. Đan hỏa chi lực nghịch chuyển hóa thành hàn băng, ngàn vạn năm bất hủ.</Desc>
+    </Text>
+    <Text Name="Building_OuterWorld" sParam="Building">
+      <ThingName>Dị Giới Liệt Phùng</ThingName>
+      <Desc>Bởi vì đại năng đấu pháp mà vỡ vụn không gian, dần dần hóa thành một đạo ổn định dị giới khe hở, không định kỳ sẽ có vật phẩm hoặc người tu hành xuyên qua mà đến.</Desc>
+    </Text>
+    <Text Name="Building_YinYang" sParam="Building">
+      <ThingName>Âm Dương Kỳ Thạch</ThingName>
+      <Desc>Giữa thiên địa âm dương lưu chuyển mà ra đời kỳ thạch, ẩn chứa trong đó âm dương huyền diệu, đệ tử cảnh giới càng cao lĩnh ngộ càng sâu. Nhưng mỗi lần lĩnh hội bia đá, đều sẽ gây nên thiên tượng dị thường.</Desc>
+    </Text>
+    <Text Name="Building_DiMu" sParam="Building">
+      <ThingName>Địa Mẫu Thạch Bi</ThingName>
+      <Desc>Thượng cổ Địa Mẫu thần giáo lưu lại tế tự bia, hướng hiến tế linh thạch, thì có thể câu thông Địa Mẫu tàn linh cầu nguyện, chỉ là sẽ mang đến một chút ngoài định mức tai hoạ.</Desc>
+    </Text>
+    <Text Name="LingShu" sParam="Building">
+      <ThingName>Uẩn Linh Thụ</ThingName>
+      <Desc>Kì lạ thực vật, có thể đem chung quanh thổ địa đều hóa thành linh thổ. Nhưng phiêu tán phấn hoa có khả năng để cho người ta kinh mạch trệ tắc, linh khí vận chuyển không khoái.</Desc>
+      <StoryBnts.0.Name>Cảm Thụ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Cảm thụ uẩn Linh Thụ bên trong linh khí</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

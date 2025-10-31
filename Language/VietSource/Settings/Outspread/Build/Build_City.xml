@@ -1,0 +1,20 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Build_Discipline">
+      <DisplayName>Giới Luật Viện</DisplayName>
+      <Desc>Giới Luật viện là đệ tử thụ giới địa phương, phổ thông bách tính cũng có thể quan sát thụ giới nghi thức. Giải tỏa thụ giới chính sách, lấy uy nghiêm chỉnh lý xã hội náo động.</Desc>
+    </Text>
+    <Text Name="Build_Secret">
+      <DisplayName>Mật Các</DisplayName>
+      <Desc>Mật các giấu ở một cái nào đó góc tường phía trên, bình thường không đối bách tính mở ra. Giải tỏa mưu đồ bí mật chính sách, lấy âm mưu dao động xã hội yên ổn hoặc cái khác đại diện thế lực.</Desc>
+    </Text>
+    <Text Name="Build_Sermon">
+      <DisplayName>Thần Điện</DisplayName>
+      <Desc>Thần điện có xây tượng thần, bách tính có thể tại trước tượng thần thăm viếng, có thể truyền bá đạo pháp. Giải tỏa truyền đạo khuynh hướng, bằng vào ta môn phái mị lực lây nhiễm chúng sinh.</Desc>
+    </Text>
+    <Text Name="Build_Recuit">
+      <DisplayName>Linh Quan Điện</DisplayName>
+      <Desc>Linh quan điện dùng cho cử hành nhập giáo nghi thức, người hữu duyên nhưng tại này gia nhập chúng ta môn phái. Giải tỏa mời chào kỹ năng, nhưng quảng thu nhân tài.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,33 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SnakeBody">
+      <Part.Parts.0.DisplayName>Đầu Bộ</Part.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.0.DisplayName>Đầu Cốt</Part.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.1.DisplayName>Não</Part.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.0.Parts.2.DisplayName>Tả Nhãn</Part.Parts.0.Parts.2.DisplayName>
+      <Part.Parts.0.Parts.3.DisplayName>Hữu Nhãn</Part.Parts.0.Parts.3.DisplayName>
+      <Part.Parts.0.Parts.4.DisplayName>Tị</Part.Parts.0.Parts.4.DisplayName>
+      <Part.Parts.0.Parts.5.DisplayName>Khẩu</Part.Parts.0.Parts.5.DisplayName>
+      <Part.Parts.0.Parts.6.DisplayName>Thất Thốn</Part.Parts.0.Parts.6.DisplayName>
+      <Part.Parts.0.Parts.7.DisplayName>Đầu</Part.Parts.0.Parts.7.DisplayName>
+      <Part.Parts.1.Parts.0.DisplayName>Đệ Nhất Tiết Cốt</Part.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.1.Parts.1.DisplayName>Đệ Nhị Tiết Cốt</Part.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.2.DisplayName>Đệ Tam Tiết Cốt</Part.Parts.1.Parts.2.DisplayName>
+      <Part.Parts.1.Parts.3.DisplayName>Đệ Tứ Tiết Cốt</Part.Parts.1.Parts.3.DisplayName>
+      <Part.Parts.1.Parts.4.DisplayName>Đệ Ngũ Tiết Cốt</Part.Parts.1.Parts.4.DisplayName>
+      <Part.Parts.1.Parts.5.DisplayName>Đệ Lục Tiết Cốt</Part.Parts.1.Parts.5.DisplayName>
+      <Part.Parts.1.Parts.6.DisplayName>Đệ Thất Tiết Cốt</Part.Parts.1.Parts.6.DisplayName>
+      <Part.Parts.1.Parts.7.DisplayName>Đệ Bát Tiết Cốt</Part.Parts.1.Parts.7.DisplayName>
+      <Part.Parts.1.Parts.8.DisplayName>Tích Trụ</Part.Parts.1.Parts.8.DisplayName>
+      <Part.Parts.1.Parts.9.DisplayName>Tâm</Part.Parts.1.Parts.9.DisplayName>
+      <Part.Parts.1.Parts.10.DisplayName>Can</Part.Parts.1.Parts.10.DisplayName>
+      <Part.Parts.1.Parts.11.DisplayName>Tỳ</Part.Parts.1.Parts.11.DisplayName>
+      <Part.Parts.1.Parts.12.DisplayName>Phế</Part.Parts.1.Parts.12.DisplayName>
+      <Part.Parts.1.Parts.13.DisplayName>Thận</Part.Parts.1.Parts.13.DisplayName>
+      <Part.Parts.1.Parts.14.DisplayName>Vị</Part.Parts.1.Parts.14.DisplayName>
+      <Part.Parts.1.Parts.15.DisplayName>Tràng</Part.Parts.1.Parts.15.DisplayName>
+      <Part.Parts.1.Parts.16.DisplayName>Khu Cán</Part.Parts.1.Parts.16.DisplayName>
+      <Part.Parts.2.DisplayName>Toàn Thân</Part.Parts.2.DisplayName>
+    </Text>
+  </List>
+</Texts>

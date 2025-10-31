@@ -1,0 +1,27 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="WoodBlockBase" sParam="Item">
+      <Item.FabaoSuffix>Mộc,Trụ,Thung</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_RoughWoodBlock" sParam="Item">
+      <ThingName>Mộc Liêu</ThingName>
+      <Desc>Gỗ thô chế thành vật liệu gỗ, có thể càng hữu hiệu dùng cho chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_HardWoodBlock" sParam="Item">
+      <ThingName>Kim Ti Mộc Liêu</ThingName>
+      <Desc>Tơ vàng linh mộc chế thành vật liệu gỗ, có thể càng hữu hiệu dùng cho chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Kim Ti Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_ParasolWoodBlock" sParam="Item">
+      <ThingName>Ngô Đồng Mộc Liêu</ThingName>
+      <Desc>Ngô Đồng Mộc chế thành vật liệu gỗ, có thể càng hữu hiệu dùng cho chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Ngô Đồng Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingWoodBlock" sParam="Item">
+      <ThingName>Linh Mộc Liêu</ThingName>
+      <Desc>Linh mộc chế thành vật liệu gỗ, có thể càng hữu hiệu dùng cho chế tác.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

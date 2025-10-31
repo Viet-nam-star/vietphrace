@@ -1,0 +1,57 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Mood_Sys_Lost">
+      <DisplayName>[ Di Thất ]</DisplayName>
+      <Desc>Mô Tổ Di Thất</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_Disappointment">
+      <DisplayName>Soa Kình Đích Đường Chủ</DisplayName>
+      <Desc>Liền người này trình độ, cũng có thể đương đường chủ? Ta bên trên ta cũng được......</Desc>
+      <StoryDesc>Nguyên nhân chính là mình đường chủ kém cỏi năng lực mà bất mãn</StoryDesc>
+    </Text>
+    <Text Name="Mood_Sys_School_ZhangMen1">
+      <DisplayName>Chưởng Môn Thượng Nhậm</DisplayName>
+      <Desc>[TXT] Trở thành chưởng môn, thật vì thế cao hứng!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_ZhangMen2">
+      <DisplayName>Chưởng Môn Thượng Nhậm</DisplayName>
+      <Desc>[TXT] Trở thành chưởng môn, thật quá tệ!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_ZhangMen3">
+      <DisplayName>Bị Bãi Miễn</DisplayName>
+      <Desc>Ta cảm thấy ta còn có thể tiếp tục làm người chưởng môn này......</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_ZhangMen4">
+      <DisplayName>Chưởng Môn Ly Nhậm</DisplayName>
+      <Desc>[TXT] Không còn là chưởng môn của chúng ta, thật tiếc nuối!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_ZhangMen5">
+      <DisplayName>Chưởng Môn Ly Nhậm</DisplayName>
+      <Desc>[TXT] Không còn là chưởng môn của chúng ta, quá tốt rồi!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu0">
+      <DisplayName>Thành Vi Đường Chủ</DisplayName>
+      <Desc>Ta đã thành vì một đường chi chủ, tất nhiên tận tâm tẫn trách!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu1">
+      <DisplayName>Đường Chủ Thượng Nhậm</DisplayName>
+      <Desc>[TXT] Trở thành đường chủ, thật vì thế cao hứng!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu2">
+      <DisplayName>Đường Chủ Thượng Nhậm</DisplayName>
+      <Desc>[TXT] Đều có thể trở thành đường chủ? Cái này thật là để cho người ta khó chịu!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu3">
+      <DisplayName>Bị Bãi Miễn</DisplayName>
+      <Desc>Ta cảm thấy ta còn có thể tiếp tục làm cái đường chủ này...... Vì môn phái phát sáng phát nhiệt</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu4">
+      <DisplayName>Đường Chủ Ly Nhậm</DisplayName>
+      <Desc>[TXT] Không còn là chúng ta đường chủ, thật rất khó chịu!</Desc>
+    </Text>
+    <Text Name="Mood_Sys_School_TangZhu5">
+      <DisplayName>Đường Chủ Ly Nhậm</DisplayName>
+      <Desc>[TXT] Không còn là chúng ta đường chủ, thật sự là đại khoái nhân tâm!</Desc>
+    </Text>
+  </List>
+</Texts>

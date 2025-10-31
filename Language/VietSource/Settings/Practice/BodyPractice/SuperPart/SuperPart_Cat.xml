@@ -1,0 +1,18 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Cat_1">
+      <Prefix>Cửu Sinh Huyền Mệnh</Prefix>
+      <Suffix>Thể</Suffix>
+      <Desc>Miêu yêu thiên phú truyền lại chi bí thể, lấy Huyền Nguyệt chi lực rèn luyện tâm não, luyện thành phương pháp này nhưng trên diện rộng đề cao cường độ thân thể, rất khó chịu tổn thương trí mạng. Mèo có chín mệnh cũng là từ chỗ này tới.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Trên diện rộng đề cao Luyện Thể giả cường độ thân thể</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Cat_2">
+      <Prefix>Cửu Dạ Huyền Tinh</Prefix>
+      <Suffix>Nhãn</Suffix>
+      <Desc>Miêu yêu thiên phú truyền lại chi bí thể, lấy Huyền Thiên tử khí rèn luyện hai mắt, luyện thành này thể nhưng thấm nhuần hết thảy điểm yếu, toàn diện đề cao Linh Khí Hộ Thuẫn xuyên thấu suất.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả tất cả bí thể công kích tỉ lệ chính xác \n Đại lượng đề cao Luyện Thể giả tất cả bí thể phòng ngự xác suất thành công</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

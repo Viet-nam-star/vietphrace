@@ -1,0 +1,50 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Zhen_XianTianMuLing">
+      <DisplayName>Tiên Thiên Mộc Linh Giới</DisplayName>
+      <Desc>Kích hoạt thân thể chi tiềm lực, đề cao tự thân đối nhục thể thương thế sức khôi phục.</Desc>
+    </Text>
+    <Text Name="Zhen_ZTLYQLSJ">
+      <DisplayName>Chư Thiên Lục Ngự Thanh Linh Thắng Cảnh</DisplayName>
+      <Desc>Đề cao tâm tình, tâm cảnh, tốc độ tu luyện.</Desc>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower1">
+      <DisplayName>Thiếu Lượng Trận Pháp Phụ Hà Năng Lực</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower2">
+      <DisplayName>Trung Lượng Trận Pháp Phụ Hà Năng Lực</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower3">
+      <DisplayName>Đại Lượng Trận Pháp Phụ Hà Năng Lực</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower4">
+      <DisplayName>Cao Cấp Trận Pháp</DisplayName>
+    </Text>
+    <Text Name="Zhen_FashuhejiEffect">
+      <DisplayName>Pháp Thuật Hợp Kích</DisplayName>
+      <Desc>Lấy trong trận pháp tất cả mọi người chi lực phóng thích kế tiếp pháp thuật</Desc>
+    </Text>
+    <Text Name="Zhen_LinkEffect">
+      <DisplayName>Kết Trận</DisplayName>
+    </Text>
+    <Text Name="Zhen_LinkEffectCore">
+      <DisplayName>Trận Xu</DisplayName>
+    </Text>
+    <Text Name="Zhen_RevealEffect">
+      <DisplayName>Bạo Lộ Trận Nhãn</DisplayName>
+      <Desc>Cái này trận nhãn đã bại lộ, công kích hắn có thể tạo thành càng nhiều tổn thương, cũng có thể thông qua biến trận để che dấu.</Desc>
+    </Text>
+    <Text Name="Zhen_CancelZhenRecover">
+      <DisplayName>Khôi Phục Trận Pháp</DisplayName>
+      <Desc>Ở vào trận pháp khôi phục trạng thái</Desc>
+    </Text>
+    <Text Name="Zhen_ChangeEffect">
+      <DisplayName>Biến Trận</DisplayName>
+      <Desc>Lâm thời cải biến trận trụ cột, tiếp tục thời gian kết thúc sẽ hoàn nguyên.</Desc>
+    </Text>
+    <Text Name="BDPW_Lock">
+      <DisplayName>Tiêu Ký</DisplayName>
+      <Desc>Bị Bắc Đẩu phá vọng tiêu ký</Desc>
+    </Text>
+  </List>
+</Texts>

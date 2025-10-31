@@ -1,0 +1,286 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Fruit" sParam="Item">
+      <ThingName>Long Tiên Quả</ThingName>
+      <Desc>Một thanh Long Tiên quả, sau khi phục dụng có thể nửa ngày bên trong sẽ không đói, không cảm thấy mệt nhọc. Nhưng là một khi lấy xuống, sẽ rất nhanh hư thối.</Desc>
+      <Item.FabaoSuffix>Quả,Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LingWater" sParam="Item">
+      <ThingName>Linh Sơ Lộ</ThingName>
+      <Desc>Linh thảo phía trên một giọt giàu có sinh khí hạt sương. Một khi rời đi linh thảo sẽ rất nhanh tản ra. Sau khi phục dụng có thể bổ sung đại lượng tinh nguyên, cũng trong thời gian ngắn trên diện rộng đề cao thân thể tốc độ khôi phục.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_ZaoHuaYuLu" sParam="Item">
+      <ThingName>Tạo Hóa Ngọc Lộ</ThingName>
+      <Desc>Thiên địa linh căn bên trên ngưng kết ẩn chứa tạo hóa chi lực hạt sương. Một khi rời đi linh căn, sẽ rất nhanh tiêu tán. Sau khi phục dụng sẽ Nguyên Thần tịch diệt, tiến vào trạng thái chết giả chín chín tám mươi mốt ngày, khôi phục tất cả thương thế. Sau đó thoát thai hoán cốt, năm chiều tăng lên 2 Thành, đạo hạnh trên phạm vi lớn hạ xuống. Vật này một người chỉ có thể phục dụng một lần, như lần nữa phục dụng, Nguyên Thần thì sẽ vĩnh cửu tịch diệt, triệt để tiêu tán.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SilverGrit" sParam="Item">
+      <ThingName>Hàn Ngọc Sa</ThingName>
+      <Desc>Hàn tinh khoáng thạch mài thành quặng tinh luyện, có thể làm thuốc.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_CopperGrit" sParam="Item">
+      <ThingName>Hỏa Đồng Sa</ThingName>
+      <Desc>Lửa mỏ đồng đá mài thành quặng tinh luyện, có thể làm thuốc.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Cinnabar" sParam="Item">
+      <ThingName>Chu Sa</ThingName>
+      <Desc>Đặc thù khoáng vật, là luyện đan vẽ bùa thường dùng môi giới vật liệu.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_JinEssence" sParam="Item">
+      <ThingName>Lang Gia Quả</ThingName>
+      <Desc>Thiên địa thần dược, ngũ hành thuộc tính kim, ẩn chứa bàng bạc linh khí. Truyền thuyết thiên cực phong, Phi Vân khe có sản xuất.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Chủng Thực</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Trồng lấy tạo ra linh thực.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MuEssence" sParam="Item">
+      <ThingName>Mộc Khô Đằng</ThingName>
+      <Desc>Thiên địa thần dược, Ngũ Hành thuộc mộc, ẩn chứa bàng bạc linh khí, không thể trực tiếp phục dụng. Truyền thuyết Long Hổ sơn cùng Nam Hoang trùng cốc có mộc Khô Đằng tung tích.</Desc>
+      <Item.FabaoSuffix>Đằng,Tỏa,Liên,Thằng,Tác</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Chủng Thực</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Trồng lấy tạo ra linh thực.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ShuiEssence" sParam="Item">
+      <ThingName>Ngũ Sắc Kim Liên</ThingName>
+      <Desc>Thiên địa thần dược, Ngũ Hành thuộc thủy, ẩn chứa bàng bạc linh khí, không thể trực tiếp phục dụng. Truyền thuyết Đan Hà Sơn ngũ long ao có một gốc ngũ sắc Kim Liên.</Desc>
+      <Item.FabaoSuffix>Liên,Đài,Ấn,Tráo,Giới</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Chủng Thực</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Trồng lấy tạo ra linh thực.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_HuoEssence" sParam="Item">
+      <ThingName>Chu Quả</ThingName>
+      <Desc>Thiên địa thần dược, Ngũ Hành thuộc hỏa, ẩn chứa bàng bạc linh khí, không thể trực tiếp phục dụng. Truyền thuyết Thục Sơn ngưng bích sườn núi, đại mạc lửa trong huyệt có chu quả sinh trưởng.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Chủng Thực</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Trồng lấy tạo ra linh thực.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_TuEssence" sParam="Item">
+      <ThingName>Giả Hoàng Tinh</ThingName>
+      <Desc>Thiên địa thần dược, Ngũ Hành thuộc thổ, ẩn chứa bàng bạc linh khí, không thể trực tiếp phục dụng. Truyền thuyết Côn Luân Sơn long mạch trong động quật có giả hoàng tinh sinh trưởng.</Desc>
+      <Item.FabaoSuffix>Ngẫu,Khôi,Căn,Ấn</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Chủng Thực</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Trồng lấy tạo ra linh thực.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_LingMuXueJie" sParam="Item">
+      <ThingName>Linh Mộc Huyết Kiệt</ThingName>
+      <Desc>Thiên địa linh căn uẩn dưỡng sau phân ra thể dính vật, ẩn chứa có đại lượng nhưng bị nhân thể trực tiếp hấp thu tinh nguyên.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence" sParam="Item">
+      <ThingName>Địa Mẫu Linh Dịch</ThingName>
+      <Desc>Vỏ quả đất chỗ sâu tinh hoa, hiện lên chất lỏng màu nhũ bạch, là luyện chế nhiều loại thần đan vật liệu. Trực tiếp phục dụng có thể đại bổ tinh nguyên, cũng mở rộng khí hải, từ trên căn bản trên diện rộng đề cao linh khí cực đại nhất. Nhiều lần phục dụng, mở rộng khí hải hiệu quả sẽ cực kì giảm xuống. Truyền thuyết đoàn tụ đảo cùng Thục Sơn ngọc tuyền động có Địa Mẫu linh dịch con suối.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence1" sParam="Item">
+      <ThingName>Tà Mạch Huyết Tuyền</ThingName>
+      <Desc>Vỏ quả đất chỗ sâu tinh hoa, màu sắc đỏ tươi. Trực tiếp phục dụng có thể đại bổ tinh nguyên, cũng mở rộng khí hải, đề cao linh khí cực đại nhất. Vật này tính kháng dược rất yếu, nhưng nhiều lần phục dụng, chỉ là sát khí nội liễm, sẽ vĩnh cửu ảnh hưởng tâm tính, như dùng qua nhiều đem ảnh hưởng nghiêm trọng tu hành.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence_1" sParam="Item">
+      <ThingName>Linh Tủy Chi</ThingName>
+      <Desc>Địa Mẫu linh dịch ngưng kết mà thành cao trạng vật, có thể đem linh khí tản ra làm bản mệnh nguyên khí, từ trên căn bản giảm xuống linh khí cực đại nhất, trị được liệu tất cả thương thế, cũng tăng lên thần thức, căn cốt, ngộ tính các 1 Thành. Chỉ có lần thứ nhất phục dụng hữu hiệu.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence1_1" sParam="Item">
+      <ThingName>Huyết Tủy Chi</ThingName>
+      <Desc>Tà mạch suối máu ngưng kết mà thành cao trạng vật, có thể đem bản mệnh nguyên khí hóa thành linh khí, từ trên căn bản đề cao linh khí cực đại nhất, nhưng là sau khi phục dụng nguyên khí đại thương, giảm xuống thần thức, căn cốt, ngộ tính các 1 Thành. Nhưng nhiều lần phục dụng.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LifeStream" sParam="Item">
+      <ThingName>Trường Sinh Tuyền</ThingName>
+      <Desc>Truyền thuyết uống có thể trường sinh thần suối, là luyện chế nhiều loại thần đan vật liệu. Trực tiếp uống nhưng duyên thọ chín mươi chín năm, nhiều lần phục dụng hiệu quả sẽ cực kì giảm xuống. Truyền thuyết năm sen núi thiên trì bên trong có trường sinh suối con suối.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Ginseng" sParam="Item">
+      <ThingName>Nhân Tham</ThingName>
+      <Desc>Dược liệu đắt giá, trực tiếp phục dụng có thể tại trong vòng một canh giờ đề cao người tự nhiên sức khôi phục. Dồng phục ngoại môn đệ tử dùng nhưng xúc tiến trúc cơ, nội môn đệ tử phục dụng có thể bổ mạo xưng chút ít tinh nguyên, thường dùng đến luyện dược. Nhưng là nhiều lần phục dụng hiệu quả liền sẽ giảm mạnh.</Desc>
+      <Item.FabaoSuffix>Ngẫu,Khôi,Lỗi</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_GanodermaLucidum" sParam="Item">
+      <ThingName>Chi Thảo</ThingName>
+      <Desc>Dược liệu đắt giá, trực tiếp phục dụng có thể kéo dài tính mạng ba năm. Dồng phục ngoại môn đệ tử dùng nhưng xúc tiến trúc cơ, nội môn đệ tử phục dụng có thể bổ mạo xưng chút ít tinh nguyên, thường dùng đến luyện dược. Nhưng là nhiều lần phục dụng hiệu quả liền sẽ giảm mạnh.</Desc>
+      <Item.FabaoSuffix>Như Ý,Chi,Tán,Tán</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_RedGinseng" sParam="Item">
+      <ThingName>Xích Tham</ThingName>
+      <Desc>Nhân sâm bên trong cực phẩm, nhan sắc xích hồng, dồng phục ngoại môn đệ tử dùng nhưng trên diện rộng xúc tiến trúc cơ, nội môn đệ tử phục dụng có thể bổ mạo xưng chút ít tinh nguyên, thường thường dùng để luyện chế một chút đan dược. Trực tiếp phục dụng có thể tại trong vòng một canh giờ trên diện rộng đề cao người tự nhiên sức khôi phục, cũng đề cao một chút linh khí cực đại nhất, nhưng là nhiều lần phục dụng hiệu quả liền sẽ giảm xuống.</Desc>
+      <Item.FabaoSuffix>Ngẫu,Khôi,Lỗi</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_PurpleGanodermaLucidum" sParam="Item">
+      <ThingName>Tử Chi</ThingName>
+      <Desc>Linh chi bên trong cực phẩm, toàn thân màu đỏ tím, dồng phục ngoại môn đệ tử dùng nhưng trên diện rộng xúc tiến trúc cơ, nội môn đệ tử phục dụng có thể bổ mạo xưng chút ít tinh nguyên, có thể dùng đến luyện chế một chút trân quý đan dược. Trực tiếp phục dụng có thể kéo dài tính mạng mười năm, lại hơi đề cao linh khí cực đại nhất, nhưng là nhiều lần phục dụng hiệu quả liền sẽ giảm mạnh.</Desc>
+      <Item.FabaoSuffix>Như Ý,Chi,Tán,Tán</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SoulPearl" sParam="Item">
+      <ThingName>Huyền Tẫn Châu</ThingName>
+      <Desc>Yêu thú nội đan, ở trong chứa khổng lồ âm tính linh khí. Bách Man Sơn ngàn thi trong động có Huyền Tẫn Châu tung tích.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+      <Item.BeMaterial.NamePrefix>Yêu Thai</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_MonsterBlood" sParam="Item">
+      <ThingName>Yêu Linh Huyết</ThingName>
+      <Desc>Yêu thú huyết dịch, chứa lao nhanh linh khí, coi như chứa ở trong bình vẫn cảm thấy nóng hổi. Tại Bách Man Sơn vạn xà hố cùng đại mạc Minh Sa thôn có thể thu hoạch được yêu linh máu.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Mint" sParam="Item">
+      <ThingName>Thanh Tâm Thảo</ThingName>
+      <Desc>Phổ biến dược liệu, dược tính thanh lương, trực tiếp phục dụng có thể để cho người ta an thần ninh khí, nếu như là nội môn đệ tử còn có thể chút ít tăng lên tâm cảnh.</Desc>
+      <Item.FabaoSuffix>Hoa,Nhị</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_MagicHerb" sParam="Item">
+      <ThingName>Linh Tiên Thảo</ThingName>
+      <Desc>Giàu có linh lực dược thảo, dược tính ôn hòa, mười phần hiện dùng, có thể phối hợp các loại vật liệu luyện thành đan dược.</Desc>
+      <Item.FabaoSuffix>Hoa,Nhị</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Ginkgo" sParam="Item">
+      <ThingName>Ngân Hạnh Quả</ThingName>
+      <Desc>Cây ngân hạnh trái cây, có thể luyện chế một chút bổ khí thuốc an thần vật.</Desc>
+      <Item.FabaoSuffix>Quả,Châu,Hoàn,Cầu,Tráo</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SnakeGallbladder" sParam="Item">
+      <ThingName>Xà Đảm</ThingName>
+      <Desc>Rắn túi mật, có thể bổ sung chút ít tinh nguyên, cũng có thể làm thuốc. Phàm nhân nuốt sống có thể bổ ích thân thể, xúc tiến trúc cơ.</Desc>
+      <Item.FabaoSuffix>Hoàn,Đảm</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BearGallbladder" sParam="Item">
+      <ThingName>Hùng Đảm</ThingName>
+      <Desc>Gấu túi mật, có thể bổ sung tinh nguyên, cũng có thể làm thuốc. Phàm nhân nuốt sống có thể bổ ích thân thể, xúc tiến trúc cơ.</Desc>
+      <Item.FabaoSuffix>Hoàn,Đảm</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Healroot" sParam="Item">
+      <ThingName>Dược Thảo</ThingName>
+      <Desc>Phổ biến dược liệu, có thể dùng đến trị liệu các loại tổn thương bệnh, nhưng là hiệu quả có hạn.</Desc>
+      <Item.FabaoSuffix>Diệp</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Hemostatics" sParam="Item">
+      <ThingName>Kim Sang Dược</ThingName>
+      <Desc>Phổ biến dược vật, có thể dùng tại trị liệu da thịt thương tích, có rõ ràng hiệu quả trị liệu.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SmallCycle" sParam="Item">
+      <ThingName>Tiểu Hoàn Đan</ThingName>
+      <Desc>Phổ biến dược vật, có thể dùng tại trị liệu nội tạng tổn thương, có rõ ràng hiệu quả trị liệu.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Plaster" sParam="Item">
+      <ThingName>Tiếp Cốt Cao</ThingName>
+      <Desc>Phổ biến dược vật, có thể dùng tại trị liệu xương cốt tổn thương, có rõ ràng hiệu quả trị liệu.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_StoneEssenceDrug" sParam="Item">
+      <ThingName>Thạch Tủy Tán</ThingName>
+      <Desc>Đem thạch tủy mài thành phấn, phối hợp dược thảo mà chế thành dược vật. Đối với trị liệu ngoại môn tổn thương bệnh có hiệu quả.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Anodyne" sParam="Item">
+      <ThingName>Chỉ Thống Tán</ThingName>
+      <Desc>Phổ biến dược vật, có thể hữu hiệu làm dịu đau đớn.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Laxative" sParam="Item">
+      <ThingName>Thông Tả Tán</ThingName>
+      <Desc>Phổ biến dược vật, có thể thông tả trọc ô, trị liệu bụng trướng, ăn đất chờ triệu chứng. Nhưng là dược hiệu kết thúc sau sẽ rất cảm thấy suy yếu.</Desc>
+      <Item.FabaoSuffix>Sa,Sa,Trần,Phấn,Chướng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_ThunderAir" sParam="Item">
+      <ThingName>Thiên Kiếp Chi Tức</ThingName>
+      <Desc>Lấy thâu thiên chi pháp trộm ra một tia thiên kiếp khí tức, có doạ người uy năng ở trong đó lưu chuyển.</Desc>
+      <Item.FabaoSuffix>Tức,Kiếp</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianBone" sParam="Item">
+      <ThingName>Tiên Nhân Di Cốt</ThingName>
+      <Desc>Hủy đi tiên nhân lột xác sau lưu lại ẩn chứa thần lực hài cốt. Nếu như có thể chịu đựng lấy thần lực, luyện vào thân thể, có thể dung hợp thiên đạo khí tức, trên phạm vi lớn giảm xuống đạo hạnh.</Desc>
+      <Item.FabaoSuffix>Cốt,Hài</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianBoneBall" sParam="Item">
+      <ThingName>Thần Xá Lợi</ThingName>
+      <Desc>Hủy đi thần linh lột xác sau lưu lại ẩn chứa tín ngưỡng chi lực Xá Lợi. Nếu như có thể chịu đựng lấy thần lực, luyện vào thân thể, có thể trên diện rộng đề cao thần tính, cũng vĩnh cửu đề cao tâm cảnh, đề cao thần dân hạn mức cao nhất. Đeo ở trên người cũng có chút ít hiệu quả.</Desc>
+    </Text>
+    <Text Name="Item_ZaoHuaYuZi" sParam="Item">
+      <ThingName>Tạo Hóa Ngọc Tử</ThingName>
+      <Desc>Côn Luân Sơn long mạch động quật chỗ sâu ngưng kết tinh hoa. Mười phần cô đọng, nhất định phải lấy bí pháp đặc thù mới có thể sử dụng vật này.</Desc>
+      <Item.FabaoSuffix>Ngọc,Ấn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BenYuan_None" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Vô</ThingName>
+      <Desc>Ẩn chứa thuần túy thiên đạo bản nguyên kết tinh. Chỉ có tu tập không thuộc tính công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao. Theo luyện hóa số lần, hiệu quả sẽ dần dần giảm xuống.</Desc>
+      <Item.FabaoSuffix>Tinh</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Luyện Hóa</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử luyện hóa thiên đạo bản nguyên.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Jin" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Kim</ThingName>
+      <Desc>Ẩn chứa kim hệ thiên đạo bản nguyên kết tinh. Chỉ có tu tập kim loại công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao. Theo luyện hóa số lần, hiệu quả sẽ dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Mu" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Mộc</ThingName>
+      <Desc>Ẩn chứa Mộc hệ thiên đạo bản nguyên kết tinh. Chỉ có tu tập mộc chúc công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao. Theo luyện hóa số lần, hiệu quả sẽ dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Shui" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Thủy</ThingName>
+      <Desc>Ẩn chứa Thủy hệ thiên đạo bản nguyên kết tinh. Chỉ có tu tập thủy chúc công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao. Theo luyện hóa số lần, hiệu quả sẽ dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Huo" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Hỏa</ThingName>
+      <Desc>Ẩn chứa Hỏa hệ thiên đạo bản nguyên kết tinh. Chỉ có tu tập hỏa chúc công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao. Theo luyện hóa số lần, hiệu quả sẽ dần dần giảm xuống.</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Tu" sParam="Item">
+      <ThingName>Thiên Đạo Bản Nguyên - Thổ</ThingName>
+      <Desc>Ẩn chứa Thổ hệ thiên đạo bản nguyên kết tinh. Chỉ có tu tập thổ thuộc công pháp, mới có thể đem luyện hóa. Nếu như thành công luyện hóa, thì sẽ giảm xuống đạo hạnh, nếu như thất bại, thì sẽ thụ thương lại gia tăng Thiên Khiển. Đạo hạnh càng cao, luyện hóa thành công suất càng cao.</Desc>
+    </Text>
+    <Text Name="Item_YuanHunLu" sParam="Item">
+      <ThingName>Nguyên Hồn Lộ</ThingName>
+      <Desc>Ẩn chứa yêu thú linh hồn tinh hoa hạt sương. Phục dụng có thể khiến người suy nghĩ chậm dần, khôi phục Nguyên Thần tổn thương. Chỉ là suy nghĩ chậm dần đại giới nhiều ít sẽ ảnh hưởng năng lực suy tính, ngộ tính sẽ giảm xuống 1 Thành.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XieHunLu" sParam="Item">
+      <ThingName>Tà Hồn Lộ</ThingName>
+      <Desc>Ẩn chứa yêu thú linh hồn tinh hoa hạt sương. Phục dụng có thể khiến người một mùa độ bên trong suy nghĩ nhanh nhẹn, ngộ tính đề cao 1 Thành, năng lực học tập đề cao. Nhưng cử động lần này tiêu hao thần hồn, có hại Nguyên Thần.</Desc>
+      <Item.FabaoSuffix>Dịch,Thủy,Vụ,Yên,Ải</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_YanDaoGuo" sParam="Item">
+      <ThingName>Diễn Đạo Quả</ThingName>
+      <Desc>Ẩn chứa thiên kiếp chi tức kì lạ trái cây. Phục dụng có thể xem thiên đạo diễn biến chi diệu, đề cao mạnh đạo hạnh, cũng lấy thân hợp đạo, trên phạm vi lớn giảm xuống Thiên Khiển.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_QieDaoGuo" sParam="Item">
+      <ThingName>Thiết Đạo Quả</ThingName>
+      <Desc>Ẩn chứa thiên kiếp chi tức kì lạ trái cây. Phục dụng nhưng trộm thiên chi đạo, trên phạm vi lớn giảm xuống đạo hạnh, đồng thời bị thiên đạo kiêng kỵ, đề cao mạnh Thiên Khiển.</Desc>
+      <Item.FabaoSuffix>Châu,Hoàn,Cầu</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianDaoShenNian" sParam="Item">
+      <ThingName>Tiên Thức Thần Niệm</ThingName>
+      <Desc>Tiên nhân di cốt bên trong phân ra một sợi thần niệm, người tu hành có thể mượn trợ vật này tái tạo thể xác tinh thần. Trùng sinh lúc đến tiên nhân di biết bảo hộ, có thể bảo vệ lưu một phần nhỏ lĩnh hội không tiêu tan. Lần thứ nhất mượn nhờ vật này trùng sinh, tại thần niệm làm dịu, còn có thể đề cao một chút tiềm lực.</Desc>
+      <Item.FabaoSuffix>Phách,Hồn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianDaoXieNian" sParam="Item">
+      <ThingName>Tiên Thức Tà Niệm</ThingName>
+      <Desc>Phi thăng tiên nhân di cốt thông qua thiên địa linh căn mà phân ra một sợi tà niệm, người tu hành có thể mượn trợ vật này tái tạo thể xác tinh thần. Trùng sinh lúc đến tiên nhân di biết bảo hộ, có thể bảo vệ lưu đại bộ phận lĩnh hội, nhưng vật này sát tính rất nặng, lần thứ nhất mượn nhờ vật này trùng sinh, sẽ tiêu hao một chút tiềm lực.</Desc>
+      <Item.FabaoSuffix>Phách,Hồn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WinterWarm" sParam="Item">
+      <ThingName>Đông Trùng</ThingName>
+      <Desc>Đông trùng hạ thảo mùa đông thành thục hình thái, sau khi phục dụng nhưng chút ít đề cao chịu rét năng lực.</Desc>
+      <Item.FabaoSuffix>Trùng</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SummerHerb" sParam="Item">
+      <ThingName>Hạ Thảo</ThingName>
+      <Desc>Đông trùng hạ thảo mùa hè thành thục hình thái, sau khi phục dụng nhưng chút ít đề cao chịu nhiệt năng lực.</Desc>
+      <Item.FabaoSuffix>Thảo</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_God_ZhiNianJieJing" sParam="Item">
+      <ThingName>Chấp Niệm Kết Tinh</ThingName>
+      <Desc>Từ lòng người chấp niệm bên trong phân ra kết tinh, trong đó chứa mãnh liệt thất tình lục dục cùng tạp niệm trọc hơi thở, không biết có thể có làm được cái gì.</Desc>
+      <Item.FabaoSuffix>Tinh</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_God_JieHui" sParam="Item">
+      <ThingName>Kiếp Hôi</ThingName>
+      <Desc>Thân phụ Thiên Khiển người vẫn lạc sau sẽ phân ra kì lạ bột phấn, nghe đồn chính là thân chỗ phụ nghiệt nghiệp ngưng tụ mà thành.</Desc>
+      <Item.FabaoSuffix>Phấn</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

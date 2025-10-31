@@ -1,0 +1,169 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="DanFang_1">
+      <DisplayName>Chân Đan Yếu Lược</DisplayName>
+      <Desc>Ghi chép tu hành giới phổ biến đan dược phương pháp luyện chế trước tác.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Trúc Cơ Đan \n Hoàng Đình đan \n Hoàng nha đan \n Dùng thuốc lưu thông khí huyết đan \n Ngũ phương hóa tổn thương đan \n Quy nguyên tán \n Máu kiệt tán \n Vạn linh tán</EffectDesc>
+    </Text>
+    <Text Name="DanFang_2">
+      <DisplayName>Tục Thế Tiên Phương</DisplayName>
+      <Desc>Lưu truyền rộng rãi đan phương, ghi chép mấy loại luyện chế đơn giản, dược hiệu thực dụng đan dược luyện pháp.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Cực lạc đan \n Tích Cốc đan \n Uống khí đan \n Thanh Tâm Đan \n Tố thân đan \n Tráng thể đan</EffectDesc>
+    </Text>
+    <Text Name="DanFang_3">
+      <DisplayName>Ngũ Đế Dược Điển</DisplayName>
+      <Desc>Thượng cổ tiên nhân đối Ngũ Thánh thuốc dược tính nghiên cứu mà ra đời đan phương.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Canh Kim vạn hóa đan \n Bích Xuân đan \n Thiên Nhất nhận khí tán \n Lửa Chân Đan \n Định khôn đan \n Năm cực linh đan \n Máu đào màu vẽ</EffectDesc>
+    </Text>
+    <Text Name="DanFang_4">
+      <DisplayName>Thái Thượng Đan Kinh ( Tàn Thiên )</DisplayName>
+      <Desc>Truyền thừa từ thái thượng đan kinh, ghi chép nhiều loại trân quý đan dược phương pháp luyện chế.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Tử Dương đan \n Hoàng Đình đan \n Hoàng nha đan \n Máu kiệt tán</EffectDesc>
+    </Text>
+    <Text Name="DanFang_5">
+      <DisplayName>Tạo Hóa Linh Cảm Phương</DisplayName>
+      <Desc>Y Tiên tuyệt bút, nghe nói hắn tại hoàn thành này phương lúc, lúc này bị Thiên Khiển mà chết.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Tạo Hóa Thần Đan \n Tái tạo Kim Đan</EffectDesc>
+    </Text>
+    <Text Name="DanFang_6">
+      <DisplayName>Kim Cổ Mệnh Tập Chú</DisplayName>
+      <Desc>Tập hợp năm loại duyên thọ Tục Mệnh Đan phương bí sách.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Trường Sinh đan \n Huyền Tẫn kéo dài tính mạng tán \n Năm cực linh đan \n Tái tạo Kim Đan \n Tương lai tinh tú Hóa Kiếp đan</EffectDesc>
+    </Text>
+    <Text Name="DanFang_7">
+      <DisplayName>Tị Kiếp Tiên Phương</DisplayName>
+      <Desc>Trăng tròn núi tiên nhân trong động phủ không biết tên Tán Tiên lưu lại đan phương. Trong sách trang tên sách bên trên viết hắn tốn sức thiên tân vạn khổ tìm tới đan phương, lại chưa thể luyện thành, cuối cùng thọ nguyên sắp tới, chỉ có thể cưỡng ép độ kiếp, cuối cùng vẫn lạc sự tình.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Trường Sinh đan \n Càn Nguyên tị kiếp đan \n Chân Cương đan</EffectDesc>
+    </Text>
+    <Text Name="DanFang_8">
+      <DisplayName>Đoạt Thiên Thư</DisplayName>
+      <Desc>Thất truyền đã lâu kỳ thư, trong đó ghi chép mấy loại lấy mệnh Đoạt Thiên Cơ kỳ dược.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Thông thiên hoàn \n Nạp địa hoàn \n Dật tiên hoàn \n Minh thông hoàn \n Thần phù hộ hoàn \n Ngũ độc ngũ uẩn năm khí thần đan</EffectDesc>
+    </Text>
+    <Text Name="DanFang_9">
+      <DisplayName>Thông U Bí Truyện</DisplayName>
+      <Desc>Ghi chép lấy linh phách u phách thà phách làm thuốc dẫn, luyện chế đan dược bí truyền.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Tập được Đan phương: \n Thần khóc đan \n Thông Huyền Đan \n Ngưng phách đan \n Nhiên Hồn Đan [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="YouJi_1_2">
+      <DisplayName>Thần Châu Chí: Trung Nguyên Thiên</DisplayName>
+      <Desc>Thế gian lưu truyền địa lý đồ chí. Bản sách ghi chép Trung Nguyên chi địa tin tức.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Trung Nguyên - Ngũ hoa thôn \n Trung Nguyên - Lô khư thôn \n Trung Nguyên - Đỉnh bằng núi \n Trung Nguyên - Luyện đan phong \n Trung Nguyên - Vân Đài núi</EffectDesc>
+    </Text>
+    <Text Name="YouJi_1_3">
+      <DisplayName>Thần Châu Chí: Giang Ngạn Thiên</DisplayName>
+      <Desc>Thế gian lưu truyền địa lý đồ chí. Bản sách ghi chép đại giang ốc dã tin tức.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bờ sông ốc dã - Lư núi \n Bờ sông ốc dã - Quế Sơn \n Bờ sông ốc dã - Hàn Sơn trấn \n Bờ sông ốc dã - Đạo Hương thôn \n Bờ sông ốc dã - Lạc Hà trấn</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_1">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Nhất</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ nhất ghi chép Trung Nguyên nội địa lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Trung Nguyên - Vân Đài núi \n Trung Nguyên - Đỉnh bằng núi \n Trung Nguyên - Luyện đan phong \n Long Hổ sơn - Bay thác chảy \n Long Hổ sơn - Thần mộc rừng \n Năm sen núi - Thiên trì</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_2">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Nhị</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ hai ghi chép Thần Châu Tây Bắc lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Đại mạc - Huyễn cát nguyên \n Thiên cực phong - Phi Vân khe \n Thiên cực phong - Tuyệt Thiên quan \n Hắc Sơn - Chitoge rừng</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_3">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Tam</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ ba ghi chép tây cực dãy núi lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Côn Luân Sơn - Long mạch động quật \n Côn Luân Sơn - Đăng tiên đài \n Hãm không núi - Hang không đáy \n Bách Man Sơn - Vạn xà hố \n Bách Man Sơn - Ngàn thi động</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_4">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Tứ</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ tư ghi chép Thục Sơn lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Thục Sơn - Ngưng bích sườn núi \n Thục Sơn - Bay lôi động \n Thục Sơn - Ngọc tuyền động \n Thục Sơn - Kiếm Trủng \n Thục Sơn - Bữa ăn hà động</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_5">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Ngũ</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ năm ghi chép Cửu Hoa Sơn lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Cửu Hoa Sơn - Cửu Hoa thôn \n Cửu Hoa Sơn - Lặn Long Uyên \n Cửu Hoa Sơn - Phượng Tê sườn núi</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_6">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Lục</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ sáu ghi chép Nam Hoang rừng cây lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Nam Hoang rừng cây - Trùng cốc \n Nam Hoang rừng cây - Vạn cổ hoa đào chướng</EffectDesc>
+    </Text>
+    <Text Name="YouJi_2_7">
+      <DisplayName>Ngự Phong Tử Du Ký: Quyển Thất</DisplayName>
+      <Desc>Tán Tiên ngự phong tử yêu thích du lãm danh sơn Đại Xuyên, cuốn sách này chính là thân bút viết chi du ký. Quyển thứ bảy: Ghi chép hải ngoại lịch trình.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Đoàn tụ đảo - Ly Hận biển \n Đoàn tụ đảo - Độc Long Đàm</EffectDesc>
+    </Text>
+    <Text Name="YouJi_3">
+      <DisplayName>Sơn Đồ Hải Chí</DisplayName>
+      <Desc>Trứ danh chí quái văn tập, tập hợp ghi chép rất nhiều phàm nhân gặp phải tiên nhân cố sự, tại thế gian mười phần lưu hành.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Côn Luân Sơn - Đăng tiên đài \n Năm sen núi - Mộc Bạch Vũ rừng</EffectDesc>
+    </Text>
+    <Text Name="YouJi_4_1">
+      <DisplayName>Thập Di Lục: Thượng Sách</DisplayName>
+      <Desc>Truyền thuyết một vị tu hành giới tiền bối tiên nhân chỗ lấy, ghi chép một chút hiếm ai biết bí văn yếu địa.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Đan Hà Sơn - Đan hà tuyệt bích \n Đan Hà Sơn - Ngũ long ao \n Năm sen núi - Thiên trì</EffectDesc>
+    </Text>
+    <Text Name="YouJi_4_2">
+      <DisplayName>Thập Di Lục: Trung Sách</DisplayName>
+      <Desc>Truyền thuyết một vị tu hành giới tiền bối tiên nhân chỗ lấy, ghi chép một chút hiếm ai biết bí văn yếu địa.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Thục Sơn - Bay lôi động \n Thục Sơn - Bữa ăn hà động \n Thục Sơn - Ngọc tuyền động</EffectDesc>
+    </Text>
+    <Text Name="YouJi_4_3">
+      <DisplayName>Thập Di Lục: Hạ Sách</DisplayName>
+      <Desc>Truyền thuyết một vị tu hành giới tiền bối tiên nhân chỗ lấy, ghi chép một chút hiếm ai biết bí văn yếu địa.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Cửu Hoa Sơn - Phượng Tê sườn núi \n Cửu Hoa Sơn - Lặn Long Uyên \n Đoàn tụ đảo - Độc Long Đàm</EffectDesc>
+    </Text>
+    <Text Name="YouJi_5">
+      <DisplayName>Du Tiên Lục</DisplayName>
+      <Desc>Thượng cổ lưu truyền thần bí đồ sách, ghi chép một chút tại tiên nhân trong mắt đều chỉ có thể được xưng tụng truyền thuyết thượng cổ bí văn, là thật là giả sớm đã không thể khảo chứng.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bí cảnh - Long Đài \n Bí cảnh - Dị giới khe hở \n Bí cảnh - Thánh Điện di tích</EffectDesc>
+    </Text>
+    <Text Name="YouJi_6_1">
+      <DisplayName>Vân Cấp Bí Lục: Biên Hoang Thiên</DisplayName>
+      <Desc>Đạo môn tiền bối tiên nhân từ các loại trong điển tịch tìm kỳ văn dị sự, đem trích lục biên soạn mà thành sách. Quyển này ghi chép tà Đế Lăng, đại giang phát nguyên chờ mấy chỗ truyền thuyết.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Nam Hoang rừng cây - Tà Đế Lăng \n Bí cảnh - Đại giang chi nguyên</EffectDesc>
+    </Text>
+    <Text Name="YouJi_6_3">
+      <DisplayName>Vân Cấp Bí Lục: Tuyết Nguyên Thiên</DisplayName>
+      <Desc>Đạo môn tiền bối tiên nhân từ các loại trong điển tịch tìm kỳ văn dị sự, đem trích lục biên soạn mà thành sách. Quyển này ghi chép cực bắc chi địa tuyết lớn nguyên truyền thuyết.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Tuyết lớn nguyên - Trời xoắn ốc dụ \n Tuyết lớn nguyên - Tuyết phong nguyên</EffectDesc>
+    </Text>
+    <Text Name="YouJi_6_4">
+      <DisplayName>Vân Cấp Bí Lục: Đại Mạc Thiên</DisplayName>
+      <Desc>Đạo môn tiền bối tiên nhân từ các loại trong điển tịch tìm kỳ văn dị sự, đem trích lục biên soạn mà thành sách. Quyển này ghi chép đại mạc chỗ sâu bí sự.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Tây hoang đại mạc - Vạn Yêu Điện \n Tây hoang đại mạc - Lửa huyệt</EffectDesc>
+    </Text>
+    <Text Name="YaoGuai_Bible">
+      <DisplayName>Vạn Thú Thông Tâm Quyết</DisplayName>
+      <Desc>Bách Man Sơn thuần dưỡng hung thú bí pháp, phía trên ghi chép một chút độc môn mở ra dã thú linh trí đan dược.</Desc>
+      <EffectDesc>Tập được Đan phương: \n Khải trí đan \n Xuân Linh đan \n Hạ linh đan \n Thu linh đan \n Đông linh đan \n Thổ Linh đan \n Thần thông: Tạo hóa khí tức</EffectDesc>
+    </Text>
+    <Text Name="Emotion_Bible">
+      <DisplayName>Vạn Tượng Thông Tâm Quyết</DisplayName>
+      <Desc>Một vị nào đó tiên nhân đem tu hành trên đường các loại cảm xúc tình cảnh ghi chép ở trong đó, có thể để khác biệt thân động vật lâm kỳ cảnh.</Desc>
+      <EffectDesc>Tập được Thần thông: \n Thông tâm: Phẫn hận \n Thông tâm: Hỉ nhạc \n Thông tâm: Tưởng niệm \n Thông tâm: Sợ sợ \n Thông tâm: Sầu lo</EffectDesc>
+    </Text>
+    <Text Name="NanGongYiCe">
+      <DisplayName>Quần Tiên Lục: Quyển Nhất</DisplayName>
+      <Desc>Ghi chép tiền cổ chư vị tiên nhân sự tích sách, đã mất tích ngàn năm. Bản sách ghi chép chính là cổ tiên Nam Cung Hồng cùng cổ tiên Viên như tuyết hai vị tiên nhân truyền kỳ.\n Truyền thuyết Nam Cung Hồng chính là khí vận sở chung đứa con của số phận. Truyền thừa ngàn năm qua hấp dẫn vô số người tu hành kẻ trước ngã xuống, kẻ sau tiến lên, chạy theo như vịt.\n Cổ tiên Viên như tuyết thì là trở xuống phẩm chi tư nghịch thiên cải mệnh, cuối cùng thành đan nhất phẩm phi thăng thành tiên truyền kỳ tiên nhân.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bí cảnh - Quỳnh lâu Nam Cung biệt phủ \n Bí cảnh - Huyền Không động ngọc đẹp Tiên Phủ</EffectDesc>
+    </Text>
+    <Text Name="QunXianLu_2">
+      <DisplayName>Quần Tiên Lục: Quyển Nhị</DisplayName>
+      <Desc>Ghi chép tiền cổ chư vị tiên nhân sự tích sách, đã mất tích ngàn năm. Bản sách ghi chép chính là Thanh Liên tiên nhân lúc tuổi còn trẻ du lịch sự tích.\n Nghe đồn Thanh Liên tiên nhân chính là trên trời Thái Bạch tinh chuyển sinh, trời sinh chính là Canh Kim chi thể. Thành đạo trước đó từng tại Nam Hải ẩn cư mấy năm, sau đó trở về Thục Sơn, vu phi lôi động phi thăng. Cuối cùng ẩn cư chỗ mấy ngàn năm qua đều không người tìm được.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bí cảnh - Nam Hải Thanh Liên núi</EffectDesc>
+    </Text>
+    <Text Name="QunXianLu_3">
+      <DisplayName>Quần Tiên Lục: Quyển Tam</DisplayName>
+      <Desc>Ghi chép tiền cổ chư vị tiên nhân sự tích sách. Bản sách ghi chép chính là thiên cực lão tổ thành lập cực Thiên Cung sau du lịch nhân gian chuyện lý thú.\n Nghe đồn thiên cực lão tổ tại Bắc Cương tạo hóa vạn dặm cực Thiên Cung tiên cảnh, lưu lại cực Thiên Cung đạo thống sau liền biến hóa du lịch nhân gian, cũng âm thầm che chở cực Thiên Cung du lịch đệ tử, lưu lại rất nhiều truyền thuyết. Hậu thiên cực lão tổ mai danh ẩn tích, không gặp lại tiên tung.</Desc>
+      <EffectDesc>Thu hoạch được bí văn: \n Cổ thiên cực phù</EffectDesc>
+    </Text>
+    <Text Name="ShangGuYiWen_1">
+      <DisplayName>Thượng Cổ Bí Văn: Quyển Nhất</DisplayName>
+      <Desc>Ghi chép thượng cổ nghe đồn bí sách, bản sách ghi chép chính là Thượng Cổ Long tộc cấm địa Long Đài bí văn.\n Nghe đồn tích nhật long tộc tại Long Đài có giấu ngàn vạn bảo tàng, cũng thực hiện vô số cấm chế phong ấn. Bây giờ tuế nguyệt trôi qua, lại thêm ngàn năm linh triều xung kích, những cấm chế này phần lớn mất đi hiệu lực, không thiếu có người mạo hiểm nhập Long Đài cầu lấy cơ duyên.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bí cảnh - Long Đài</EffectDesc>
+    </Text>
+    <Text Name="ShangGuYiWen_2">
+      <DisplayName>Thượng Cổ Bí Văn: Quyển Nhị</DisplayName>
+      <Desc>Ghi chép thượng cổ nghe đồn bí sách, bản sách ghi chép chính là thượng cổ Tiên Ma chiến trường bí văn.\n Thượng Cổ thời đại thời kì cuối, tu hành giới dần dần sinh ra chính tà phân chia. Theo tranh chấp càng diễn càng liệt, Cổ tu sĩ tại Nam Hoang chi địa bộc phát quyết chiến. Trận chiến này tiếp tục hơn tháng, đánh thiên băng địa liệt, sinh linh đồ thán. Giữa thiên địa đạo âm dương nơi này băng liệt, vậy mà tại nhân gian hiển hóa ra Chúc Long chi chân hình. Chúc Long giận dữ, Lục Trầm biển thăng, Cửu Châu băng liệt, kết thúc Tiên Ma lần thứ nhất đại chiến. Đây cũng là bây giờ Nam Hoang chi địa tồn tại.</Desc>
+      <EffectDesc>Thu hoạch được địa điểm tin tức: \n Bí cảnh - Tiên Ma chiến trường</EffectDesc>
+    </Text>
+  </List>
+</Texts>

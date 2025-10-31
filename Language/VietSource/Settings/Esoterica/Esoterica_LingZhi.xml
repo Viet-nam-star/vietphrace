@@ -1,0 +1,54 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Esoterica_LingZhi_MiFa_Ling_Jin">
+      <DisplayName>Bản Nguyên Chân Pháp - Lang Gia Điển</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi linh tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Diện rộng hạ thấp đạo hạnh \n Lĩnh ngộ ngự kiếm chân ý, đột phá ngự kiếm kỹ năng cực hạn 5 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Ling_Mu">
+      <DisplayName>Bản Nguyên Chân Pháp - Khô Vinh Kinh</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi linh tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Diện rộng hạ thấp đạo hạnh \n Diện rộng hạ thấp thọ nguyên trôi qua tốc độ [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Ling_Shui">
+      <DisplayName>Bản Nguyên Chân Pháp - Thanh Liên Thư</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi linh tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Diện rộng hạ thấp đạo hạnh \n Trên diện rộng đề cao tinh nguyên chuyển hóa suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Ling_Huo">
+      <DisplayName>Bản Nguyên Chân Pháp - Minh Di Lục</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi linh tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Diện rộng hạ thấp đạo hạnh \n Lĩnh ngộ thuật pháp chân ý, đột phá thuật pháp kỹ năng cực hạn 5 Cấp.[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Ling_Tu">
+      <DisplayName>Bản Nguyên Chân Pháp - Uẩn Long Quyết</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi linh tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Diện rộng hạ thấp đạo hạnh \n Trên diện rộng đề cao uống khí hiệu suất [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Sha_Jin">
+      <DisplayName>Nghịch Nguyên Chân Pháp - Vô Vọng Tâm Ma Chú</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi sát tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thiên Khiển \n Trên diện rộng đề cao tiềm lực \n Thần thức đề cao 1 Lần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Sha_Mu">
+      <DisplayName>Nghịch Nguyên Chân Pháp - Đại Quá Kinh</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi sát tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thiên Khiển \n Lĩnh ngộ luyện khí chân ý, đột phá luyện khí kỹ năng cực hạn 5 Cấp.\n Căn cốt đề cao 1 Lần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Sha_Shui">
+      <DisplayName>Nghịch Nguyên Chân Pháp - Vị Tế Thất Tuyệt Thể</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi sát tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thiên Khiển \n Trên diện rộng đề cao đồ ăn tiêu hao tốc độ \n Mị lực đề cao 1 Lần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Sha_Huo">
+      <DisplayName>Nghịch Nguyên Chân Pháp - Cách Thiên Lục</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi sát tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thiên Khiển \n Lĩnh ngộ luyện đan chân ý, đột phá luyện đan kỹ năng cực hạn 5 Cấp.\n Ngộ tính đề cao đến 1 Lần [/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_LingZhi_MiFa_Sha_Tu">
+      <DisplayName>Nghịch Nguyên Chân Pháp - Phủ Cực Vô Cữu Thư</DisplayName>
+      <Desc>Lấy thiên địa linh căn chi sát tính làm môi giới, thăm dò Ngũ Hành đại đạo mà lĩnh ngộ bí điển. Cái gọi là đạo khả đạo, phi thường đạo, đây là người tu hành bản tôn trực diện đại đạo mà sinh ra cảm ngộ, cho nên rất khó truyền thụ người khác.</Desc>
+      <EffectDesc>[size=10][color=#D06508] Trên diện rộng đề cao Thiên Khiển \n Lĩnh ngộ hộ thể chân ý, đột phá hộ thể kỹ năng cực hạn 5 Cấp.\n Cơ duyên đề cao 1 Lần [/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

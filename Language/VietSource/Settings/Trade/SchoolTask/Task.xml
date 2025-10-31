@@ -1,0 +1,152 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="War1">
+      <DisplayName>Trảm Nghiệt Trừ Ác</DisplayName>
+      <Desc>{0} Có một vị đệ tử đi ra ngoài lịch luyện lúc lọt vào ác nhân chém giết, nhưng bọn hắn ra ngoài môn phái cân nhắc không cách nào xử lý, hi vọng có người có thể giúp bọn hắn báo một tiễn mối thù.</Desc>
+    </Text>
+    <Text Name="War2">
+      <DisplayName>Túc Thanh Gian Điệp</DisplayName>
+      <Desc>{0} Phát hiện nó môn hạ có một đệ tử nhưng thật ra là gián điệp, nhưng trở ngại môn phái sự vụ không cách nào tự hành xử lý. Bọn hắn kỳ vọng có người có thể đi đem quét sạch.</Desc>
+    </Text>
+    <Text Name="War3">
+      <DisplayName>Thanh Trừ Bạn Đồ</DisplayName>
+      <Desc>{0} Có một vị đệ tử trái với giới luật, bên ngoài chạy trốn. Bọn hắn hi vọng người hữu duyên có thể giúp bọn hắn giải quyết vấn đề này.</Desc>
+    </Text>
+    <Text Name="Rest1">
+      <DisplayName>Y Trị Đệ Tử</DisplayName>
+      <Desc>{0} Một cao cấp đệ tử thân thụ thổ loại hình trọng thương, môn phái trên dưới lại tìm không thấy nhưng trị liệu đan dược, nhu cầu cấp bách nhân nghĩa chi sĩ trợ giúp.</Desc>
+    </Text>
+    <Text Name="Rest2">
+      <DisplayName>Y Trị Đệ Tử</DisplayName>
+      <Desc>{0} Một cao cấp đệ tử thân thụ mộc loại hình trọng thương, môn phái trên dưới lại tìm không thấy nhưng trị liệu đan dược, nhu cầu cấp bách nhân nghĩa chi sĩ trợ giúp.</Desc>
+    </Text>
+    <Text Name="Rest3">
+      <DisplayName>Y Trị Đệ Tử</DisplayName>
+      <Desc>{0} Một cao cấp đệ tử thân thụ hỏa loại hình trọng thương, môn phái trên dưới lại tìm không thấy nhưng trị liệu đan dược, nhu cầu cấp bách nhân nghĩa chi sĩ trợ giúp.</Desc>
+    </Text>
+    <Text Name="Rest4">
+      <DisplayName>Y Trị Đệ Tử</DisplayName>
+      <Desc>{0} Một cao cấp đệ tử thân thụ kim loại hình trọng thương, môn phái trên dưới lại tìm không thấy nhưng trị liệu đan dược, nhu cầu cấp bách nhân nghĩa chi sĩ trợ giúp.</Desc>
+    </Text>
+    <Text Name="Rest5">
+      <DisplayName>Y Trị Đệ Tử</DisplayName>
+      <Desc>{0} Một cao cấp đệ tử thân thụ thủy loại hình trọng thương, môn phái trên dưới lại tìm không thấy nhưng trị liệu đan dược, nhu cầu cấp bách nhân nghĩa chi sĩ trợ giúp.</Desc>
+    </Text>
+    <Text Name="Rest6">
+      <DisplayName>Y Trị Trường Lão</DisplayName>
+      <Desc>{0} Một trưởng lão bị thương thật nặng, phổ thông đan dược không cách nào trị liệu, cần tại đại lượng Thủy thuộc tính linh khí cùng đi tiếp tục vận công mới có thể khôi phục. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest7">
+      <DisplayName>Y Trị Trường Lão</DisplayName>
+      <Desc>{0} Một trưởng lão bị thương thật nặng, phổ thông đan dược không cách nào trị liệu, cần tại đại lượng Hỏa thuộc tính linh khí cùng đi tiếp tục vận công mới có thể khôi phục. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest8">
+      <DisplayName>Y Trị Trường Lão</DisplayName>
+      <Desc>{0} Một trưởng lão bị thương thật nặng, phổ thông đan dược không cách nào trị liệu, cần tại đại lượng Kim thuộc tính linh khí cùng đi tiếp tục vận công mới có thể khôi phục. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest9">
+      <DisplayName>Y Trị Trường Lão</DisplayName>
+      <Desc>{0} Một trưởng lão đột bị thương thật nặng, phổ thông đan dược không cách nào trị liệu, cần tại đại lượng Mộc thuộc tính linh khí cùng đi tiếp tục vận công mới có thể khôi phục. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest10">
+      <DisplayName>Y Trị Trường Lão</DisplayName>
+      <Desc>{0} Một trưởng lão đột bị thương thật nặng, phổ thông đan dược không cách nào trị liệu, cần tại đại lượng Thổ thuộc tính linh khí cùng đi tiếp tục vận công mới có thể khôi phục. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest11">
+      <DisplayName>Diên Hoãn Thiên Kiếp</DisplayName>
+      <Desc>{0} Một trưởng lão có chuyện quan trọng muốn làm, bất đắc dĩ thiên kiếp sắp tới, muốn tìm môn phái khác đòi hỏi lại trở ngại mặt mũi. Nếu có người hữu duyên thân xuất viện thủ, có thể được thâm tạ.</Desc>
+    </Text>
+    <Text Name="Rest12">
+      <DisplayName>Diên Hoãn Thiên Kiếp</DisplayName>
+      <Desc>{0} Một trưởng lão tu vi vẫn đợi tinh tiến, nhưng thiên kiếp sắp đến, nhu cầu cấp bách duyên thọ tị kiếp đan dược.</Desc>
+    </Text>
+    <Text Name="Rest13">
+      <DisplayName>Đại Hạn Tương Chí</DisplayName>
+      <Desc>{0} Một vị cao cấp đệ tử bởi vì thế gian sự vụ tiêu hao không ít thọ nguyên, đại nạn sắp tới. Nhu cầu cấp bách một viên duyên thọ đan dược, nhưng trong môn phái vậy mà một viên cũng không dư thừa.</Desc>
+    </Text>
+    <Text Name="Rest14">
+      <DisplayName>Đại Hạn Tương Chí</DisplayName>
+      <Desc>{0} Một vị trưởng lão bởi vì thế gian sự vụ tiêu hao không ít thọ nguyên, đại nạn sắp tới, không cam tâm như vậy vào luân hồi, hướng rộng rãi Tiên gia xin giúp đỡ.</Desc>
+    </Text>
+    <Text Name="Rest15">
+      <DisplayName>Bình Cảnh Đột Phá</DisplayName>
+      <Desc>{0} Một trưởng lão đột phá bình cảnh quá trình bên trong, Thủy thuộc tính linh khí đột nhiên tiêu tán, trong môn phái lại không có thiên địa linh căn có thể dùng. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest16">
+      <DisplayName>Bình Cảnh Đột Phá</DisplayName>
+      <Desc>{0} Một trưởng lão đột phá bình cảnh quá trình bên trong, Hỏa thuộc tính linh khí đột nhiên tiêu tán, trong môn phái lại không có thiên địa linh căn có thể dùng. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest17">
+      <DisplayName>Bình Cảnh Đột Phá</DisplayName>
+      <Desc>{0} Một trưởng lão đột phá bình cảnh quá trình bên trong, Kim thuộc tính linh khí đột nhiên tiêu tán, trong môn phái lại không có thiên địa linh căn có thể dùng. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest18">
+      <DisplayName>Bình Cảnh Đột Phá</DisplayName>
+      <Desc>{0} Một trưởng lão đột phá bình cảnh quá trình bên trong, Mộc thuộc tính linh khí đột nhiên tiêu tán, trong môn phái lại không có thiên địa linh căn có thể dùng. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Rest19">
+      <DisplayName>Bình Cảnh Đột Phá</DisplayName>
+      <Desc>{0} Một trưởng lão đột phá bình cảnh quá trình bên trong, Thổ thuộc tính linh khí đột nhiên tiêu tán, trong môn phái lại không có thiên địa linh căn có thể dùng. Như có đem tặng, tất vô cùng cảm kích.</Desc>
+    </Text>
+    <Text Name="Build1">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Kiến thiết kỳ quan quá trình bên trong, bởi vì tính toán sơ hở thiếu khuyết mấu chốt vật liệu cột trụ trời, sắp thất bại trong gang tấc. Như có người tặng cùng, chắc chắn thu hoạch được thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build2">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Kiến thiết kỳ quan quá trình bên trong, bởi vì tính toán sơ hở thiếu khuyết mấu chốt vật liệu tinh tủy, sắp thất bại trong gang tấc. Như có người tặng cùng, chắc chắn thu hoạch được thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build3">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Muốn kiến tạo mới môn sảnh, nhưng thạch tủy vậy mà không đủ dùng. Như có nhân hỏa bên trong đưa than, thì có thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build4">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Chuẩn bị kiến thiết mới bể tắm, đáng tiếc mã não có hạn. Hi vọng các đại môn phái có thể thân xuất viện thủ.</Desc>
+    </Text>
+    <Text Name="Build5">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Cần đại lượng lửa mỏ đồng đến kiến thiết đan lô, nhưng trong lúc nhất thời, môn phái trên dưới thế mà đều không thể thỏa mãn nhu cầu.</Desc>
+    </Text>
+    <Text Name="Build6">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Cần đại lượng hàn tinh mỏ đến kiến thiết đan lô, nhưng trong lúc nhất thời, môn phái trên dưới thế mà đều không thể thỏa mãn nhu cầu.</Desc>
+    </Text>
+    <Text Name="Build7">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Ngay tại tu sửa đại điện, nhà kho đột phát đại hỏa, tồn kho tơ vàng linh mộc đều hóa thành tro tàn, nhưng đại điện lại không thể đình chỉ sửa chữa. Nhìn người hữu duyên đem tặng.</Desc>
+    </Text>
+    <Text Name="Build8">
+      <DisplayName>Môn Phái Kiến Thiết</DisplayName>
+      <Desc>{0} Cần xây dựng thêm thiện phòng, nhưng mà môn phái bên trong vật liệu gỗ bởi vì xử lý bất đương, bị trùng kiết ăn mòn. Nhìn người hữu duyên đem tặng.</Desc>
+    </Text>
+    <Text Name="Build9">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Sơn môn đột nhiên sụp đổ, nhu cầu cấp bách cột trụ trời chữa trị, nếu không mất hết mặt mũi. Như có người tặng cùng, chắc chắn thu hoạch được thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build10">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Tôi luyện pháp bảo quá trình bên trong, bởi vì nhất thời sơ sẩy, pháp bảo tổn hại, nhu cầu cấp bách tinh tủy mới có thể chữa trị. Như có người tặng cùng, chắc chắn thu hoạch được thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build11">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Nền tảng có hại, cần đại lượng thạch tủy bổ khuyết khe hở. Như có nhân hỏa bên trong đưa than, thì có thâm tạ.</Desc>
+    </Text>
+    <Text Name="Build12">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Cần đại lượng mã não chế tạo pho tượng, nhưng môn phái trên dưới cũng vô tồn lượng. Hi vọng các đại môn phái có thể thân xuất viện thủ.</Desc>
+    </Text>
+    <Text Name="Build13">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Cần kiến tạo nhiệt độ cao gian phòng dùng cho tu hành độ kiếp, nhưng môn phái bên trong có thể dùng lửa mỏ đồng thạch lác đác không có mấy. Nhìn người hữu duyên tương trợ.</Desc>
+    </Text>
+    <Text Name="Build14">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Cần kiến tạo cực hàn gian phòng dùng cho tu hành độ kiếp, nhưng môn phái bên trong có thể dùng hàn tinh khoáng thạch lác đác không có mấy. Nhìn người hữu duyên tương trợ.</Desc>
+    </Text>
+    <Text Name="Build15">
+      <DisplayName>Tư Nguyên Khuyết Phạp</DisplayName>
+      <Desc>{0} Muốn xâm nhập tìm tòi nghiên cứu Phù tu, cần đại lượng chu sa vẽ các loại thần phù, nhưng môn phái bên trong cũng không vật này trữ hàng. Như có người đem tặng, tất cảm kích vạn phần.</Desc>
+    </Text>
+  </List>
+</Texts>

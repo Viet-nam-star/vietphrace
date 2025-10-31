@@ -1,0 +1,18 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Wolf_1">
+      <Prefix>Cấp linh chi</Prefix>
+      <Suffix>Vẫn</Suffix>
+      <Desc>Lang yêu thiên phú bí thể, có thể trên diện rộng đề cao thôn phệ lúc tinh hoa thu hoạch tỉ lệ, nhưng là tinh hoa thu hoạch số lượng sẽ đại lượng giảm xuống.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa tỉ lệ \n Đại lượng giảm xuống Luyện Thể giả thôn phệ vật phẩm thu hoạch được tinh hoa số lượng</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Wolf_2">
+      <Prefix>Hoang hồn chi</Prefix>
+      <Suffix>Thể</Suffix>
+      <Desc>Lang yêu thiên phú bí thể, tu thành này thuật, nhưng trên diện rộng đề cao cường độ thân thể, cũng không sợ đau đớn.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đại lượng đề cao Luyện Thể giả cường độ thân thể \n Đại lượng đề cao Luyện Thể giả đau đớn nhẫn nại</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

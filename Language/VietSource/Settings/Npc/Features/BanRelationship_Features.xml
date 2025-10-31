@@ -1,0 +1,16 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BanSpouse">
+      <DisplayName>Vô Phối Ngẫu</DisplayName>
+    </Text>
+    <Text Name="BanParents">
+      <DisplayName>Vô Phụ Mẫu</DisplayName>
+    </Text>
+    <Text Name="BanChild">
+      <DisplayName>Vô Tử Nữ</DisplayName>
+    </Text>
+    <Text Name="BanLove">
+      <DisplayName>Chuyên Tình</DisplayName>
+    </Text>
+  </List>
+</Texts>

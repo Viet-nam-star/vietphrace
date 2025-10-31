@@ -1,0 +1,57 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="RockBase" sParam="Item">
+      <Item.FabaoSuffix>Thạch,Ấn,Bi,Giác,Khuê,Khuyết,Trấn</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BrownRock" sParam="Item">
+      <ThingName>Tông Thạch</ThingName>
+      <Desc>Màu nâu nham thạch, mười phần phổ biến.</Desc>
+      <Item.BeMaterial.NamePrefix>Tông Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_GrayRock" sParam="Item">
+      <ThingName>Hôi Thạch</ThingName>
+      <Desc>Màu xám nham thạch, mười phần phổ biến.</Desc>
+      <Item.BeMaterial.NamePrefix>Hôi Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_Marble" sParam="Item">
+      <ThingName>Đại Lý Thạch</ThingName>
+      <Desc>Đá cẩm thạch, phổ biến vật liệu đá, hoa văn tương đối mỹ quan.</Desc>
+      <Item.BeMaterial.NamePrefix>Đại Lý Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_Jade" sParam="Item">
+      <ThingName>Ngọc Thạch</ThingName>
+      <Desc>Chất mảnh mà tảng đá cứng rắn, có quang trạch, hơi trong suốt, mười phần mỹ quan mà giàu có linh tính.</Desc>
+      <Item.BeMaterial.NamePrefix>Ngọc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_JadeEssence" sParam="Item">
+      <ThingName>Ngọc Tủy</ThingName>
+      <Desc>Ngọc thạch tinh hoa, chất nhẹ mà nhẵn bóng, mỹ lệ phi thường, thường dùng tới làm cấp cao vật phẩm trang sức, cũng có thể làm thuốc.</Desc>
+      <Item.BeMaterial.NamePrefix>Ngọc Tủy</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_StoneEssence" sParam="Item">
+      <ThingName>Thạch Tủy</ThingName>
+      <Desc>Tảng đá tinh hoa, nhẹ nhàng mà cứng rắn, có thể dùng để làm thuốc.</Desc>
+      <Item.BeMaterial.NamePrefix>Thạch Tủy</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SkyStone" sParam="Item">
+      <ThingName>Thiên Trụ Thạch</ThingName>
+      <Desc>Hiếm thấy nham thạch, truyền thuyết là trụ trời phía trên đào móc ra hòn đá, ẩn chứa bàng bạc Thổ thuộc tính linh khí.</Desc>
+      <Item.BeMaterial.NamePrefix>Thiên Trụ Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_ExtremeJade" sParam="Item">
+      <ThingName>Thiên Lăng Thần Ngọc</ThingName>
+      <Desc>Tu hành giới chạy theo như vịt trân bảo, thiên nhiên hiện ra trụ trạng kết tinh, có siêu quần linh khí thích ứng tính.</Desc>
+      <Item.BeMaterial.NamePrefix>Thiên Lăng Ngọc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingStone" sParam="Item">
+      <ThingName>Linh Thạch</ThingName>
+      <Desc>Linh khí cao độ ngưng tụ mà thành thể rắn, có thể phục dụng khôi phục 500 Điểm linh khí, cũng tại một đoạn thời gian tăng cường đối với linh khí thân hòa.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Thạch</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingCrystal" sParam="Item">
+      <ThingName>Linh Tinh</ThingName>
+      <Desc>Linh khí cao độ ngưng tụ mà thành kết tinh, có thể phục dụng khôi phục 20000 Điểm linh khí, cũng tại một đoạn thời gian trên diện rộng tăng cường đối với linh khí thân hòa.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Tinh</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

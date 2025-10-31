@@ -1,0 +1,53 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="TreePoplar" sParam="Plant">
+      <ThingName>Dương Thụ</ThingName>
+      <Desc>Sinh trưởng cấp tốc cây cối, chất gỗ tinh tế ổn định, là chất lượng tốt vật liệu gỗ nơi phát ra.</Desc>
+    </Text>
+    <Text Name="TreePine" sParam="Plant">
+      <ThingName>Tùng Thụ</ThingName>
+      <Desc>Sinh trưởng chậm chạp cây cối, bề ngoài hình thẳng tắp, chất gỗ cứng rắn.</Desc>
+    </Text>
+    <Text Name="TreePine_Big" sParam="Plant">
+      <ThingName>Cự Tùng Thụ</ThingName>
+      <Desc>Năm cực cao cây tùng.</Desc>
+    </Text>
+    <Text Name="TreePear" sParam="Plant">
+      <ThingName>Lê Thụ</ThingName>
+      <Desc>Phổ biến cây ăn quả, chất gỗ tinh tế nhưng không kiên nhẫn ăn mòn, lại sản lượng rất nhỏ.</Desc>
+    </Text>
+    <Text Name="TreeGinkgo" sParam="Plant">
+      <ThingName>Ngân Hạnh Thụ</ThingName>
+      <Desc>Một loại sinh trưởng chậm chạp cây cao, có linh tính, trái cây nhưng đỡ đói, lại có không ít dược dụng giá trị.</Desc>
+    </Text>
+    <Text Name="TreeGinkgo_Big" sParam="Plant">
+      <ThingName>Cự Ngân Hạnh</ThingName>
+      <Desc>Lên năm già ngân hạnh, to lớn mà tràn ngập linh khí.</Desc>
+    </Text>
+    <Text Name="TreeGinkgo_Dead" sParam="Plant">
+      <ThingName>Khô Ngô Đồng</ThingName>
+      <Desc>Đã chết héo cây ngô đồng, y nguyên dị thường cao lớn.</Desc>
+    </Text>
+    <Text Name="PintuBase" sParam="Plant">
+      <ThingName>Bính Đồ Chuyên Dụng</ThingName>
+    </Text>
+    <Text Name="TreePeach" sParam="Plant">
+      <ThingName>Đào Thụ</ThingName>
+      <Desc>Cây hoa đào.</Desc>
+      <StoryBnts.0.Name>Thải Dạng</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử thu thập nên cảnh vật hàng mẫu</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="TreeJade" sParam="Plant">
+      <ThingName>Ngọc Thụ</ThingName>
+      <Desc>Ngọc thụ.</Desc>
+      <StoryBnts.0.Name>Thải Dạng</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử thu thập nên cảnh vật hàng mẫu</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="TreeBone" sParam="Plant">
+      <ThingName>Sát Thần Mộc</ThingName>
+      <Desc>Sát Thần mộc.</Desc>
+      <StoryBnts.0.Name>Thải Dạng</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Nếm thử thu thập nên cảnh vật hàng mẫu</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

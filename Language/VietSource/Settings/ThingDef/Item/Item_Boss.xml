@@ -1,0 +1,133 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Boss_Jiaowangci" sParam="Item">
+      <ThingName>Giao Vương Thứ</ThingName>
+    </Text>
+    <Text Name="Item_Boss_Fenghuangneidan" sParam="Item">
+      <ThingName>Phượng Hoàng Nội Đan</ThingName>
+    </Text>
+    <Text Name="Item_Boss_Fenghuanghuoyu" sParam="Item">
+      <ThingName>Phượng Hoàng Hỏa Vũ</ThingName>
+    </Text>
+    <Text Name="Item_BossFeng_HuoYu" sParam="Item">
+      <ThingName>Sí Liệt Đích Hỏa Vũ</ThingName>
+      <Desc>Một chi kì lạ lông vũ, mặc dù xúc tu nhiệt độ không cao, nhưng tiếp tục tản ra nhiệt độ, có thể đề cao mạnh gian phòng chờ bịt kín trong không gian nhiệt độ. Ngoại trừ có khá mạnh tụ linh hiệu quả, tựa hồ không có gì cái khác tác dụng.</Desc>
+      <Item.FabaoSuffix>Vũ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_GangYu" sParam="Item">
+      <ThingName>Hung Phượng Đích Cương Vũ</ThingName>
+      <Desc>Hung phượng trên thân hoàn chỉnh lông vũ, nhiệt lực hoàn toàn nội liễm, sắc bén mà cứng rắn. Đeo có thể khiến người không sợ giá lạnh, khí huyết lưu chuyển tăng tốc, gia tốc đồ ăn tiêu hao.</Desc>
+      <Item.FabaoSuffix>Vũ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_TouYu" sParam="Item">
+      <ThingName>Hung Phượng Đích Tẫn Diệt Vũ</ThingName>
+      <Desc>Hung phượng đỉnh đầu thiêu đốt lên không dập tắt lửa diễm hoa lệ lông vũ, là hung phượng tinh hoa ngưng tụ. Hung hoàng am hiểu ngự pháp chi đạo, đeo vật này có thể mượn hung hoàng chi lực, đột phá thuật pháp kỹ năng cực hạn 3 Cấp.</Desc>
+      <Item.FabaoSuffix>Vũ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_WeiYu" sParam="Item">
+      <ThingName>Hung Phượng Đích Tế Thiên Vũ</ThingName>
+      <Desc>Hung phượng to lớn lông đuôi, trên đó quang diễm lưu chuyển, nhưng lại xúc tu ôn nhuận, chưa phát giác nóng bức, mười phần thần kỳ. Lấy thủ pháp đặc biệt xử lý sau, hẳn là sẽ có đặc biệt diệu dụng.</Desc>
+      <Item.FabaoSuffix>Vũ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_Gu" sParam="Item">
+      <ThingName>Hung Phượng Đích Kiên Không Cốt</ThingName>
+      <Desc>Hung phượng hai cánh bên trên rỗng ruột xương cốt, dị thường cứng rắn, lại mảy may không cảm giác được trọng lượng. Lấy thủ pháp đặc biệt xử lý sau, hẳn là sẽ có đặc biệt diệu dụng.</Desc>
+      <Item.FabaoSuffix>Vũ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_HongYu" sParam="Item">
+      <ThingName>Hung Phượng Đích Chân Diễm Ngọc</ThingName>
+      <Desc>Hung phượng lực lượng nguồn suối, trong đó ký túc lấy hung phượng Nguyên Thần. Như lấy Nguyên Thần câu thông, có lẽ có thể lĩnh ngộ được một chút tin tức hữu dụng. Đeo vật này có thể mượn nhờ hung phượng Nguyên Thần chi lực, giảm bớt 10% Hỏa hành tổn thương.</Desc>
+      <Item.FabaoSuffix>Ngọc</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ từ đó thu hoạch một chút hữu hiệu tin tức.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BossFeng_Meat" sParam="Item">
+      <ThingName>Hung Phượng Đích Huyết Nhục</ThingName>
+      <Desc>Hung phượng tinh hoa nhất huyết nhục, phục dụng có thể từ trên căn bản bổ sung linh khí cực đại nhất 25 Điểm, cũng kéo dài tuổi thọ 10 Năm. Theo phục dụng số lần đề cao, hiệu quả sẽ dần dần giảm xuống.</Desc>
+      <Item.FabaoSuffix>Nhục</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_DragonScale" sParam="Item">
+      <ThingName>Thoát Lạc Đích Long Lân</ThingName>
+      <Desc>Trên thân rồng tróc ra lân phiến, ngoại trừ có khá mạnh tụ linh hiệu quả, đã đã mất đi đại bộ phận thần hiệu.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossLong_Jiao" sParam="Item">
+      <ThingName>Giao Long Đích Thiên Giác</ThingName>
+      <Desc>Giao long đỉnh đầu sừng, chính là giao long tinh hoa chi ngưng tụ. Giao long am hiểu ngự khí chi đạo, đeo vật này có thể mượn giao long chi lực, đột phá ngự kiếm kỹ năng cực hạn 3 Cấp.</Desc>
+      <Item.FabaoSuffix>Thứ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossLong_Zhua" sParam="Item">
+      <ThingName>Giao Long Đích La Sát Trảo</ThingName>
+      <Desc>Giao long móng nhọn, giàu có phong duệ chi khí, không gì không phá. Lấy thủ pháp đặc biệt xử lý sau, hẳn là sẽ có đặc biệt diệu dụng.</Desc>
+      <Item.FabaoSuffix>Thứ</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossLong_Lin" sParam="Item">
+      <ThingName>Giao Long Đích Huyền Lân</ThingName>
+      <Desc>Giao long trên thân hoàn chỉnh lân phiến, không thể phá vỡ. Đeo có thể chống đỡ ngự linh khí tổn thương.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossLong_NiLin" sParam="Item">
+      <ThingName>Giao Long Đích Nghịch Lân</ThingName>
+      <Desc>Giao long lực lượng nguồn suối, trong đó ký túc lấy giao long Nguyên Thần. Như lấy Nguyên Thần câu thông, có lẽ có thể lĩnh ngộ được một chút tin tức hữu dụng. Đeo vật này có thể mượn nhờ giao long Nguyên Thần chi lực, giảm bớt 10% Thủy hành tổn thương.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ từ đó thu hoạch một chút hữu hiệu tin tức.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BossLong_Jing" sParam="Item">
+      <ThingName>Giao Long Đích Băng Thiên Cân</ThingName>
+      <Desc>Giao long phần đuôi cứng rắn nhất gân lạc, có tuyệt hảo linh khí đạo tính. Lấy thủ pháp đặc biệt xử lý sau, hẳn là sẽ có đặc biệt diệu dụng.</Desc>
+      <Item.FabaoSuffix>Cân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossLong_Meat" sParam="Item">
+      <ThingName>Giao Long Đích Huyết Nhục</ThingName>
+      <Desc>Giao long tinh hoa nhất huyết nhục, phục dụng có thể từ trên căn bản bổ sung linh khí cực đại nhất 25 Điểm, cũng kéo dài tuổi thọ 10 Năm. Theo phục dụng số lần đề cao, hiệu quả sẽ dần dần giảm xuống.</Desc>
+      <Item.FabaoSuffix>Nhục</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossZhuLong_BaiLin" sParam="Item">
+      <ThingName>Khiết Bạch Đích Đại Lân</ThingName>
+      <Desc>Chúc Long trên thân khiết bạch long vảy.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossZhuLong_HeiLin" sParam="Item">
+      <ThingName>Tất Hắc Đích Đại Lân</ThingName>
+      <Desc>Chúc Long trên thân đen nhánh vảy rồng.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossZhuLong_Eye" sParam="Item">
+      <ThingName>Âm Dương Chi Kết Tinh</ThingName>
+      <Desc>Chúc Long trong hai mắt ngưng tụ hai màu đen trắng hỗn tạp trong suốt kết tinh, xuyên thấu qua kết tinh phảng phất có thể nhìn thấy đạo âm dương biến ảo huyền bí. Lấy thủ pháp đặc biệt xử lý sau, hẳn là sẽ có đặc biệt diệu dụng.</Desc>
+      <Item.FabaoSuffix>Tinh</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossZhuLong_TianLin" sParam="Item">
+      <ThingName>Chúc Long Đích Thiên Lân</ThingName>
+      <Desc>Chúc Long mi tâm kỳ hình lân phiến, là Chúc Long tinh hoa ngưng tụ. Chúc Long hóa âm dương mà ngự Ngũ Hành, đeo vật này có thể mượn Chúc Long chi lực, đột phá hộ thuẫn kỹ năng cực hạn 3 Cấp.</Desc>
+      <Item.FabaoSuffix>Lân</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossZhuLong_LongYu" sParam="Item">
+      <ThingName>Hỗn Độn Đích Long Ngọc</ThingName>
+      <Desc>Chúc Long lực lượng nguồn suối, trong đó ký túc lấy một sợi lưu lại Chúc Long Nguyên Thần. Như lấy Nguyên Thần câu thông, có lẽ có thể lĩnh ngộ được một chút tin tức hữu dụng. Đeo vật này có thể mượn nhờ Chúc Long Nguyên Thần chi lực, giảm bớt 5% Ngũ Hành tổn thương.</Desc>
+      <Item.FabaoSuffix>Ngọc</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tham Ngộ</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Ý đồ từ đó thu hoạch một chút hữu hiệu tin tức.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BossZhuLong_Meat" sParam="Item">
+      <ThingName>Nguyên Sơ Huyết Nhục</ThingName>
+      <Desc>Chúc Long trên thân huyết nhục, bị âm dương xâm nhiễm chia tay cỗ diệu dụng. Phục dụng có thể giảm xuống đạo hạnh 2 Điểm, cũng kéo dài tuổi thọ 10 Năm. Theo phục dụng số lần đề cao, hiệu quả sẽ dần dần giảm xuống.</Desc>
+      <Item.FabaoSuffix>Nhục</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BossFeng_FengYin" sParam="Item">
+      <ThingName>Phượng Văn Cổ Ngọc</ThingName>
+      <Desc>Tòng long đài bảo tàng bên trong tìm tới một viên cổ ngọc, tựa hồ là một bộ vật phẩm bên trong một kiện.</Desc>
+      <Item.FabaoSuffix>Ngọc</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tra Khán</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Xem xét phượng văn cổ ngọc.</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BossZhuLong_FengYin" sParam="Item">
+      <ThingName>Hắc Bạch Sắc Đích Cổ Ngọc</ThingName>
+      <Desc>Từ Tiên Ma trong chiến trường tìm kiếm kì lạ khối ngọc, trong đó âm dương lập loè, tựa hồ dựng dục cái gì.</Desc>
+      <Item.FabaoSuffix>Ngọc</Item.FabaoSuffix>
+      <StoryBnts.0.Name>Tra Khán</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>Xem xét màu trắng đen cổ ngọc.</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

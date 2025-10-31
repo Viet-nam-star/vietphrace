@@ -1,0 +1,348 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="TwoRandom">
+      <DisplayName>Thiên Nhai Luân Lạc</DisplayName>
+      <Desc>Đang chạy ra trên đường tới, có hai tên ngươi không quá quen đồng môn đệ tử thỉnh cầu gia nhập các ngươi.</Desc>
+    </Text>
+    <Text Name="Coma50">
+      <DisplayName>Trạch Tâm Nhân Hậu</DisplayName>
+      <Desc>Đang chạy ra trên đường tới, một trọng thương đồng môn đệ tử thỉnh cầu các ngươi mau cứu hắn, mang lên hắn cùng đi.</Desc>
+    </Text>
+    <Text Name="Thunder100">
+      <DisplayName>Nhất Thị Đồng Nhân</DisplayName>
+      <Desc>Đang chạy ra trên đường tới, một con phía sau núi bên trên biến hóa yêu tộc thỉnh cầu ngươi mang lên hắn cùng một chỗ đào vong. Hắn một trăm ngày sau liền đứng trước Hóa Hình Thiên Kiếp.</Desc>
+    </Text>
+    <Text Name="HardLeave">
+      <DisplayName>Gian Nan Đào Ly</DisplayName>
+      <Desc>Chạy nạn quá trình bên trong, sẽ có mấy không thể chọn lựa lạ lẫm đồng môn thỉnh cầu gia nhập đội ngũ của các ngươi.</Desc>
+    </Text>
+    <Text Name="HotSummer">
+      <DisplayName>Khốc Thử</DisplayName>
+      <Desc>Nơi đây thời tiết dị thường, mùa hè càng thêm nóng bức.</Desc>
+    </Text>
+    <Text Name="ColdWinter">
+      <DisplayName>Hàn Đông</DisplayName>
+      <Desc>Nơi đây thời tiết dị thường, mùa đông càng thêm rét lạnh.</Desc>
+    </Text>
+    <Text Name="OffensiveThunder">
+      <DisplayName>Cuồng Lôi</DisplayName>
+      <Desc>Nơi đây địa lý dị thường, một khi phát sinh lôi điện, liền sẽ đặc biệt mãnh liệt, lại càng dễ đánh trúng người.</Desc>
+    </Text>
+    <Text Name="HardNature">
+      <DisplayName>Ác Liệt Hoàn Cảnh</DisplayName>
+      <Desc>Nơi đây môi trường tự nhiên càng thêm ác liệt.</Desc>
+    </Text>
+    <Text Name="MoreYaoShou2">
+      <DisplayName>Sơ Thủy Tăng Gia 1 Chích Yêu Thú</DisplayName>
+      <Desc>Ban đầu gia tăng 1 Con yêu thú.</Desc>
+    </Text>
+    <Text Name="MoreYaoShou3">
+      <DisplayName>Sơ Thủy Tăng Gia 2 Chích Yêu Thú</DisplayName>
+      <Desc>Ban đầu gia tăng 2 Con yêu thú.</Desc>
+    </Text>
+    <Text Name="MoreYaoShou4">
+      <DisplayName>Sơ Thủy Tăng Gia 3 Chích Yêu Thú</DisplayName>
+      <Desc>Ban đầu gia tăng 3 Con yêu thú.</Desc>
+    </Text>
+    <Text Name="YaoGuaiMore">
+      <DisplayName>Yêu Thú Tung Hoành</DisplayName>
+      <Desc>Ban đầu yêu thú số lượng đề cao.</Desc>
+    </Text>
+    <Text Name="BuildMoreCost">
+      <DisplayName>Thô Tháo Công Nghệ</DisplayName>
+      <Desc>Kiến trúc kiến tạo tài liệu cần thiết gấp bội.</Desc>
+    </Text>
+    <Text Name="BuildSlow">
+      <DisplayName>Tinh Điêu Tế Trác</DisplayName>
+      <Desc>Kiến trúc kiến tạo tốc độ giảm bớt đến một phần ba.</Desc>
+    </Text>
+    <Text Name="BuildLessHp">
+      <DisplayName>Vật Liêu Phong Hóa</DisplayName>
+      <Desc>Kiến trúc độ bền biến rất thấp.</Desc>
+    </Text>
+    <Text Name="HardBuild">
+      <DisplayName>Gian Nan Kiến Thiết</DisplayName>
+      <Desc>Kiến trúc độ khó cao hơn.</Desc>
+    </Text>
+    <Text Name="InferiorFengShui">
+      <DisplayName>Phong Thủy Thất Truyện</DisplayName>
+      <Desc>Kiến tạo Quan Tinh đài sau, chỉ có thể nhìn thấy phong thuỷ kết quả, không cách nào hiểu rõ phong thuỷ tường tình.</Desc>
+    </Text>
+    <Text Name="InferiorDan">
+      <DisplayName>Đan Đạo Thất Truyện</DisplayName>
+      <Desc>Luyện đan thường có ngoài định mức thất bại tỉ lệ, luyện đan tiêu hao vật liệu gấp bội.</Desc>
+    </Text>
+    <Text Name="LostPractice">
+      <DisplayName>Thất Truyện</DisplayName>
+      <Desc>Có chút tu hành huyền diệu pháp môn thất truyền.</Desc>
+    </Text>
+    <Text Name="FastRot">
+      <DisplayName>Hủ Bại Chi Tức</DisplayName>
+      <Desc>Vật phẩm hư thối tốc độ gấp bội.</Desc>
+    </Text>
+    <Text Name="HighPrice">
+      <DisplayName>Liên Thành Chi Giới</DisplayName>
+      <Desc>Vật phẩm mua giá cả gấp bội.</Desc>
+    </Text>
+    <Text Name="LessGain">
+      <DisplayName>Hi Khuyết Chi Vật</DisplayName>
+      <Desc>Dã ngoại địa đồ vật phẩm số lượng biến ít.</Desc>
+    </Text>
+    <Text Name="SourceLimit">
+      <DisplayName>Vật Tư Đoản Khuyết</DisplayName>
+      <Desc>Tài nguyên càng thêm trân quý khó tìm.</Desc>
+    </Text>
+    <Text Name="LessWalker">
+      <DisplayName>Viễn Ly Thế Tục</DisplayName>
+      <Desc>Đi ngang qua phàm nhân số lượng biến ít.</Desc>
+    </Text>
+    <Text Name="LessMember">
+      <DisplayName>Tinh Giản Môn Phái</DisplayName>
+      <Desc>Môn phái đệ tử về số lượng hạn giảm bớt.</Desc>
+    </Text>
+    <Text Name="LessZhaolan">
+      <DisplayName>Phù Táo Thì Đại</DisplayName>
+      <Desc>Phàm nhân táo bạo, không nghĩ tu hành, mời chào người tới giảm phân nửa.</Desc>
+    </Text>
+    <Text Name="LessFiveBase">
+      <DisplayName>Nhân Tài Nan Tầm</DisplayName>
+      <Desc>Phàm nhân tư chất trở nên kém.</Desc>
+    </Text>
+    <Text Name="DaoShuai">
+      <DisplayName>Đạo Suy Chi Thế</DisplayName>
+      <Desc>Ưu tú tư chất tu hành càng thêm khó được.</Desc>
+    </Text>
+    <Text Name="LessWalkTrader">
+      <DisplayName>Lộ Đồ Gian Hiểm</DisplayName>
+      <Desc>Hành thương đến đây tần suất giảm bớt.</Desc>
+    </Text>
+    <Text Name="LessWalkLStone">
+      <DisplayName>Hóa Tệ Nguy Cơ</DisplayName>
+      <Desc>Hành thương mang theo linh thạch biến ít.</Desc>
+    </Text>
+    <Text Name="StrictWalker">
+      <DisplayName>Vô Thương Bất Gian</DisplayName>
+      <Desc>Hành thương mỗi lần đến đây sẽ chỉ thu mua một loại nào đó loại hình vật phẩm.</Desc>
+    </Text>
+    <Text Name="StrictWTrader">
+      <DisplayName>Sinh Ý Nan Tố</DisplayName>
+      <Desc>Cùng hành thương giao dịch điều kiện càng khó.</Desc>
+    </Text>
+    <Text Name="MoreElementWeather">
+      <DisplayName>Ngũ Hành Vặn Loạn</DisplayName>
+      <Desc>Ngũ hành thiên tai sẽ càng tấp nập xuất hiện.</Desc>
+    </Text>
+    <Text Name="LessLingWeather">
+      <DisplayName>Linh Khí Suy Nhược</DisplayName>
+      <Desc>Linh khí khô triều thời gian kéo dài, lúc bộc phát ở giữa biến ngắn.</Desc>
+    </Text>
+    <Text Name="ForeverNight20">
+      <DisplayName>Âm Dương Bất Điều</DisplayName>
+      <Desc>Hàng năm cố định thời gian sẽ có Vĩnh Dạ.</Desc>
+    </Text>
+    <Text Name="TianDaoWenLuan">
+      <DisplayName>Thiên Đạo Vặn Loạn</DisplayName>
+      <Desc>Siêu phàm thiên tượng trở nên càng thêm nghiêm trọng.</Desc>
+    </Text>
+    <Text Name="PetReviveInterval">
+      <DisplayName>Hoàng Tuyền Lộ Trường</DisplayName>
+      <Desc>Linh sủng phục sinh thời gian dài ra.</Desc>
+    </Text>
+    <Text Name="PetLingMax">
+      <DisplayName>Linh Mạch Đoạn Liệt</DisplayName>
+      <Desc>Linh sủng linh khí hạn mức cao nhất giảm xuống.</Desc>
+    </Text>
+    <Text Name="PetFabao">
+      <DisplayName>Nội Đan Nan Thành</DisplayName>
+      <Desc>Linh sủng nội đan cùng thuật pháp uy lực hạ thấp.</Desc>
+    </Text>
+    <Text Name="PetWeak">
+      <DisplayName>Luy Nhược Linh Sủng</DisplayName>
+      <Desc>Linh sủng thuộc tính biến thấp.</Desc>
+    </Text>
+    <Text Name="FavorDown">
+      <DisplayName>Đại Lý Đấu Tranh</DisplayName>
+      <Desc>Vào ở đại diện điểm sẽ giảm xuống môn phái khác danh vọng.</Desc>
+    </Text>
+    <Text Name="ColdMan">
+      <DisplayName>Nhân Tâm Lãnh Mạc</DisplayName>
+      <Desc>Trong hồng trần có càng nhiều người là lạnh lùng tính cách.</Desc>
+    </Text>
+    <Text Name="NoTeacher">
+      <DisplayName>Vô Y Vô Kháo</DisplayName>
+      <Desc>Thần bí người tu hành không còn đến đây.</Desc>
+    </Text>
+    <Text Name="ColdMortal">
+      <DisplayName>Băng Lãnh Nhân Gian</DisplayName>
+      <Desc>Thế giới đối ngươi càng thêm lạnh lùng.</Desc>
+    </Text>
+    <Text Name="YaoComing1">
+      <DisplayName>Quần Yêu Tương Tại 160 Thiên Tiền Lai</DisplayName>
+      <Desc>Quần Yêu Tương Tại 160 Thiên Tiền Lai</Desc>
+    </Text>
+    <Text Name="YaoComing2">
+      <DisplayName>Quần Yêu Tương Tại 120 Thiên Tiền Lai</DisplayName>
+      <Desc>Quần Yêu Tương Tại 120 Thiên Tiền Lai</Desc>
+    </Text>
+    <Text Name="YaoComing3">
+      <DisplayName>Quần Yêu Tương Tại 80 Thiên Tiền Lai</DisplayName>
+      <Desc>Quần Yêu Tương Tại 80 Thiên Tiền Lai</Desc>
+    </Text>
+    <Text Name="YaoGuaiComing">
+      <DisplayName>Yêu Tộc Tứ Ngược</DisplayName>
+      <Desc>Yêu thú hoành hành tứ ngược, sẽ công kích môn phái của ngươi.</Desc>
+    </Text>
+    <Text Name="KillerComing1">
+      <DisplayName>Truy Sát Giả Tại 250 Thiên Đáo Lai</DisplayName>
+      <Desc>Tại diệt môn về sau, có một đợt người thần bí tiếp tục truy sát Thái Nhất Môn dư nghiệt. Trong đó một đám sẽ tại 250 Ngày qua đến.</Desc>
+    </Text>
+    <Text Name="KillerComing2">
+      <DisplayName>Truy Sát Giả Tại 200 Thiên Đáo Lai</DisplayName>
+      <Desc>Tại diệt môn về sau, có một đợt người thần bí tiếp tục truy sát Thái Nhất Môn dư nghiệt. Trong đó một đám sẽ tại 200 Ngày qua đến.</Desc>
+    </Text>
+    <Text Name="KillerComing3">
+      <DisplayName>Truy Sát Giả Tại 150 Thiên Đáo Lai</DisplayName>
+      <Desc>Tại diệt môn về sau, có một đợt người thần bí tiếp tục truy sát Thái Nhất Môn dư nghiệt. Trong đó một đám sẽ tại 150 Ngày qua đến.</Desc>
+    </Text>
+    <Text Name="KillerComing">
+      <DisplayName>Bất Lưu Hậu Hoạn</DisplayName>
+      <Desc>Tại diệt môn về sau, một đám người thần bí tiếp tục tìm kiếm truy sát Thái Nhất Môn dư nghiệt.</Desc>
+    </Text>
+    <Text Name="SoonDragon1">
+      <DisplayName>Thần Bí Động Huyệt Tại 160 Thiên Xuất Hiện</DisplayName>
+      <Desc>Thần bí hang động sẽ tại 160 Trời xuất hiện.</Desc>
+    </Text>
+    <Text Name="SoonDragon2">
+      <DisplayName>Thần Bí Động Huyệt Tại 80 Thiên Xuất Hiện</DisplayName>
+      <Desc>Thần bí hang động sẽ tại 80 Trời xuất hiện.</Desc>
+    </Text>
+    <Text Name="SoonDragon3">
+      <DisplayName>Thần Bí Động Huyệt Tại 30 Thiên Xuất Hiện</DisplayName>
+      <Desc>Thần bí hang động sẽ tại 30 Trời xuất hiện.</Desc>
+    </Text>
+    <Text Name="SoonDragon">
+      <DisplayName>Long Huyệt Chi Tai</DisplayName>
+      <Desc>Thần bí hang động sớm hơn xuất hiện.</Desc>
+    </Text>
+    <Text Name="RequiredSacrifice">
+      <DisplayName>Long Uy Cái Thế</DisplayName>
+      <Desc>Thần bí hang động không cách nào lại bị trấn áp.</Desc>
+    </Text>
+    <Text Name="Basfff">
+      <DisplayName>Vị Khẩu Đại Khai</DisplayName>
+      <Desc>Thần bí hang động yêu cầu càng thêm hà khắc.</Desc>
+    </Text>
+    <Text Name="ThunderBeast">
+      <DisplayName>Lôi Điện Quyền Năng</DisplayName>
+      <Desc>Lôi bạo thời tiết biến nhiều.</Desc>
+    </Text>
+    <Text Name="StrictDragon">
+      <DisplayName>Thượng Cổ Nghiêm Uy</DisplayName>
+      <Desc>Thần bí hang động xử lý độ khó càng lớn.</Desc>
+    </Text>
+    <Text Name="LowerPointEvent">
+      <DisplayName>Chính Lệnh Nan Hành</DisplayName>
+      <Desc>Chính sách sự kiện tần suất giảm xuống.</Desc>
+    </Text>
+    <Text Name="MoreBuilding">
+      <DisplayName>Xa Mỹ Hưởng Thụ</DisplayName>
+      <Desc>Đại diện điểm kiến trúc tiêu hao gấp bội.</Desc>
+    </Text>
+    <Text Name="MorePolicy">
+      <DisplayName>Vĩ Đại Bất Điệu</DisplayName>
+      <Desc>Chính sách tiêu hao gấp bội.</Desc>
+    </Text>
+    <Text Name="MoreMortal">
+      <DisplayName>Phàm Gian Tỏa Sự</DisplayName>
+      <Desc>Đại diện điểm sự vụ càng thêm phiền phức.</Desc>
+    </Text>
+    <Text Name="LowFavor">
+      <DisplayName>Cao Môn Đại Phái</DisplayName>
+      <Desc>Môn phái khác ban đầu độ thiện cảm giảm xuống.</Desc>
+    </Text>
+    <Text Name="HardFavor">
+      <DisplayName>Giới Tâm Thập Túc</DisplayName>
+      <Desc>Môn phái khác độ thiện cảm đề cao tốc độ trở nên chậm.</Desc>
+    </Text>
+    <Text Name="MorePoint">
+      <DisplayName>Bất Giảng Tình Diện</DisplayName>
+      <Desc>Môn phái khác giao dịch ân tình nhu cầu đề cao.</Desc>
+    </Text>
+    <Text Name="ColdRealm">
+      <DisplayName>Tiên Gia Vô Tình</DisplayName>
+      <Desc>Cùng cái khác nhóm môn phái giao dịch càng thêm không dễ</Desc>
+    </Text>
+    <Text Name="NoLimit1">
+      <DisplayName>Nhật Tiệm Gian Nan</DisplayName>
+      <Desc>Đến đây địch nhân sẽ càng ngày càng mạnh.</Desc>
+    </Text>
+    <Text Name="NoLimit">
+      <DisplayName>Nhật Tiệm Gian Nan</DisplayName>
+      <Desc>Đến đây địch nhân sẽ càng ngày càng mạnh.</Desc>
+    </Text>
+    <Text Name="SchoolPower1">
+      <DisplayName>Môn Phái Thực Lực 3 Bội</DisplayName>
+      <Desc>Từng cái môn phái thực lực đề cao đến 3 Lần.</Desc>
+    </Text>
+    <Text Name="SchoolPower2">
+      <DisplayName>Môn Phái Thực Lực 6 Bội</DisplayName>
+      <Desc>Từng cái môn phái thực lực đề cao đến 6 Lần.</Desc>
+    </Text>
+    <Text Name="SchoolPower3">
+      <DisplayName>Môn Phái Thực Lực 9 Bội</DisplayName>
+      <Desc>Từng cái môn phái thực lực đề cao đến 9 Lần.</Desc>
+    </Text>
+    <Text Name="SchoolPower">
+      <DisplayName>Tiên Giới Cự Kình</DisplayName>
+      <Desc>Môn phái khác thực lực lớn bức đề cao.</Desc>
+    </Text>
+    <Text Name="DragonPower1">
+      <DisplayName>Giao Long Thực Lực 2 Bội</DisplayName>
+      <Desc>Giao Long Thực Lực 2 Bội</Desc>
+    </Text>
+    <Text Name="DragonPower2">
+      <DisplayName>Giao Long Thực Lực 3 Bội</DisplayName>
+      <Desc>Giao Long Thực Lực 3 Bội</Desc>
+    </Text>
+    <Text Name="DragonPower3">
+      <DisplayName>Giao Long Thực Lực 4 Bội</DisplayName>
+      <Desc>Giao Long Thực Lực 4 Bội</Desc>
+    </Text>
+    <Text Name="DragonPower">
+      <DisplayName>Huyền Thủy Chi Lực</DisplayName>
+      <Desc>Giao long thực lực đề cao.</Desc>
+    </Text>
+    <Text Name="FengPower1">
+      <DisplayName>Hung Phượng Thực Lực 2 Bội</DisplayName>
+      <Desc>Hung Phượng Thực Lực 2 Bội</Desc>
+    </Text>
+    <Text Name="FengPower2">
+      <DisplayName>Hung Phượng Thực Lực 3 Bội</DisplayName>
+      <Desc>Hung Phượng Thực Lực 3 Bội</Desc>
+    </Text>
+    <Text Name="FengPower3">
+      <DisplayName>Hung Phượng Thực Lực 4 Bội</DisplayName>
+      <Desc>Hung Phượng Thực Lực 4 Bội</Desc>
+    </Text>
+    <Text Name="FengPower">
+      <DisplayName>Sí Hỏa Chi Lực</DisplayName>
+      <Desc>Hung phượng thực lực toàn diện đề cao.</Desc>
+    </Text>
+    <Text Name="ZhulongPower1">
+      <DisplayName>Chúc Long Thực Lực 2 Bội</DisplayName>
+      <Desc>Chúc Long Thực Lực 2 Bội</Desc>
+    </Text>
+    <Text Name="ZhulongPower2">
+      <DisplayName>Chúc Long Thực Lực 3 Bội</DisplayName>
+      <Desc>Chúc Long Thực Lực 3 Bội</Desc>
+    </Text>
+    <Text Name="ZhulongPower3">
+      <DisplayName>Chúc Long Thực Lực 4 Bội</DisplayName>
+      <Desc>Chúc Long Thực Lực 4 Bội</Desc>
+    </Text>
+    <Text Name="ZhulongPower">
+      <DisplayName>Âm Dương Chi Lực</DisplayName>
+      <Desc>Chúc Long thực lực đề cao</Desc>
+    </Text>
+  </List>
+</Texts>

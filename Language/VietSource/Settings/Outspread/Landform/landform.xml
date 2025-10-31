@@ -1,0 +1,16 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Forest">
+      <DisplayName>Tùng Lâm</DisplayName>
+    </Text>
+    <Text Name="Plain">
+      <DisplayName>Bình Nguyên</DisplayName>
+    </Text>
+    <Text Name="Mountain">
+      <DisplayName>Sơn Mạch</DisplayName>
+    </Text>
+    <Text Name="Aqua">
+      <DisplayName>Thủy Hệ</DisplayName>
+    </Text>
+  </List>
+</Texts>

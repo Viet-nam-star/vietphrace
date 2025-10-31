@@ -1,0 +1,70 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="JobLsDecide">
+      <DisplayName>Do Dự Trung</DisplayName>
+    </Text>
+    <Text Name="JobEatItem2">
+      <DisplayName>Cật Đông Tây</DisplayName>
+    </Text>
+    <Text Name="JobAtk4Fun">
+      <DisplayName>Công Kích</DisplayName>
+    </Text>
+    <Text Name="JobGoShit">
+      <DisplayName>Tiền Vãng Bài Tiết</DisplayName>
+    </Text>
+    <Text Name="JobLsCarry">
+      <DisplayName>Thi Pháp Bàn Vận Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsCutoff">
+      <DisplayName>Thi Pháp Khảm Phạt Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsMine">
+      <DisplayName>Thi Pháp Thải Khoáng Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsCarryToBed">
+      <DisplayName>Thi Pháp Bàn Vận Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsCarryToDest">
+      <DisplayName>Thi Pháp Bàn Vận Trung</DisplayName>
+    </Text>
+    <Text Name="JobPlayWithSelf">
+      <DisplayName>Tự Ngu Tự Nhạc Trung</DisplayName>
+    </Text>
+    <Text Name="JobPlayWithSth">
+      <DisplayName>Ngoạn Sái Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsFun">
+      <DisplayName>Ngoạn Sái Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsHelpPlay">
+      <DisplayName>Ngoạn Sái Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsTrain">
+      <DisplayName>Đoán Luyện Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsPee">
+      <DisplayName>Kiêu Quán Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsCure">
+      <DisplayName>Trị Liệu Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsFollow">
+      <DisplayName>Cân Tùy Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsFeedHim">
+      <DisplayName>Uy Thực Trung</DisplayName>
+    </Text>
+    <Text Name="JobLsSleep">
+      <DisplayName>Thụy Giác</DisplayName>
+    </Text>
+    <Text Name="JobLsSleepWithNpc">
+      <DisplayName>Thụy Giác</DisplayName>
+    </Text>
+    <Text Name="JobLsGotoThing">
+      <DisplayName>Tiền Vãng</DisplayName>
+    </Text>
+    <Text Name="JobConfuse">
+      <DisplayName>Mê Hoặc</DisplayName>
+    </Text>
+  </List>
+</Texts>

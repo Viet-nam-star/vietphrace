@@ -1,0 +1,279 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Dan_BasePracticeDrug">
+      <DisplayName>Trúc Cơ Đan</DisplayName>
+      <Desc>Kích hoạt thân thể chi tiềm lực, tạm thời đề cao thần thức, căn cốt, ngộ tính các 3 Thành.</Desc>
+    </Text>
+    <Text Name="Modifier_Dan_JingYuan">
+      <DisplayName>Tinh Nguyên Đan</DisplayName>
+      <Desc>Phục dụng Tinh Nguyên Đan, tại 7 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Modifier_Dan_JingYuan2">
+      <DisplayName>Tham Chi Cửu Khiếu Hoàn</DisplayName>
+      <Desc>Phục dụng tham gia chi cửu khiếu hoàn, tại 14 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Modifier_Dan_JingYuan3">
+      <DisplayName>Huyết Kiệt Tán</DisplayName>
+      <Desc>Phục dụng máu kiệt tán, tại 28 Thiên chi bên trong đề cao thân thể sinh ra tinh nguyên năng lực, gia tăng ăn chán chê độ tiêu hao tốc độ, đề cao tinh nguyên chuyển hóa suất.</Desc>
+    </Text>
+    <Text Name="Dan_Ling1">
+      <DisplayName>Tụ Linh Đan</DisplayName>
+      <Desc>Linh khí tốc độ khôi phục đề cao 2000%.</Desc>
+    </Text>
+    <Text Name="Dan_Ling2">
+      <DisplayName>Tử Dương Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_Ling3">
+      <DisplayName>Vạn Linh Tán</DisplayName>
+      <Desc>Linh khí hạn mức cao nhất đề cao 100000 Điểm.</Desc>
+    </Text>
+    <Text Name="Dan_Defense">
+      <DisplayName>Chân Cương Đan</DisplayName>
+      <Desc>Cơ sở hộ thể chân khí cường độ đề cao 30%</Desc>
+    </Text>
+    <Text Name="Dan_FiveBaseFromLife">
+      <DisplayName>Ngũ Độc Ngũ Uẩn Ngũ Khí Hoàn</DisplayName>
+    </Text>
+    <Text Name="Dan_FiveBase1">
+      <DisplayName>Thông Thiên Hoàn</DisplayName>
+      <Desc>Trong vòng hai mươi tư canh giờ tăng cường thần thức 3 Thành.</Desc>
+    </Text>
+    <Text Name="Dan_FiveBase2">
+      <DisplayName>Nạp Địa Hoàn</DisplayName>
+      <Desc>Trong vòng hai mươi tư canh giờ tăng cường căn cốt 3 Thành.</Desc>
+    </Text>
+    <Text Name="Dan_FiveBase3">
+      <DisplayName>Dật Tiên Hoàn</DisplayName>
+      <Desc>Trong vòng hai mươi tư canh giờ tăng cường mị lực 3 Thành.</Desc>
+    </Text>
+    <Text Name="Dan_FiveBase4">
+      <DisplayName>Minh Thông Hoàn</DisplayName>
+      <Desc>Trong vòng hai mươi tư canh giờ tăng cường ngộ tính 3 Thành.</Desc>
+    </Text>
+    <Text Name="Dan_FiveBase5">
+      <DisplayName>Thần Hữu Hoàn</DisplayName>
+      <Desc>Trong vòng hai mươi tư canh giờ tăng cường cơ duyên 3 Thành.</Desc>
+    </Text>
+    <Text Name="Dan_PracticeRate">
+      <DisplayName>Đề Cao Bình Cảnh Đột Phá Khái Suất</DisplayName>
+    </Text>
+    <Text Name="Dan_PracticeSpeed">
+      <DisplayName>Đề Cao Tu Luyện Tốc Độ ( Hoàng Nha )</DisplayName>
+    </Text>
+    <Text Name="Dan_HundredRefine">
+      <DisplayName>Đề Cao Tu Luyện Tốc Độ ( Cửu Chuyển )</DisplayName>
+    </Text>
+    <Text Name="Dan_CalmDown">
+      <DisplayName>Thanh Tâm Đan</DisplayName>
+      <Desc>Dùng ăn Thanh Tâm Đan, trình độ nhất định bình phục tâm cảnh, lại lại trong vòng một ngày giảm xuống tâm cảnh ba động.</Desc>
+    </Text>
+    <Text Name="Dan_Happiness">
+      <DisplayName>Cực Nhạc Đan</DisplayName>
+      <Desc>Dùng ăn cực lạc đan, tại trong vòng hai ngày sẽ đắm chìm trong trong vui sướng, nhưng là công việc hiệu suất lớn thụ ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Dan_NoHunger">
+      <DisplayName>Ẩm Khí Đan</DisplayName>
+      <Desc>Phục dụng uống khí đan, tại trong vòng hai ngày thu hoạch được uống khí năng lực, tự động hồi phục ẩm thực độ.</Desc>
+    </Text>
+    <Text Name="Dan_NoHunger1">
+      <DisplayName>Binh Lương Hoàn</DisplayName>
+      <Desc>Phục dụng binh lương hoàn, trong vòng hai ngày đói tốc độ giảm xuống, mệt nhọc tốc độ giảm xuống.</Desc>
+    </Text>
+    <Text Name="Dan_NoHunger2">
+      <DisplayName>Tịch Cốc Đan</DisplayName>
+      <Desc>Phục dụng Tích Cốc đan, diện rộng hạ thấp đồ ăn cùng uống nước tiêu hao tốc độ.</Desc>
+    </Text>
+    <Text Name="Dan_NoHunger3">
+      <DisplayName>Ngũ Khí Tịch Cốc Đan</DisplayName>
+      <Desc>Phục dụng ngũ khí Tích Cốc đan, diện rộng hạ thấp đồ ăn cùng uống nước tiêu hao tốc độ.</Desc>
+    </Text>
+    <Text Name="Dan_LostSoul">
+      <DisplayName>Nhiếp Thần Đan</DisplayName>
+      <Desc>Rất cơ sở kim thạch đan phương, sau khi phục dụng sẽ ức chế đại não hoạt tính, làm cho lâm vào hôn mê chi Trung Tam Thiên ba đêm.</Desc>
+    </Text>
+    <Text Name="Dan_IncreaseLife1">
+      <DisplayName>Trường Sinh Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife2">
+      <DisplayName>Huyền Tẫn Tục Mệnh Tán</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife3">
+      <DisplayName>Ngũ Cực Linh Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife4">
+      <DisplayName>Tái Tạo Kim Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife5">
+      <DisplayName>Vị Lai Tinh Túc Hóa Kiếp Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife6">
+      <DisplayName>Trường Sinh Tuyền</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife7">
+      <DisplayName>Linh Chi</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseLife8">
+      <DisplayName>Tử Chi</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_Anodyne">
+      <DisplayName>Chỉ Thống Dược</DisplayName>
+      <Desc>Làm dịu đau đớn, dược hiệu tiếp tục chừng năm ngày.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_Mint">
+      <DisplayName>Thanh Tâm Thảo</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_EarthEssence">
+      <DisplayName>Địa Mẫu Linh Dịch</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_SanHuaHuangJing">
+      <DisplayName>Tam Hoa Hoàng Tinh</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_EarthEssence1">
+      <DisplayName>Tà Mạch Huyết Tuyền</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_EarthEssence_1">
+      <DisplayName>Linh Tủy Chi</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_EarthEssence1_1">
+      <DisplayName>Huyết Tủy Chi</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_Ginseng">
+      <DisplayName>Nhân Tham</DisplayName>
+      <Desc>Trong thời gian ngắn đề cao tự nhiên sức khôi phục.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_RedGinseng">
+      <DisplayName>Xích Tham</DisplayName>
+      <Desc>Trong thời gian ngắn đề cao mạnh tự nhiên sức khôi phục.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_RedGinseng1">
+      <DisplayName>Xích Tham ( Tử )</DisplayName>
+      <Desc>Đề cao linh khí cực đại nhất</Desc>
+    </Text>
+    <Text Name="Modifier_Item_Laxative">
+      <DisplayName>Thông Tả Hoàn</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_Laxative1">
+      <DisplayName>Hư Nhược</DisplayName>
+      <Desc>Ăn thông tả hoàn sau, hết sức yếu ớt, công việc hiệu suất cực thấp.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_LongXianGuo">
+      <DisplayName>Long Tiên Quả</DisplayName>
+      <Desc>Phục dụng Long Tiên quả, nửa ngày bên trong sẽ không đói, sẽ không mệt nhọc</Desc>
+    </Text>
+    <Text Name="Modifier_Item_LingWater">
+      <DisplayName>Linh Sơ Lộ</DisplayName>
+      <Desc>Phục dụng linh sơ lộ, trong thời gian ngắn trên diện rộng đề cao thương thế tốc độ khôi phục.</Desc>
+    </Text>
+    <Text Name="Dan_LingStone">
+      <DisplayName>Linh Khí Cộng Minh</DisplayName>
+      <Desc>Lợi dụng linh thạch tu luyện, cùng linh khí sinh ra cộng minh, có thể đề cao linh khí tốc độ khôi phục, cũng từ trên căn bản đề cao tốc độ tu luyện.</Desc>
+    </Text>
+    <Text Name="Dan_LingCrystal">
+      <DisplayName>Linh Khí Cộng Minh</DisplayName>
+      <Desc>Lợi dụng Linh Tinh tu luyện, cùng linh khí chiều sâu cộng minh, có thể đề cao linh khí tốc độ khôi phục, cũng từ trên căn bản đề cao tốc độ tu luyện.</Desc>
+    </Text>
+    <Text Name="Dan_IncreaseNeckCountdown1">
+      <DisplayName>Càn Nguyên Tị Kiếp Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_IncreaseNeckCountdown2">
+      <DisplayName>Bích Huyết Đan Thanh</DisplayName>
+    </Text>
+    <Text Name="Dan_Fail1">
+      <DisplayName>Luyện Hủy Đích Đan Dược</DisplayName>
+      <Desc>Ăn viên kia kỳ quái đan dược, thân thể đột nhiên rút nhỏ.</Desc>
+    </Text>
+    <Text Name="Dan_Fail2">
+      <DisplayName>Luyện Hủy Đích Đan Dược</DisplayName>
+      <Desc>Ăn viên kia kỳ quái đan dược, thân thể đột nhiên phóng đại.</Desc>
+    </Text>
+    <Text Name="Dan_Fail3">
+      <DisplayName>Luyện Hủy Đích Đan Dược</DisplayName>
+    </Text>
+    <Text Name="Dan_Fail4">
+      <DisplayName>Luyện Hủy Đích Đan Dược</DisplayName>
+    </Text>
+    <Text Name="Dan_Fail5">
+      <DisplayName>Luyện Hủy Đích Đan Dược</DisplayName>
+    </Text>
+    <Text Name="Dan_Soul1">
+      <DisplayName>Thần Khấp Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_Soul2">
+      <DisplayName>Thông Huyền Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_Soul3">
+      <DisplayName>Ngưng Phách Đan</DisplayName>
+    </Text>
+    <Text Name="Dan_Soul4">
+      <DisplayName>Nhiên Hồn Đan</DisplayName>
+      <Desc>Thiêu đốt tuổi thọ, tại 1 Canh giờ bên trong thu hoạch siêu phàm trí tuệ, nhưng về sau sẽ vĩnh cửu tổn thương trí tuệ.</Desc>
+    </Text>
+    <Text Name="Dan_Soul4_D">
+      <DisplayName>Nhiên Hồn Đan Phụ Diện</DisplayName>
+    </Text>
+    <Text Name="Dan_LunHui1">
+      <DisplayName>Bị Cảm Động</DisplayName>
+      <Desc>Bị đoạn này thế giới khác ký ức cảm động.</Desc>
+    </Text>
+    <Text Name="Dan_XianBone">
+      <DisplayName>Tiên Nhân Di Cốt</DisplayName>
+    </Text>
+    <Text Name="Dan_XianBoneBall">
+      <DisplayName>Thần Xá Lợi</DisplayName>
+    </Text>
+    <Text Name="Dan_LingYuanZhong">
+      <DisplayName>Linh Nguyên Chủng ( Phục Dụng )</DisplayName>
+    </Text>
+    <Text Name="Dan_LingYuanZhong_Equip">
+      <DisplayName>Linh Nguyên Chủng ( Trang Bị )</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_YuanHunLu">
+      <DisplayName>Nguyên Hồn Lộ</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_XieHunLu">
+      <DisplayName>Tà Hồn Lộ</DisplayName>
+      <Desc>Phục dụng tà hồn lộ, ngộ tính đề cao, năng lực học tập đề cao.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_XieHunLu1">
+      <DisplayName>Tà Hồn Lộ ( Thương Hại )</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_YanDaoGuo">
+      <DisplayName>Diễn Đạo Quả</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_QieDaoGuo">
+      <DisplayName>Thiết Đạo Quả</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_ZaoHuaYuLu">
+      <DisplayName>Tạo Hóa Ngọc Lộ</DisplayName>
+      <Desc>Phục dụng tạo hóa ngọc lộ, Nguyên Thần tiến vào tịch diệt.</Desc>
+    </Text>
+    <Text Name="Modifier_Item_ZaoHuaYuLu1">
+      <DisplayName>Tạo Hóa Ngọc Lộ Hiệu Quả</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_XianShiChongSheng">
+      <DisplayName>Thần Thức Trọng Sinh</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_XieShiChongSheng">
+      <DisplayName>Tà Thức Trọng Sinh</DisplayName>
+    </Text>
+    <Text Name="Modifier_Item_Boss_Meat">
+      <DisplayName>Thần Thú Huyết Nhục</DisplayName>
+      <Desc>Từ trên căn bản đề cao linh khí cực đại nhất đề cao tuổi thọ</Desc>
+    </Text>
+    <Text Name="Modifier_Item_BossZhuLong_Meat">
+      <DisplayName>Nguyên Sơ Huyết Nhục</DisplayName>
+      <Desc>Giảm xuống đạo hạnh đề cao tuổi thọ</Desc>
+    </Text>
+    <Text Name="Modifier_Item_Dan_FabaoNumAdd">
+      <DisplayName>Pháp Bảo Số Gia 1</DisplayName>
+      <Desc>Lớn nhất pháp bảo số thêm một</Desc>
+    </Text>
+    <Text Name="Modifier_Dan_LieShenDan">
+      <DisplayName>Liệt Thần Đan</DisplayName>
+    </Text>
+    <Text Name="Modifier_Dan_TiShen">
+      <DisplayName>Thế Thân Đan</DisplayName>
+      <Desc>Nhưng từ đấu giá hội bên trên đào thoát.</Desc>
+    </Text>
+  </List>
+</Texts>

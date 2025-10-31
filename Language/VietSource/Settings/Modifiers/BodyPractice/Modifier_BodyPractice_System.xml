@@ -1,0 +1,48 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BodyPractice_Attitude_Atk">
+      <DisplayName>Công Kích Tư Thái</DisplayName>
+      <Desc>Toàn tâm toàn ý công kích địch quân bản thể, tại tư thế này hạ, bí thể tiến công tính năng lên cao 25%, phòng ngự tính năng hạ xuống 50%.</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_Normal">
+      <DisplayName>Phổ Thông Tư Thái</DisplayName>
+      <Desc>Lấy Luyện Thể giả tiêu chuẩn phương thức chiến đấu tiến hành chiến đấu, các phương diện đều có thể cân đối phát huy.</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_ManJi">
+      <DisplayName>Man Cực Chiến Ý</DisplayName>
+      <Desc>Lấy mãnh liệt ý thức chiến đấu chi phối toàn thân hành động, trực tiếp đột kích địch nhân bản thể, trên diện rộng đề cao tiến công lực, cũng bảo trì bản năng năng lực phòng ngự. Bí thể tiến công tính năng lên cao 30%, phòng ngự tính năng hạ xuống 25%.</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_WangZhe">
+      <DisplayName>Vương Giả Chiến Ý</DisplayName>
+      <Desc>Lấy vương đạo chi tâm đối mặt chiến đấu, ung dung không vội. Bí thể tiến công tính năng lên cao 15%, phòng ngự tính năng lên cao 15%, bí thể tiêu hao hạ xuống 20%.</Desc>
+    </Text>
+    <Text Name="BodyPractice_DefenseDebuff">
+      <DisplayName>Hư Nhược</DisplayName>
+      <Desc>Thật khí hao hết, Luyện Thể giả lâm vào suy yếu bên trong, toàn thuộc tính hạ xuống 90%.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_AngerFire">
+      <DisplayName>Kích Cuồng Chi Nộ</DisplayName>
+      <Desc>Nhớ lại phong tồn thống khổ hồi ức, tại thời gian nhất định bên trong toàn diện kích thích thân thể cơ năng.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_JingXi">
+      <DisplayName>Tâm Phế Quá Tái</DisplayName>
+      <Desc>Thi triển kình hơi thở thổ nạp pháp hậu tâm phổi quá tải, thổ nạp hiệu suất trên phạm vi lớn hạ xuống.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_TunJin">
+      <DisplayName>Thôn Tận Chi Khẩu</DisplayName>
+      <Desc>Gia tốc sinh mệnh tiêu hao, cũng từ trong hư không lấy nhiếp nguyên khí, bổ sung tự thân độ đói.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_XiuFu">
+      <DisplayName>Bàn Vận Khí Huyết</DisplayName>
+      <Desc>Vận chuyển quanh thân khí huyết, gia tốc thương thế khôi phục.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_ChiYi1">
+      <DisplayName>Thử Sinh Thúc Hốt</DisplayName>
+      <Desc>Lấy khiển trách dị chi thể sinh ra thật khí vận chuyển quanh thân, trên diện rộng đề cao sinh mệnh tiêu hao tốc độ, trên diện rộng đề cao tôi thể tốc độ.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_ChiYi2">
+      <DisplayName>Thử Sinh Hư Vọng</DisplayName>
+      <Desc>Lấy khiển trách dị chi thể sinh ra thật khí vận chuyển quanh thân, trên diện rộng đề cao sinh mệnh tiêu hao tốc độ, trên diện rộng đề cao tôi thể xuất hiện cao cấp tiến hóa phương án khả năng.</Desc>
+    </Text>
+  </List>
+</Texts>

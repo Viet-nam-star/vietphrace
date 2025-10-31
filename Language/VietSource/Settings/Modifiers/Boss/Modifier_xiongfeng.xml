@@ -1,0 +1,32 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Boss_Xiongfeng">
+      <DisplayName>Hung Phượng</DisplayName>
+    </Text>
+    <Text Name="Boss_XiongfengFight">
+      <DisplayName>Hung Phượng</DisplayName>
+    </Text>
+    <Text Name="Boss_Xiongfeng_Part">
+      <DisplayName>Hung Phượng Bộ Vị</DisplayName>
+    </Text>
+    <Text Name="Boss_Xiongfeng_huoling">
+      <DisplayName>Hỏa Linh Chi Lực</DisplayName>
+      <Desc>Hung phượng tụ tập hỏa linh chi lực, đến 100 Tầng sẽ phóng thích liệt diễm chi vũ, đồng tiến nhập thật diễm hình thái.</Desc>
+    </Text>
+    <Text Name="Boss_Xiongfeng_Huofeng">
+      <DisplayName>Chân Diễm Hình Thái</DisplayName>
+      <Desc>Thật diễm hình thái sẽ kéo dài tiêu hao hỏa linh, kết thúc lúc lại thu về y nguyên tồn tại Hỏa Vũ cũng khôi phục linh khí.</Desc>
+    </Text>
+    <Text Name="Boss_Xiongfeng_rongjin">
+      <DisplayName>Dung Đoạn</DisplayName>
+      <Desc>Sau một khoảng thời gian đem tạo thành tổn thương, không phải Kim thuộc tính người tu hành chỉ chịu đến một phần ba tổn thương.</Desc>
+    </Text>
+    <Text Name="Boss_Xiongfeng_yishang">
+      <DisplayName>Dịch Thương</DisplayName>
+      <Desc>Hung phượng đang đứng ở dễ tổn thương trạng thái.</Desc>
+    </Text>
+    <Text Name="Boss_Xiongfeng_taiyangzhiyan">
+      <DisplayName>Thái Dương Chi Nhãn</DisplayName>
+    </Text>
+  </List>
+</Texts>

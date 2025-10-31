@@ -1,0 +1,28 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="LsPanda_Carve" sParam="Building">
+      <ThingName>Thiên Mạch Điêu Tượng</ThingName>
+      <Desc>Trời mạch pho tượng. Có thể dùng để phục sinh hoặc triệu hoán trời mạch.</Desc>
+    </Text>
+    <Text Name="BambooBed" sParam="Building">
+      <ThingName>Trúc Sàng</ThingName>
+      <Desc>Một trương có thể cung cấp một mình sử dụng thanh lương giường trúc, có thể để ngươi ngủ ngon giấc.</Desc>
+    </Text>
+    <Text Name="Building_BambooScreen1" sParam="Building">
+      <ThingName>Trúc Bình Phong</ThingName>
+    </Text>
+    <Text Name="Building_WaterWheel" sParam="Building">
+      <ThingName>Thủy Xa</ThingName>
+    </Text>
+    <Text Name="Building_BambooScreen2" sParam="Building">
+      <ThingName>Trúc Bình Phong</ThingName>
+    </Text>
+    <Text Name="BambooLight" sParam="Building">
+      <ThingName>Trúc Đăng Trụ</ThingName>
+      <Desc>Tinh mỹ chiếu sáng kiến trúc, sẽ tại ban đêm thắp sáng, chiếu sáng chung quanh.</Desc>
+    </Text>
+    <Text Name="Building_BambooPavilion" sParam="Building">
+      <ThingName>Trúc Đình</ThingName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,12 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="NoHeavyWork">
+      <DisplayName>Kiều Sinh Quán Dưỡng</DisplayName>
+      <Desc>Ưu việt sinh hoạt để [IT] Không cách nào xử lí nặng nề thể lực công việc</Desc>
+    </Text>
+    <Text Name="NoMeticulousWork">
+      <DisplayName>Bổn Thủ Bổn Cước</DisplayName>
+      <Desc>Người này tay chân vụng về, không có cách nào làm tỉ mỉ công việc.</Desc>
+    </Text>
+  </List>
+</Texts>

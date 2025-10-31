@@ -1,0 +1,67 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="ClothesBase" sParam="Item">
+      <Item.FabaoSuffix>Y,Giáp,Ngự,Sam</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SummerClothes" sParam="Item">
+      <ThingName>Bạc Y Sam</ThingName>
+      <Desc>Tương đối thông khí quần áo, cũng có thể rất nhỏ chống lạnh.</Desc>
+    </Text>
+    <Text Name="Item_SilkClothes" sParam="Item">
+      <ThingName>Thanh Lương Y Sam</ThingName>
+      <Desc>Nhẹ nhàng khoan khoái rộng rãi quần áo, mặc vào sẽ cảm thấy rất mát mẻ.</Desc>
+    </Text>
+    <Text Name="Item_PracticeClothes" sParam="Item">
+      <ThingName>Tu Hành Y Sam</ThingName>
+      <Desc>Môn phái chế thức quần áo, tương đối giữ ấm, nhưng là không quá thông khí.</Desc>
+    </Text>
+    <Text Name="Item_FormalClothes" sParam="Item">
+      <ThingName>Hưu Nhàn Y Sam</ThingName>
+      <Desc>Rất thường ngày quần áo, tương đối giữ ấm, nhưng là không quá thông khí.</Desc>
+    </Text>
+    <Text Name="Item_WinterClothes" sParam="Item">
+      <ThingName>Hậu Chế Y Sam</ThingName>
+      <Desc>Chế tác dày đặc, mười phần giữ ấm.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes1" sParam="Item">
+      <ThingName>Long Lân Pháp Y</ThingName>
+      <Desc>Lấy vảy rồng bện pháp y, xuyên có thể đề cao hộ thể kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes2" sParam="Item">
+      <ThingName>Âm Hoàn Pháp Y</ThingName>
+      <Desc>Ngưng tụ thuần âm chi lực pháp y, xuyên có thể đề cao thuật pháp kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes3" sParam="Item">
+      <ThingName>Tẫn Diệt Pháp Y</ThingName>
+      <Desc>Ngưng tụ Thuần Dương chi lực pháp y, xuyên có thể đề cao ngự khí kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes4" sParam="Item">
+      <ThingName>Tế Thiên Pháp Y</ThingName>
+      <Desc>Có thể che đậy thiên cơ pháp y, xuyên có thể giảm xuống đạo hạnh.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes5" sParam="Item">
+      <ThingName>Dương Hoa Vũ Y</ThingName>
+      <Desc>Có kèm theo tích ma lực pháp y, xuyên có thể khu trừ tâm ma, đề cao tâm cảnh.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes6" sParam="Item">
+      <ThingName>Nhật Viêm Kim Bào</ThingName>
+      <Desc>Ngưng tụ Thuần Dương chi lực pháp y, xuyên có thể đề cao ngự khí kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes7" sParam="Item">
+      <ThingName>Hỏa Hoán Y</ThingName>
+      <Desc>Lấy dị thú ánh lửa chuột chi da may pháp y, xuyên có thể đề cao hộ thể kỹ năng đẳng cấp, cũng hữu hiệu giảm xuống Hỏa thuộc tính tổn thương.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes8" sParam="Item">
+      <ThingName>Huyền Hải Lưu Tiên Bào</ThingName>
+      <Desc>Có thể che đậy thiên cơ pháp y, xuyên có thể giảm xuống đạo hạnh.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes9" sParam="Item">
+      <ThingName>U Huyền Pháp Y</ThingName>
+      <Desc>Ngưng tụ thuần âm chi lực pháp y, xuyên có thể đề cao thuật pháp kỹ năng đẳng cấp.</Desc>
+    </Text>
+    <Text Name="Item_SP_Clothes10" sParam="Item">
+      <ThingName>Thanh Hạc Vân Thường</ThingName>
+      <Desc>Có kèm theo tích ma lực pháp y, xuyên có thể khu trừ tâm ma, đề cao tâm cảnh.</Desc>
+    </Text>
+  </List>
+</Texts>

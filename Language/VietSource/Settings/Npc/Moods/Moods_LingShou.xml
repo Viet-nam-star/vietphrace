@@ -1,0 +1,29 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="LsHelpPlayHappy">
+      <DisplayName>Phi Thường Khai Tâm</DisplayName>
+      <Desc>Cùng linh sủng vui đùa, cả ngày đều có hảo tâm tình.</Desc>
+      <StoryDesc>Chính cao hứng hừ phát khúc</StoryDesc>
+    </Text>
+    <Text Name="BiteHappy">
+      <DisplayName>Cao Hưng</DisplayName>
+      <Desc>Bị Linh thú nhẹ nhàng cắn một cái, có loại bị sủng ái cảm giác.</Desc>
+      <StoryDesc>Không thế nào đau nhức, có chút ngứa</StoryDesc>
+    </Text>
+    <Text Name="BiteSad">
+      <DisplayName>Bất Cao Hưng</DisplayName>
+      <Desc>Bị Linh thú hung hăng đánh một cái, rất đau, nó nhìn không thế nào thích ta.</Desc>
+      <StoryDesc>Không vui</StoryDesc>
+    </Text>
+    <Text Name="PetHeal">
+      <DisplayName>Linh Sủng Bồi Bạn</DisplayName>
+      <Desc>Linh sủng làm bạn, tâm tình tốt rất nhiều.</Desc>
+      <StoryDesc>Không vui</StoryDesc>
+    </Text>
+    <Text Name="PetStay">
+      <DisplayName>Linh Sủng Bồi Bạn</DisplayName>
+      <Desc>Linh sủng làm bạn, tâm tình tốt rất nhiều.</Desc>
+      <StoryDesc>Không vui</StoryDesc>
+    </Text>
+  </List>
+</Texts>

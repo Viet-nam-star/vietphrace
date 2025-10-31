@@ -1,0 +1,22 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="MainHall_Base">
+      <DisplayName>Sơ Cấp Chủ Điện</DisplayName>
+    </Text>
+    <Text Name="MainHall1">
+      <Desc>Chủ điện là chúng ta đại diện thế lực đại biểu, bách tính có thể ở đây nhận biết cùng giải chúng ta. Giải tỏa bố thí chính sách, lấy phe ta tất cả biểu hiện ra nhân đức.</Desc>
+    </Text>
+    <Text Name="MainHall2">
+      <DisplayName>Trung Cấp Chủ Điện</DisplayName>
+      <Desc>Chủ điện là chúng ta đại diện thế lực đại biểu, bách tính có thể ở đây nhận biết cùng giải chúng ta. Giải tỏa bố thí chính sách, lấy phe ta tất cả biểu hiện ra nhân đức. Trung cấp chủ điện có được càng lớn diện tích, có thể kiến thiết càng nhiều kiến trúc. Cũng có thể thiết lập tượng thần, nhưng trực tiếp đem tín ngưỡng chuyển di cho thần tu giả.</Desc>
+    </Text>
+    <Text Name="MainHall3">
+      <DisplayName>Cao Cấp Chủ Điện</DisplayName>
+      <Desc>Chủ điện là chúng ta đại diện thế lực đại biểu, bách tính có thể ở đây nhận biết cùng giải chúng ta. Giải tỏa bố thí chính sách, lấy phe ta tất cả biểu hiện ra nhân đức. Cao cấp chủ điện mở rộng chúng ta ảnh hưởng, khiến cho nơi đây nhưng kiến thiết dân gian kỳ quan.</Desc>
+    </Text>
+    <Text Name="MainHall4">
+      <DisplayName>Cao Cấp Chủ Điện</DisplayName>
+      <Desc>Chủ điện là chúng ta đại diện thế lực đại biểu, bách tính có thể ở đây nhận biết cùng giải chúng ta. Giải tỏa bố thí chính sách, lấy phe ta tất cả biểu hiện ra nhân đức. Cao cấp chủ điện mở rộng chúng ta ảnh hưởng, khiến cho nơi đây nhưng kiến thiết dân gian kỳ quan.</Desc>
+    </Text>
+  </List>
+</Texts>

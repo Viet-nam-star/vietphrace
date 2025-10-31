@@ -1,0 +1,18 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Tiger_1">
+      <Prefix>Vương giả chiến</Prefix>
+      <Suffix>Ý</Suffix>
+      <Desc>Hổ yêu chi thiên phú bí thể, luyện thành này thuật, có thể vương đạo chi tâm đối mặt chiến đấu, ung dung không vội.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Giải tỏa tư thế chiến đấu: Vương giả chiến ý</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Tiger_2">
+      <Prefix>Ngự phong chi</Prefix>
+      <Suffix>Thể</Suffix>
+      <Desc>Hổ yêu chi thiên phú bí thể, luyện thành này thuật, trong lúc hành tẩu có cuồng phong đi theo, là gió từ mãnh hổ, nhưng toàn cục đề cao bí thể uy lực.</Desc>
+      <Levels.0.Title>Đệ nhất trọng</Levels.0.Title>
+      <Levels.0.Desc>Đề cao 1 Thành Luyện Thể giả bí thể uy lực</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

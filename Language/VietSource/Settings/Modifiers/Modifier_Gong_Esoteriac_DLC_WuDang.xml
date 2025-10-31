@@ -1,0 +1,43 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_DLC_WuDang_YinYang1">
+      <DisplayName>Thuần Dương</DisplayName>
+      <Desc>Một thân Thuần Dương Đạo đi, hết sức tinh thuần, lấy chi ngự kiếm, không gì không phá.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang2">
+      <DisplayName>Thái Dương</DisplayName>
+      <Desc>Một thân đạo hạnh gần như Thuần Dương, có thể từ trên căn bản đề cao ngự sử pháp bảo đối địch năng lực.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang3">
+      <DisplayName>Lão Dương</DisplayName>
+      <Desc>Toàn thân đạo hạnh âm dương mất cân bằng, không chỉ ảnh hưởng tâm cảnh, mà lại khống chế tự thân linh khí hộ thể lúc cũng sẽ lớn thụ ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang4">
+      <DisplayName>Thiếu Dương</DisplayName>
+      <Desc>Toàn thân đạo hạnh tuy có tì vết, nhưng cũng cơ bản cân bằng, có thể đề cao tâm cảnh, lại đề cao hộ thể năng lực.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang5">
+      <DisplayName>Thái Cực</DisplayName>
+      <Desc>Toàn thân đạo hạnh đạt thành âm dương hòa hợp cân bằng chi cảnh, tâm cảnh tinh khiết vô ngần, quanh thân cương khí cũng như âm dương luân chuyển, lui tránh vạn pháp.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang6">
+      <DisplayName>Thiếu Âm</DisplayName>
+      <Desc>Toàn thân đạo hạnh tuy có tì vết, nhưng cũng cơ bản cân bằng, có thể đề cao tâm cảnh, lại đề cao hộ thể năng lực.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang7">
+      <DisplayName>Lão Âm</DisplayName>
+      <Desc>Toàn thân đạo hạnh âm dương mất cân bằng, không chỉ ảnh hưởng tâm cảnh, mà lại khống chế tự thân linh khí hộ thể lúc cũng sẽ lớn thụ ảnh hưởng.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang8">
+      <DisplayName>Thái Âm</DisplayName>
+      <Desc>Một thân đạo hạnh gần như thuần âm, có thể từ trên căn bản đề cao thi triển pháp thuật đối địch năng lực.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang9">
+      <DisplayName>Thuần Âm</DisplayName>
+      <Desc>Một thân thuần âm đạo hạnh, hết sức tinh thuần, lấy chi thi pháp, pháp ngự vạn vật.</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang10">
+      <DisplayName>Vô</DisplayName>
+    </Text>
+  </List>
+</Texts>

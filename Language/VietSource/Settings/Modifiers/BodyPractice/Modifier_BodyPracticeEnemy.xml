@@ -1,0 +1,34 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_BodyPractice_Boss_BaseValue">
+      <DisplayName>Thể Tu Đại Năng Bảo Để Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_BaseFightValue">
+      <DisplayName>Thể Tu Đại Năng Chiến Đấu Bảo Để Thuộc Tính</DisplayName>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Atk">
+      <DisplayName>Uy</DisplayName>
+      <Desc>Người này bí thể phá vỡ núi lấp biển, uy lực vô cùng.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Def">
+      <DisplayName>Nhận</DisplayName>
+      <Desc>Người này bí thể không gì có thể phá, cứng cỏi vô cùng.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Dodge">
+      <DisplayName>Tị</DisplayName>
+      <Desc>Người này hành động nhanh nhẹn, linh động vô ảnh.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_CatchFabao">
+      <DisplayName>Đoạt</DisplayName>
+      <Desc>Người này thủ pháp tinh diệu, phi thường am hiểu trấn áp pháp bảo.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_ArmorPenetration">
+      <DisplayName>Xuyên</DisplayName>
+      <Desc>Người này vận kình xảo diệu, phi thường am hiểu xuyên thấu Linh Khí Hộ Thuẫn tạo thành tổn thương.</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Strong">
+      <DisplayName>Tráng</DisplayName>
+      <Desc>Người này nhục thể vô cùng cường tráng, tinh thâm cũng dị thường bền bỉ, không sợ đau đớn.</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,89 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="YGAnimal_FrogBody">
+      <Part.Parts.0.DisplayName>Đầu Bộ</Part.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.0.DisplayName>Đầu Cốt</Part.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.1.DisplayName>Não</Part.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.0.Parts.2.DisplayName>Tả Nhãn</Part.Parts.0.Parts.2.DisplayName>
+      <Part.Parts.0.Parts.3.DisplayName>Hữu Nhãn</Part.Parts.0.Parts.3.DisplayName>
+      <Part.Parts.0.Parts.4.DisplayName>Tả Nhĩ</Part.Parts.0.Parts.4.DisplayName>
+      <Part.Parts.0.Parts.5.DisplayName>Hữu Nhĩ</Part.Parts.0.Parts.5.DisplayName>
+      <Part.Parts.0.Parts.6.DisplayName>Tị</Part.Parts.0.Parts.6.DisplayName>
+      <Part.Parts.0.Parts.7.DisplayName>Khẩu</Part.Parts.0.Parts.7.DisplayName>
+      <Part.Parts.0.Parts.8.DisplayName>Trường Thiệt</Part.Parts.0.Parts.8.DisplayName>
+      <Part.Parts.0.Parts.9.DisplayName>Minh Nang</Part.Parts.0.Parts.9.DisplayName>
+      <Part.Parts.0.Parts.10.DisplayName>Hầu</Part.Parts.0.Parts.10.DisplayName>
+      <Part.Parts.0.Parts.11.DisplayName>Kiểm</Part.Parts.0.Parts.11.DisplayName>
+      <Part.Parts.0.Parts.12.DisplayName>Đầu Bộ Cơ Nhục</Part.Parts.0.Parts.12.DisplayName>
+      <Part.Parts.0.Parts.13.DisplayName>Đầu</Part.Parts.0.Parts.13.DisplayName>
+      <Part.Parts.1.DisplayName>Khu Cán</Part.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.0.DisplayName>Tả Lặc Cốt</Part.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.1.Parts.1.DisplayName>Hữu Lặc Cốt</Part.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.2.DisplayName>Tích Trụ</Part.Parts.1.Parts.2.DisplayName>
+      <Part.Parts.1.Parts.3.DisplayName>Cốt Bồn</Part.Parts.1.Parts.3.DisplayName>
+      <Part.Parts.1.Parts.4.DisplayName>Tâm</Part.Parts.1.Parts.4.DisplayName>
+      <Part.Parts.1.Parts.5.DisplayName>Can</Part.Parts.1.Parts.5.DisplayName>
+      <Part.Parts.1.Parts.6.DisplayName>Tỳ</Part.Parts.1.Parts.6.DisplayName>
+      <Part.Parts.1.Parts.7.DisplayName>Phế</Part.Parts.1.Parts.7.DisplayName>
+      <Part.Parts.1.Parts.8.DisplayName>Thận</Part.Parts.1.Parts.8.DisplayName>
+      <Part.Parts.1.Parts.9.DisplayName>Vị</Part.Parts.1.Parts.9.DisplayName>
+      <Part.Parts.1.Parts.10.DisplayName>Tràng</Part.Parts.1.Parts.10.DisplayName>
+      <Part.Parts.1.Parts.11.DisplayName>Tiên</Part.Parts.1.Parts.11.DisplayName>
+      <Part.Parts.1.Parts.12.DisplayName>Đồn Bộ Cơ Nhục</Part.Parts.1.Parts.12.DisplayName>
+      <Part.Parts.1.Parts.13.DisplayName>Hung Bộ Cơ Nhục</Part.Parts.1.Parts.13.DisplayName>
+      <Part.Parts.1.Parts.14.DisplayName>Bối Bộ Cơ Nhục</Part.Parts.1.Parts.14.DisplayName>
+      <Part.Parts.1.Parts.15.DisplayName>Phúc Bộ Cơ Nhục</Part.Parts.1.Parts.15.DisplayName>
+      <Part.Parts.1.Parts.16.DisplayName>Yêu Bộ Cơ Nhục</Part.Parts.1.Parts.16.DisplayName>
+      <Part.Parts.1.Parts.17.DisplayName>Khu Cán</Part.Parts.1.Parts.17.DisplayName>
+      <Part.Parts.2.DisplayName>Tả Tiền Thối</Part.Parts.2.DisplayName>
+      <Part.Parts.2.Parts.0.DisplayName>Tả Kiên Cốt</Part.Parts.2.Parts.0.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.0.DisplayName>Tả Kiên Cơ Nhục</Part.Parts.2.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.DisplayName>Tả Tiền Đại Thối Cốt</Part.Parts.2.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.0.DisplayName>Tả Tiền Đại Thối Cơ Nhục</Part.Parts.2.Parts.0.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.1.DisplayName>Tả Tiền Thối Cốt</Part.Parts.2.Parts.0.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>Tả Tiền Thối Cơ Nhục</Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>Tả Tiền Chưởng Cốt</Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.Parts.0.DisplayName>Tả Tiền Chưởng Cơ Nhục</Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.Parts.1.DisplayName>Tả Tiền Chưởng Bốc</Part.Parts.2.Parts.0.Parts.1.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.3.DisplayName>Hữu Tiền Thối</Part.Parts.3.DisplayName>
+      <Part.Parts.3.Parts.0.DisplayName>Hữu Kiên Cốt</Part.Parts.3.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.0.DisplayName>Hữu Kiên Cơ Nhục</Part.Parts.3.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.DisplayName>Hữu Tiền Đại Thối Cốt</Part.Parts.3.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.0.DisplayName>Hữu Tiền Đại Thối Cơ Nhục</Part.Parts.3.Parts.0.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.1.DisplayName>Hữu Tiền Thối Cốt</Part.Parts.3.Parts.0.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>Hữu Tiền Thối Cơ Nhục</Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>Hữu Tiền Chưởng Cốt</Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.Parts.0.DisplayName>Hữu Tiền Chưởng Cơ Nhục</Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.Parts.1.DisplayName>Hữu Tiền Chưởng Bốc</Part.Parts.3.Parts.0.Parts.1.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.4.DisplayName>Tả Hậu Thối</Part.Parts.4.DisplayName>
+      <Part.Parts.4.Parts.0.DisplayName>Tả Hậu Đại Thối Cốt</Part.Parts.4.Parts.0.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.0.DisplayName>Tả Hậu Đại Thối Cơ Nhục</Part.Parts.4.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.1.DisplayName>Tả Hậu Thối Cốt</Part.Parts.4.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.1.Parts.0.DisplayName>Tả Hậu Thối Cơ Nhục</Part.Parts.4.Parts.0.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.1.Parts.1.DisplayName>Tả Hậu Chưởng Cốt</Part.Parts.4.Parts.0.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>Tả Hậu Chưởng Cơ Nhục</Part.Parts.4.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.4.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>Tả Hậu Chưởng Bốc</Part.Parts.4.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.5.DisplayName>Hữu Hậu Thối</Part.Parts.5.DisplayName>
+      <Part.Parts.5.Parts.0.DisplayName>Hữu Hậu Đại Thối Cốt</Part.Parts.5.Parts.0.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.0.DisplayName>Hữu Hậu Đại Thối Cơ Nhục</Part.Parts.5.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.1.DisplayName>Hữu Hậu Thối Cốt</Part.Parts.5.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.1.Parts.0.DisplayName>Hữu Hậu Thối Cơ Nhục</Part.Parts.5.Parts.0.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.1.Parts.1.DisplayName>Hữu Hậu Chưởng Cốt</Part.Parts.5.Parts.0.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>Hữu Hậu Chưởng Cơ Nhục</Part.Parts.5.Parts.0.Parts.1.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.5.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>Hữu Hậu Chưởng Bốc</Part.Parts.5.Parts.0.Parts.1.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.6.DisplayName>Toàn Thân</Part.Parts.6.DisplayName>
+      <Part.Parts.7.DisplayName>Kinh Mạch</Part.Parts.7.DisplayName>
+      <Part.Parts.7.Parts.0.DisplayName>Tử Phủ</Part.Parts.7.Parts.0.DisplayName>
+      <Part.Parts.7.Parts.1.DisplayName>Giáng Cung</Part.Parts.7.Parts.1.DisplayName>
+      <Part.Parts.7.Parts.2.DisplayName>Đan Điền</Part.Parts.7.Parts.2.DisplayName>
+      <Part.Parts.7.Parts.3.DisplayName>Nhậm Mạch</Part.Parts.7.Parts.3.DisplayName>
+      <Part.Parts.7.Parts.4.DisplayName>Đốc Mạch</Part.Parts.7.Parts.4.DisplayName>
+      <Part.Parts.7.Parts.5.DisplayName>Trùng Mạch</Part.Parts.7.Parts.5.DisplayName>
+      <Part.Parts.7.Parts.6.DisplayName>Đái Mạch</Part.Parts.7.Parts.6.DisplayName>
+      <Part.Parts.7.Parts.7.DisplayName>Âm Duy Mạch</Part.Parts.7.Parts.7.DisplayName>
+      <Part.Parts.7.Parts.8.DisplayName>Âm Khiêu Mạch</Part.Parts.7.Parts.8.DisplayName>
+      <Part.Parts.7.Parts.9.DisplayName>Dương Duy Mạch</Part.Parts.7.Parts.9.DisplayName>
+      <Part.Parts.7.Parts.10.DisplayName>Dương Khiêu Mạch</Part.Parts.7.Parts.10.DisplayName>
+    </Text>
+  </List>
+</Texts>

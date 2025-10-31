@@ -1,0 +1,148 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="SunnyDay">
+      <DisplayName>Tình Thiên</DisplayName>
+      <StoryDesc>Tinh không vạn lý, vạn dặm không mây, trời sáng khí trong</StoryDesc>
+    </Text>
+    <Text Name="Overcast">
+      <DisplayName>Âm Thiên</DisplayName>
+      <StoryDesc>Mây đen đầy trời, mây đen càn quét, mây mê vụ khóa</StoryDesc>
+    </Text>
+    <Text Name="LightRain">
+      <DisplayName>Tiểu Vũ</DisplayName>
+      <StoryDesc>Mưa phùn tầm tã, mưa nhỏ như bơ, mưa phùn như tơ</StoryDesc>
+    </Text>
+    <Text Name="HeavyRain">
+      <DisplayName>Đại Vũ</DisplayName>
+      <StoryDesc>Mưa to bầu đỗ, mưa rào xối xả, mưa như trút nước</StoryDesc>
+    </Text>
+    <Text Name="LightSnow">
+      <DisplayName>Tiểu Tuyết</DisplayName>
+      <StoryDesc>Tiểu Tuyết nhao nhao, tơ bạc đầy trời, tuyết mịn tung bay</StoryDesc>
+    </Text>
+    <Text Name="HeavySnow">
+      <DisplayName>Đại Tuyết</DisplayName>
+      <StoryDesc>Phấp phới ngân tiết bên trong, tuyết hầm Băng Thiên bên trong, tuyết ngược gió tham ăn bên trong</StoryDesc>
+    </Text>
+    <Text Name="DenseFog">
+      <DisplayName>Đại Vụ</DisplayName>
+      <StoryDesc>Mây lật sương mù che đậy bên trong, đầy trời sương mù bên trong, sương mù đầy trời bên trong</StoryDesc>
+    </Text>
+    <Text Name="Melancholy">
+      <DisplayName>Sầu Tự Di Mạn</DisplayName>
+      <StoryDesc>Vẻ u sầu tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="SpringAir">
+      <DisplayName>Xuân Thiên Đích Khí Tức</DisplayName>
+      <StoryDesc>Mùa xuân khí tức bên trong</StoryDesc>
+    </Text>
+    <Text Name="HarvestAir">
+      <DisplayName>Phong Thu Đích Khí Tức</DisplayName>
+      <StoryDesc>Bội thu khí tức bên trong</StoryDesc>
+    </Text>
+    <Text Name="Ambiguous">
+      <DisplayName>Ái Muội Đích Không Khí</DisplayName>
+      <StoryDesc>Mập mờ khí tức bên trong</StoryDesc>
+    </Text>
+    <Text Name="Impetuous">
+      <DisplayName>Phù Táo Chi Phong</DisplayName>
+      <StoryDesc>Táo bạo bầu không khí bên trong</StoryDesc>
+    </Text>
+    <Text Name="MouldRains">
+      <DisplayName>Mai Vũ</DisplayName>
+      <StoryDesc>Mưa dầm kéo dài bên trong, mưa dầm tầm tã bên trong</StoryDesc>
+    </Text>
+    <Text Name="Drought">
+      <DisplayName>Cán Hạn</DisplayName>
+      <StoryDesc>Liệt nhật thiêu đốt bên trong</StoryDesc>
+    </Text>
+    <Text Name="Rainstorm">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <StoryDesc>Mưa to như thác nước bên trong</StoryDesc>
+    </Text>
+    <Text Name="Fohn">
+      <DisplayName>Phần Phong</DisplayName>
+      <StoryDesc>Gió phơn hừng hực bên trong</StoryDesc>
+    </Text>
+    <Text Name="DustStorm">
+      <DisplayName>Trần Bạo</DisplayName>
+      <StoryDesc>Đầy trời cát vàng bên trong</StoryDesc>
+    </Text>
+    <Text Name="LingRarefiedWave">
+      <DisplayName>Linh Khí Khô Triều</DisplayName>
+      <StoryDesc>Linh khí khô triều bên trong</StoryDesc>
+    </Text>
+    <Text Name="LingUpWave">
+      <DisplayName>Linh Khí Bạo Phát</DisplayName>
+      <StoryDesc>Linh khí bộc phát bên trong</StoryDesc>
+    </Text>
+    <Text Name="LingUpWave_Little">
+      <DisplayName>Linh Khí Di Mạn</DisplayName>
+      <StoryDesc>Linh khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="HeatWave">
+      <DisplayName>Khốc Thử</DisplayName>
+      <StoryDesc>Lưu Kim đá sỏi nhiệt độ cao bên trong, Liệt Dương thiêu đốt hạ</StoryDesc>
+    </Text>
+    <Text Name="ColdWave">
+      <DisplayName>Lẫm Đông</DisplayName>
+      <StoryDesc>Lăng liệt trong gió lạnh, trời đông giá rét bên trong</StoryDesc>
+    </Text>
+    <Text Name="HeatWaveInWinter">
+      <DisplayName>Noãn Lưu</DisplayName>
+      <StoryDesc>Ấm áp lòng người dòng nước ấm bên trong, vào đông dưới ánh mặt trời ấm áp</StoryDesc>
+    </Text>
+    <Text Name="ColdWaveInSummer">
+      <DisplayName>Lương Phong</DisplayName>
+      <StoryDesc>Ngày mùa hè gió mát bên trong, thấm vào ruột gan gió mát bên trong</StoryDesc>
+    </Text>
+    <Text Name="PermanentNight">
+      <DisplayName>Vĩnh Dạ</DisplayName>
+      <StoryDesc>Vĩnh Dạ phía dưới</StoryDesc>
+    </Text>
+    <Text Name="Miasma">
+      <DisplayName>Chướng Khí</DisplayName>
+      <StoryDesc>Chướng khí tràn ngập bên trong</StoryDesc>
+    </Text>
+    <Text Name="LightningStorm">
+      <DisplayName>Lôi Bạo</DisplayName>
+      <StoryDesc>Lôi bạo oanh minh bên trong, điện xà cuồng vũ bên trong</StoryDesc>
+    </Text>
+    <Text Name="LightningStormNoLong">
+      <DisplayName>Lôi Bạo</DisplayName>
+      <StoryDesc>Lôi bạo oanh minh bên trong, điện xà cuồng vũ bên trong</StoryDesc>
+    </Text>
+    <Text Name="FohnNoFeng">
+      <DisplayName>Phần Phong</DisplayName>
+      <StoryDesc>Gió phơn hừng hực bên trong</StoryDesc>
+    </Text>
+    <Text Name="Rainstorm_Long">
+      <DisplayName>Bạo Vũ</DisplayName>
+      <StoryDesc>Mưa to như thác nước bên trong</StoryDesc>
+    </Text>
+    <Text Name="LuShu_SunnyDay">
+      <DisplayName>Tình Thiên ( Lộc Thục )</DisplayName>
+      <StoryDesc>Tinh không vạn lý, vạn dặm không mây, trời sáng khí trong</StoryDesc>
+    </Text>
+    <Text Name="Fei_HeavyRain">
+      <DisplayName>Đại Vũ ( Phỉ )</DisplayName>
+      <StoryDesc>Mưa to bầu đỗ, mưa rào xối xả, mưa như trút nước</StoryDesc>
+    </Text>
+    <Text Name="Fei_Overcast">
+      <DisplayName>Âm Thiên ( Phỉ )</DisplayName>
+      <StoryDesc>Mây đen đầy trời, mây đen càn quét, mây mê vụ khóa</StoryDesc>
+    </Text>
+    <Text Name="MuYu_LightRain">
+      <DisplayName>Tiểu Vũ ( Mộc Vũ Kiếm )</DisplayName>
+      <StoryDesc>Mưa phùn tầm tã, mưa nhỏ như bơ, mưa phùn như tơ</StoryDesc>
+    </Text>
+    <Text Name="SpringFestival">
+      <DisplayName>Xuân Tiết</DisplayName>
+      <StoryDesc>Tết xuân bầu không khí, tân xuân vui mừng</StoryDesc>
+    </Text>
+    <Text Name="ZuShiBiHu">
+      <DisplayName>Tiên Giới Khí Tức</DisplayName>
+      <StoryDesc>Tiên Giới Khí Tức</StoryDesc>
+    </Text>
+  </List>
+</Texts>

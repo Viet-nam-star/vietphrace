@@ -1,0 +1,27 @@
+<Texts Type="Thing">
+  <List>
+    <Text Name="WoodBase" sParam="Item">
+      <Item.FabaoSuffix>Mộc,Chi,Trụ,Thung</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Wood" sParam="Item">
+      <ThingName>Nguyên Mộc</ThingName>
+      <Desc>Ưu lương vật liệu gỗ, phổ biến chế tác vật liệu.</Desc>
+      <Item.BeMaterial.NamePrefix>Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_HardWood" sParam="Item">
+      <ThingName>Kim Ti Linh Mộc</ThingName>
+      <Desc>Trân quý trăm năm tơ vàng mộc, tính chất cứng rắn, cực kỳ nặng nề.</Desc>
+      <Item.BeMaterial.NamePrefix>Kim Ti Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_ParasolWood" sParam="Item">
+      <ThingName>Ngô Đồng Thần Mộc</ThingName>
+      <Desc>Phượng Hoàng nghỉ lại thần mộc, mặt ngoài bóng loáng như tẩy, tính chất cực kỳ cứng rắn, giàu có linh khí, cả thế gian hiếm thấy.</Desc>
+      <Item.BeMaterial.NamePrefix>Ngô Đồng Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingWood" sParam="Item">
+      <ThingName>Linh Mộc</ThingName>
+      <Desc>Thụ linh khí tẩy luyện vật liệu gỗ, mười phần cứng rắn mà không dễ đốt.</Desc>
+      <Item.BeMaterial.NamePrefix>Linh Mộc</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

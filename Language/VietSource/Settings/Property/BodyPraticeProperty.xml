@@ -1,0 +1,190 @@
+<Texts Type="Other">
+  <List>
+    <Text Name="BodyPratice_BodyRecover">
+      <DisplayName>Luyện Thể Giả Nhục Thể Tự Dũ Suất</DisplayName>
+      <Desc>Luyện Thể giả thụ thương hậu thân thể tự lành tốc độ.</Desc>
+      <DisplayValue>{0:P2}/ Giây</DisplayValue>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_MaxZhenQi">
+      <DisplayName>Chân Khí Tối Đại Trị</DisplayName>
+      <Desc>Luyện Thể giả thật khí cực đại nhất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_RecoverZhenQi">
+      <DisplayName>Chân Khí Khôi Phục Tốc Độ Cơ Sở Trị</DisplayName>
+      <Desc>Luyện Thể giả cơ sở thật khí tốc độ khôi phục.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_DefenseRecoverZhenQi">
+      <DisplayName>Hồi Khí Trạng Thái Hạ Đích Hồi Khí Tốc Độ</DisplayName>
+      <Desc>Luyện Thể giả tại thật khí hao tổn không kiệt lực trạng thái dưới, thật khí mỗi giây khôi phục tỉ lệ phần trăm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_CatchFaboValue">
+      <DisplayName>Pháp Bảo Trấn Áp Chân Khí Tiêu Háo Suất</DisplayName>
+      <Desc>Luyện Thể giả trấn áp pháp bảo lúc, ngoài định mức tiêu hao thật khí nhiều ít.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_BodyStrong">
+      <DisplayName>Thân Thể Cường Đại Hệ Số</DisplayName>
+      <Desc>Luyện Thể giả thân thể đối tổn thương năng lực chịu đựng. Thân thể càng cường đại, càng không dễ dàng bởi vì thụ thương mà tử vong.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_QuenchingSpeed">
+      <DisplayName>Thối Thể Tốc Độ</DisplayName>
+      <Desc>Luyện Thể giả rèn luyện thân thể tốc độ.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAtk_EquptMaxCount">
+      <DisplayName>Bí Thể Tiến Công Bí Thể Khải Dụng Lan Số Lượng</DisplayName>
+      <Desc>Luyện Thể giả nhiều nhất đồng thời bắt đầu dùng tiến công bí thể số lượng.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartDef_EquptMaxCount">
+      <DisplayName>Bí Thể Phòng Ngự Bí Thể Khải Dụng Lan Số Lượng</DisplayName>
+      <Desc>Luyện Thể giả nhiều nhất đồng thời bắt đầu dùng phòng ngự bí thể số lượng.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartBuff_EquptMaxCount">
+      <DisplayName>Bí Thể Hiệu Quả Bí Thể Khải Dụng Lan Số Lượng</DisplayName>
+      <Desc>Luyện Thể giả nhiều nhất đồng thời bắt đầu dùng hiệu quả bí thể số lượng.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_Other_TunaAddp">
+      <DisplayName>Ngạch Ngoại Thổ Nạp Hiệu Quả Gia Thành</DisplayName>
+      <Desc>Luyện Thể giả thổ nạp thu hoạch được tinh hoa hiệu suất tăng thêm.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_SuperPartCostAddP">
+      <DisplayName>Bí Thể Chân Khí Tiêu Háo Tốc Độ Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể thật khí tiêu hao tốc độ tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPratice_SuperPartRecoverAddP">
+      <DisplayName>Bí Thể Chân Khí Khôi Phục Tốc Độ Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể thật khí tốc độ khôi phục tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_AtkPower">
+      <DisplayName>Bí Thể Uy Lực Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể uy lực tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_DefPower">
+      <DisplayName>Bí Thể Kiên Nhận Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể cứng cỏi tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_AtkRate">
+      <DisplayName>Bí Thể Công Kích Mệnh Trung Suất Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể công kích tỉ lệ chính xác tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_DefRate">
+      <DisplayName>Bí Thể Phòng Ngự Thành Công Suất Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể phòng ngự xác suất thành công tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_ArmorPenetration">
+      <DisplayName>Bí Thể Linh Khí Hộ Thuẫn Xuyên Thấu Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể Linh Khí Hộ Thuẫn xác suất thành công tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddp_CatchFabao">
+      <DisplayName>Bí Thể Pháp Bảo Trấn Áp Khái Suất Toàn Cục Gia Thành</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể pháp bảo trấn áp xác suất tăng thêm.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_AtkPower">
+      <DisplayName>Bí Thể Uy Lực Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể uy lực gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_DefPower">
+      <DisplayName>Bí Thể Kiên Nhận Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể cứng cỏi gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_AtkRate">
+      <DisplayName>Bí Thể Công Kích Mệnh Trung Suất Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể công kích tỉ lệ chính xác gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_DefRate">
+      <DisplayName>Bí Thể Phòng Ngự Thành Công Suất Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể phòng ngự xác suất thành công gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_ArmorPenetration">
+      <DisplayName>Bí Thể Linh Khí Hộ Thuẫn Xuyên Thấu Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể Linh Khí Hộ Thuẫn xuyên thấu suất gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_SuperPartAddv_CatchFabao">
+      <DisplayName>Bí Thể Pháp Bảo Trấn Áp Khái Suất Toàn Cục Gia Trị</DisplayName>
+      <Desc>Tất cả bắt đầu dùng bên trong bí thể pháp bảo trấn áp xác suất gia trị.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_AngerFireNum">
+      <DisplayName>Thống Khổ Truy Ức Tối Đại Ký Ức Số Lượng</DisplayName>
+      <Desc>Luyện Thể giả thống khổ hồi ức bên trong nhưng ghi khắc hạ lớn nhất ký ức số lượng</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_AngerFireDuration">
+      <DisplayName>Kích Cuồng Chi Nộ Trì Tục Thì Gian</DisplayName>
+      <Desc>Luyện Thể giả thôi phát kích cuồng chi nộ tiếp tục thời gian.</Desc>
+      <DisplayValue>{0:N} Giây</DisplayValue>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_AngerFireEffectAddp">
+      <DisplayName>Kích Cuồng Chi Nộ Hiệu Quả Bội Suất</DisplayName>
+      <Desc>Luyện Thể giả thôi phát kích cuồng chi nộ có tác dụng trong thời gian hạn định quả cường độ.</Desc>
+      <FunctionKind>Chiến đấu thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_EatItemMaxRate">
+      <DisplayName>Thôn Phệ Vật Phẩm Đích Tối Cao Phẩm Giai</DisplayName>
+      <Desc>Luyện Thể giả có thể nuốt phệ vật phẩm cấp bậc cao nhất.</Desc>
+      <DisplayValue>{0:N} Giai</DisplayValue>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_EatItemProduceCountAddp">
+      <DisplayName>Thôn Phệ Hậu Hoạch Đắc Tinh Hoa Số Lượng Đích Đề Thăng Bỉ Suất</DisplayName>
+      <Desc>Luyện Thể giả thôn phệ vật phẩm sau thu hoạch được tinh hoa số lượng tăng lên tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_EatItemProduceRateAddp">
+      <DisplayName>Thôn Phệ Hậu Đắc Đáo Tinh Hoa Đích Kỷ Suất Đề Thăng Bỉ Suất</DisplayName>
+      <Desc>Luyện Thể giả thôn phệ vật phẩm thu hoạch được hi hữu tinh hoa khả năng tăng lên tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_RollAddtion_Cache1">
+      <DisplayName>Thối Luyện Hi Hữu Tiến Hóa Phương Hướng Xuất Hiện Khái Suất Gia Thành</DisplayName>
+      <Desc>Luyện Thể giả tôi thể lúc, xuất hiện hi hữu tiến hóa phương hướng xác suất đề cao tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_RollAddtion_Cache2">
+      <DisplayName>Thối Luyện Hãn Kiến Tiến Hóa Phương Hướng Xuất Hiện Khái Suất Gia Thành</DisplayName>
+      <Desc>Luyện Thể giả tôi thể lúc, xuất hiện hiếm thấy tiến hóa phương hướng xác suất đề cao tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_RollAddtion_Cache3">
+      <DisplayName>Thối Luyện Siêu Phàm Tiến Hóa Phương Hướng Xuất Hiện Khái Suất Gia Thành</DisplayName>
+      <Desc>Luyện Thể giả tôi thể lúc, xuất hiện siêu phàm tiến hóa phương hướng xác suất đề cao tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_RollAddtion_Cache4">
+      <DisplayName>Thối Luyện Sử Thi Tiến Hóa Phương Hướng Xuất Hiện Khái Suất Gia Thành</DisplayName>
+      <Desc>Luyện Thể giả tôi thể lúc, xuất hiện sử thi tiến hóa phương hướng xác suất đề cao tỉ suất.</Desc>
+      <FunctionKind>Tu luyện thuộc tính</FunctionKind>
+    </Text>
+    <Text Name="BodyPractice_RollAddtion_Null">
+      <DisplayName>Thối Luyện Thất Hiệu Khái Suất Gia Thành</DisplayName>
+    </Text>
+    <Text Name="BodyPractice_MaxFoodAddtion">
+      <DisplayName>Bão Thực Độ Tối Đại Trị Gia Trị</DisplayName>
+      <Desc>Luyện Thể giả ăn chán chê độ cực đại nhất gia trị.</Desc>
+      <FunctionKind>Thuộc tính cơ sở</FunctionKind>
+    </Text>
+  </List>
+</Texts>
